@@ -223,12 +223,77 @@ async function runRuntimeSmokeTests() {
   const webMod = await import(pathToFileURL(path.join(ROOT, "web/index.mjs")).href);
   assert.equal(typeof webMod.activate, "function", "web/index.mjs must export activate");
   const markedWeb = new Set();
+
+  // Mock CSSStyleSheet + MutationObserver + ShadowRoot to verify Settings Shadow DOM sync
+  class FakeCSSStyleSheet {
+    constructor() {
+      this.cssText = "";
+    }
+    replaceSync(text) {
+      this.cssText = String(text);
+    }
+  }
+  const observers = [];
+  class FakeMutationObserver {
+    constructor(cb) {
+      this.cb = cb;
+      this.target = null;
+      this.disconnected = false;
+      observers.push(this);
+    }
+    observe(target) {
+      this.target = target;
+    }
+    disconnect() {
+      this.disconnected = true;
+    }
+    trigger(records) {
+      if (!this.disconnected) this.cb(records);
+    }
+  }
+
+  const baseHostSheet = new FakeCSSStyleSheet();
+  baseHostSheet.replaceSync(":host { --settings-panel: light-dark(#fff, #232323); }");
+  const settingsShadow = {
+    adoptedStyleSheets: [baseHostSheet],
+    querySelector: (sel) => (sel.includes(".settings-page") ? { className: "settings-page" } : null),
+  };
+  const settingsHost = {
+    nodeType: 1,
+    isConnected: true,
+    childElementCount: 0,
+    hasAttribute: () => false,
+    shadowRoot: settingsShadow,
+  };
+  const unrelatedShadow = {
+    adoptedStyleSheets: [],
+    querySelector: () => null,
+  };
+  const unrelatedHost = {
+    nodeType: 1,
+    isConnected: true,
+    childElementCount: 0,
+    hasAttribute: () => false,
+    shadowRoot: unrelatedShadow,
+  };
+  const fakeBody = {
+    nodeType: 1,
+    childElementCount: 2,
+    hasAttribute: () => true,
+    querySelectorAll: () => [settingsHost, unrelatedHost],
+  };
+
+  const prevMO = globalThis.MutationObserver;
+  const prevSheet = globalThis.CSSStyleSheet;
+  globalThis.MutationObserver = FakeMutationObserver;
+  globalThis.CSSStyleSheet = FakeCSSStyleSheet;
   globalThis.document = {
     documentElement: { getAttribute: () => null },
-    body: { hasAttribute: () => true },
-    defaultView: null,
+    body: fakeBody,
+    defaultView: { CSSStyleSheet: FakeCSSStyleSheet },
   };
   const webAc = new AbortController();
+  let webStorageCb = null;
   const webDispose = await webMod.activate({
     signal: webAc.signal,
     dom: {
@@ -244,7 +309,8 @@ async function runRuntimeSmokeTests() {
       async get() {
         return { themeMode: "auto", lightTheme: "light_colorblind", darkTheme: "dark_colorblind", increaseContrast: false };
       },
-      onChange() {
+      onChange(cb) {
+        webStorageCb = cb;
         return () => {};
       },
     },
@@ -252,8 +318,41 @@ async function runRuntimeSmokeTests() {
   });
   assert.ok(markedWeb.has("gh-active"), "Web must mark gh-active");
   assert.ok(markedWeb.has("gh-dark-cb"), "Web auto dark mode must resolve to dark_colorblind");
+  assert.equal(settingsShadow.adoptedStyleSheets.length, 2, "Web must append Primer stylesheet to settings ShadowRoot");
+  assert.ok(
+    settingsShadow.adoptedStyleSheets[1].cssText.includes("color-scheme: dark !important"),
+    "Settings ShadowRoot sheet must enforce dark color-scheme",
+  );
+  assert.equal(unrelatedShadow.adoptedStyleSheets.length, 0, "Unrelated ShadowRoot must stay untouched");
+
+  // Simulate switching theme to Light -> shared CSSStyleSheet updates in place
+  webStorageCb({ themeMode: "single", singleTheme: "light", increaseContrast: false });
+  assert.ok(
+    settingsShadow.adoptedStyleSheets[1].cssText.includes("color-scheme: light !important"),
+    "Settings ShadowRoot sheet must update to light color-scheme on theme switch",
+  );
+
+  // Simulate switching Settings tab (web-settings-entry resets adoptedStyleSheets + replaceChildren)
+  settingsShadow.adoptedStyleSheets = [baseHostSheet];
+  const shadowObs = observers.find((o) => o.target === settingsShadow);
+  assert.ok(shadowObs, "Must observe settings ShadowRoot for tab switch resets");
+  shadowObs.trigger([{ addedNodes: [], removedNodes: [] }]);
+  await new Promise((r) => setTimeout(r, 5));
+  assert.equal(
+    settingsShadow.adoptedStyleSheets.length,
+    2,
+    "Settings ShadowRoot sheet must re-attach automatically after tab switch reset",
+  );
+
   webDispose?.();
   assert.equal(markedWeb.size, 0, "Web cleanup must remove all markers");
+  assert.deepEqual(
+    settingsShadow.adoptedStyleSheets,
+    [baseHostSheet],
+    "Web cleanup must remove extension stylesheet while keeping host stylesheet",
+  );
+  globalThis.MutationObserver = prevMO;
+  globalThis.CSSStyleSheet = prevSheet;
 
   // 4. Verify page/index.mjs and widget/index.mjs export mount(root, api)
   const pageMod = await import(pathToFileURL(path.join(ROOT, "page/index.mjs")).href);
