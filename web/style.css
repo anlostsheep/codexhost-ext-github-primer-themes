@@ -2305,14 +2305,38 @@ html[data-cx-ext-github-primer-themes-gh-active] table tbody tr:nth-child(2n) {
   background: var(--bgColor-muted);
 }
 
-/* 6. GitHub ActionMenu / Popover Overlays: solid Primer overlay surface + floating shadow */
-html[data-cx-ext-github-primer-themes-gh-active] [data-menu-material] {
+/* 6. GitHub ActionMenu / Popover / Slash-Command Overlays:
+ * MenuSurface paints its backdrop on the inner [aria-hidden="true"] .material child (z-index: -1
+ * inside the z-index: 0 surface) via --dsw-menu-surface-fill. MenuView.module.css ("/" & "@" menus)
+ * locally overrides --dsw-menu-surface-fill / --dsw-specific-menu / --dsw-alias-menu-group-header-fill
+ * to hardcoded rgb(248, 249, 250) / rgb(48, 49, 54) keyed on body[data-ds-dark-theme].
+ * Rebinding these tokens on [data-menu-material] (excluding mobile sidebar phoneList) fixes the
+ * backdrop, sticky group headings, and bottom overflow fade across all 14 GitHub themes. */
+html[data-cx-ext-github-primer-themes-gh-active] [data-menu-material]:not([class*="phoneList"]) {
+  --dsw-menu-surface-fill: var(--overlay-bgColor) !important;
+  --dsw-specific-menu: var(--overlay-bgColor) !important;
+  --dsw-alias-menu-group-header-fill: var(--overlay-bgColor) !important;
+  --dsw-menu-backdrop-filter: none !important;
   background: var(--overlay-bgColor) !important;
   border: 1px solid var(--overlay-borderColor) !important;
   border-radius: 6px !important;
   box-shadow: var(--shadow-floating-medium) !important;
   -webkit-backdrop-filter: none !important;
   backdrop-filter: none !important;
+}
+
+html[data-cx-ext-github-primer-themes-gh-active] [data-menu-material]:not([class*="phoneList"]) > [aria-hidden="true"][class*="material"] {
+  background: var(--overlay-bgColor) !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+}
+
+html[data-cx-ext-github-primer-themes-gh-active] [data-menu-material] [data-menu-group-heading] {
+  color: var(--fgColor-muted) !important;
+}
+
+html[data-cx-ext-github-primer-themes-gh-active] [data-menu-material] [data-menu-group-heading][data-stuck] {
+  background: var(--overlay-bgColor) !important;
 }
 
 /* 7. CodexHost Selection Actions & Annotation Comment Card (overrides hardcoded #000000 island) */
