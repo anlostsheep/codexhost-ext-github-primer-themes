@@ -53,6 +53,8 @@ function buildSettingsShadowCss(scheme) {
   --settings-danger-bg: var(--bgColor-danger-muted);
   --settings-danger-border: var(--borderColor-danger-muted);
   --settings-success: var(--fgColor-success);
+  --settings-modal-border: var(--borderColor-default);
+  --settings-skeleton: var(--bgColor-neutral-muted);
   color: var(--fgColor-default);
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif;
 }

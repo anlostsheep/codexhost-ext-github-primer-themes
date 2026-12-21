@@ -1937,6 +1937,7 @@ html[data-cx-ext-github-primer-themes-gh-active][data-platform="darwin"]:not([da
   --dsw-alias-bg-skeleton: var(--bgColor-neutral-muted);
   --dsw-alias-bg-mask-1: var(--overlay-backdrop-bgColor);
   --dsw-alias-bg-mask-2: var(--overlay-backdrop-bgColor);
+  --dsw-alias-bg-mask-drop: var(--overlay-backdrop-bgColor);
   --dsw-alias-settings-card-fill: var(--gh-card-bg);
   --dsw-alias-settings-card-stroke: var(--borderColor-default);
 
@@ -1948,13 +1949,15 @@ html[data-cx-ext-github-primer-themes-gh-active][data-platform="darwin"]:not([da
   --dsw-alias-border-l3: var(--borderColor-default);
   --dsw-alias-border-l4: var(--borderColor-emphasis);
 
-  --dsw-alias-brand-primary: var(--button-primary-bgColor-rest);
+  /* ThemePresenter.apply() writes all 13 accent tokens inline on <body> (even for accentColor="default");
+     !important ensures GitHub Primer tokens win over host inline styles across cross-scheme switches. */
+  --dsw-alias-brand-primary: var(--button-primary-bgColor-rest) !important;
   --dsw-alias-brand-primary-invert: var(--fgColor-default);
-  --dsw-alias-brand-primary-new-colorprimary-new-color: var(--bgColor-accent-emphasis);
+  --dsw-alias-brand-primary-new-colorprimary-new-color: var(--bgColor-accent-emphasis) !important;
   --dsw-alias-brand-text: var(--fgColor-default);
 
-  --dsw-alias-button-primary-fill: var(--button-primary-bgColor-rest);
-  --dsw-alias-button-primary-hover: var(--button-primary-bgColor-hover);
+  --dsw-alias-button-primary-fill: var(--button-primary-bgColor-rest) !important;
+  --dsw-alias-button-primary-hover: var(--button-primary-bgColor-hover) !important;
   --dsw-alias-button-primary-dimmed: var(--button-primary-bgColor-disabled);
   --dsw-alias-button-contrast-fill: var(--button-default-bgColor-rest);
   --dsw-alias-button-elevated-fill: var(--button-default-bgColor-rest);
@@ -1963,8 +1966,8 @@ html[data-cx-ext-github-primer-themes-gh-active][data-platform="darwin"]:not([da
   --dsw-alias-button-ghost-active-border: var(--borderColor-accent-emphasis);
   --dsw-alias-button-ghost-active-fill: var(--bgColor-accent-muted);
   --dsw-alias-button-ghost-active-hover: var(--control-bgColor-hover);
-  --dsw-alias-button-info-fill: var(--bgColor-accent-emphasis);
-  --dsw-alias-button-info-hover: var(--control-checked-bgColor-hover);
+  --dsw-alias-button-info-fill: var(--bgColor-accent-emphasis) !important;
+  --dsw-alias-button-info-hover: var(--control-checked-bgColor-hover) !important;
 
   --dsw-alias-interactive-bg-hover: var(--control-transparent-bgColor-hover);
   --dsw-alias-interactive-bg-hover-solid: var(--control-bgColor-hover);
@@ -1975,17 +1978,18 @@ html[data-cx-ext-github-primer-themes-gh-active][data-platform="darwin"]:not([da
   --dsw-alias-label-primary: var(--fgColor-default);
   --dsw-alias-label-primary-bluish: var(--fgColor-default);
   --dsw-alias-label-primary-dimmed: var(--fgColor-default);
-  --dsw-alias-label-primary-foreground: var(--button-primary-fgColor-rest);
+  --dsw-alias-label-primary-foreground: var(--button-primary-fgColor-rest) !important;
   --dsw-alias-label-primary-inverted: var(--fgColor-onEmphasis);
   --dsw-alias-label-secondary: var(--fgColor-muted);
   --dsw-alias-label-tertiary: var(--fgColor-muted);
   --dsw-alias-label-caption: var(--fgColor-muted);
   --dsw-alias-label-dimmed: var(--fgColor-disabled);
+  --dsw-alias-label-shimmer: var(--fgColor-muted);
   --dsw-alias-label-document-preview: var(--fgColor-muted);
   --dsw-alias-label-deep-diving: var(--fgColor-accent);
   --dsw-alias-label-deep-diving-shimmer: var(--fgColor-done);
   --dsw-alias-menu-icon: var(--fgColor-muted);
-  --dsw-alias-link: var(--fgColor-link);
+  --dsw-alias-link: var(--fgColor-link) !important;
 
   --dsw-alias-markdown-citation: var(--bgColor-neutral-muted);
   --dsw-alias-markdown-code-block: var(--bgColor-muted);
@@ -2001,8 +2005,8 @@ html[data-cx-ext-github-primer-themes-gh-active][data-platform="darwin"]:not([da
   --dsw-alias-scrollbar-hover-l1: var(--fgColor-muted);
   --dsw-alias-scrollbar-hover-l2: var(--fgColor-muted);
 
-  --dsw-alias-state-business-primary: var(--bgColor-accent-emphasis);
-  --dsw-alias-state-business-tertiary: var(--bgColor-accent-muted);
+  --dsw-alias-state-business-primary: var(--bgColor-accent-emphasis) !important;
+  --dsw-alias-state-business-tertiary: var(--bgColor-accent-muted) !important;
   --dsw-alias-state-error-primary: var(--fgColor-danger);
   --dsw-alias-state-error-secondary: var(--bgColor-danger-emphasis);
   --dsw-alias-state-idle-primary: var(--fgColor-neutral);
@@ -2030,15 +2034,24 @@ html[data-cx-ext-github-primer-themes-gh-active][data-platform="darwin"]:not([da
   --dsw-alias-turn-trigger-bg: var(--bgColor-muted);
   --dsw-alias-turn-trigger-bg-hover: var(--control-bgColor-hover);
 
-  --dsw-specific-bubble: var(--bgColor-accent-muted);
-  --dsw-specific-bubble-highlight: var(--borderColor-accent-muted);
+  --dsw-specific-bubble: var(--bgColor-accent-muted) !important;
+  --dsw-specific-bubble-highlight: var(--borderColor-accent-muted) !important;
+  --dsw-specific-bubble-text: var(--fgColor-default) !important;
   --dsw-specific-input-major: var(--gh-input-bg);
+  --dsw-specific-input-tray: var(--bgColor-muted);
+  --dsw-specific-input-tray-border: var(--borderColor-default);
+  --dsw-specific-input-stroke: var(--borderColor-default);
+  --dsw-specific-input-stroke-focus: var(--focus-outlineColor);
   --dsw-specific-login-input: var(--gh-input-bg);
   --dsw-menu-surface-fill: var(--overlay-bgColor);
   --dsw-alias-menu-group-header-fill: var(--bgColor-muted);
   --dsw-specific-menu: var(--overlay-bgColor);
   --dsw-specific-selector: var(--control-bgColor-rest);
   --dsw-specific-sidebar-fill: var(--gh-sidebar-bg);
+  --dsw-specific-sidebar-text-primary: var(--fgColor-default);
+  --dsw-specific-sidebar-text-selected: var(--fgColor-default);
+  --dsw-specific-sidebar-text-secondary: var(--fgColor-muted);
+  --dsw-specific-sidebar-text-muted: var(--fgColor-muted);
   --dsw-specific-sidebar-nav-item-active: var(--gh-sidebar-active-bg);
   --dsw-specific-sidebar-nav-item-active-accent: var(--bgColor-accent-muted);
   --dsw-specific-sidebar-nav-item-hover: var(--control-transparent-bgColor-hover);

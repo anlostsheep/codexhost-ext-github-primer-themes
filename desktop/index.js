@@ -55,6 +55,8 @@ define({
         "  --settings-danger-bg: var(--bgColor-danger-muted);",
         "  --settings-danger-border: var(--borderColor-danger-muted);",
         "  --settings-success: var(--fgColor-success);",
+        "  --settings-modal-border: var(--borderColor-default);",
+        "  --settings-skeleton: var(--bgColor-neutral-muted);",
         "  color: var(--fgColor-default);",
         "}",
         ".settings-delegation {",
