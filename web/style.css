@@ -2453,6 +2453,48 @@ html[data-cx-ext-github-primer-themes-gh-active] [data-selection-actions]:has(te
   color: var(--fgColor-danger) !important;
 }
 
+/* 8. CodexHost Quota Floating Orb & Session Summary Island
+ * QuotaFloatingOrb.module.css declares hardcoded light/dark --orb-* variables on .viewportAnchor
+ * and .popover keyed strictly on body[data-ds-dark-theme], causing light glass with light text
+ * when host native scheme differs from the active GitHub Primer theme. Rebind via stable data-*
+ * attributes onto official Primer overlay & semantic tokens. */
+html[data-cx-ext-github-primer-themes-gh-active] :has(> [data-quota-orb="dock"]),
+html[data-cx-ext-github-primer-themes-gh-active] [data-quota-orb="dock"] {
+  --orb-tone-normal: var(--fgColor-success) !important;
+  --orb-tone-warn: var(--fgColor-attention) !important;
+  --orb-tone-critical: var(--fgColor-danger) !important;
+  --orb-indicator-muted: var(--borderColor-emphasis) !important;
+  --orb-glass-bg: var(--overlay-bgColor) !important;
+  --orb-glass-shadow: 0 0 0 1px var(--overlay-borderColor), var(--shadow-floating-medium) !important;
+  --orb-glass-shadow-rest: 0 0 0 1px var(--borderColor-default), var(--shadow-floating-small) !important;
+  --orb-track: var(--borderColor-muted) !important;
+  --orb-divider: var(--borderColor-muted) !important;
+  --orb-row-hover: var(--control-transparent-bgColor-hover) !important;
+  --orb-name-color: var(--fgColor-default) !important;
+  --orb-name-hover: var(--fgColor-default) !important;
+  --orb-arc-glow: none !important;
+}
+
+html[data-cx-ext-github-primer-themes-gh-active] [data-quota-orb="dock"] > [class*="dockSurface"] {
+  background: var(--overlay-bgColor) !important;
+  box-shadow: var(--orb-glass-shadow) !important;
+  color: var(--fgColor-default) !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+}
+
+html[data-cx-ext-github-primer-themes-gh-active] [data-quota-orb-popover] {
+  --orb-tone-normal: var(--fgColor-success) !important;
+  --orb-tone-warn: var(--fgColor-attention) !important;
+  --orb-tone-critical: var(--fgColor-danger) !important;
+}
+
+html[data-cx-ext-github-primer-themes-gh-active] [class*="island"]:has([data-summary-island-section]) {
+  --csp-bg: var(--overlay-bgColor) !important;
+  --csp-ring: var(--overlay-borderColor) !important;
+  --csp-shadow: var(--shadow-floating-medium) !important;
+}
+
 /* Extension surface containers also inherit Primer page tokens immediately */
 html[data-cx-ext-github-primer-themes-gh-active] [data-cx-host-widget],
 html[data-cx-ext-github-primer-themes-gh-active] [class*="surface_theme"] {
