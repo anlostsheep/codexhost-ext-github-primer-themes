@@ -5,14 +5,14 @@
     "en": "GitHub Primer Themes",
     "zh-CN": "GitHub 官方外观主题"
   },
-  "version": "1.2.8",
+  "version": "2.0.0",
   "description": {
-    "en": "Official GitHub Primer appearance themes (3 Light + 4 Dark including Soft Dark, plus High Contrast) across Codex Desktop and CH Web, sourced directly from GitHub's @primer/primitives.",
-    "zh-CN": "完整还原 GitHub 官方外观主题（3 款浅色 + 4 款深色含 Soft dark，并支持高对比度开关），全部 CSS 色板直接提取自 GitHub 官方 @primer/primitives 仓库，支持 Codex Desktop 与 CH Web 跨端同步。"
+    "en": "Official GitHub Primer appearance themes (3 Light + 4 Dark including Soft Dark, High Contrast, and Standard/Dashboard surface hierarchy) rebuilt for codexhost v0.65+ across Codex Desktop and CH Web, sourced from @primer/primitives v11.10.1.",
+    "zh-CN": "全新重构适配 codexhost v0.65+ 的 GitHub 官方外观主题（3 款浅色 + 4 款深色含 Soft dark、高对比度与「标准/Dashboard」双画布层次），100% 源自 @primer/primitives v11.10.1，全覆盖 Desktop 与 CH Web 及 14 处 Shadow DOM。"
   },
   "details": {
-    "en": "### Highlights\n\n- **100% Official GitHub Primer CSS**: Every color token (`--bgColor-*`, `--fgColor-*`, `--borderColor-*`, `--button-*`, `--diffBlob-*`, `--prettylights-syntax-*`) is synced directly from GitHub's official [`primer/primitives`](https://github.com/primer/primitives) (`@primer/primitives@11.10.0`).\n- **All 7 GitHub Themes + High Contrast (14 Official Stylesheets)**:\n  - **Light (3)**: Light default, Light protanopia & deuteranopia (`Beta`), Light tritanopia (`Beta`).\n  - **Dark (4)**: Dark default, Dark protanopia & deuteranopia (`Beta`), Dark tritanopia (`Beta`), and **Soft dark** (`dark_dimmed`).\n  - **Increase Contrast**: One-click switch to the official `*-high-contrast.css` counterpart for every theme.\n- **Single Theme & Sync with System**: Lock one theme or automatically switch between your preferred Day (Light) and Night (Dark) GitHub themes.\n- **Cross-Platform Settings Page & Quick Switcher Widget**: Manage themes in the GitHub-style **Theme preferences** page or switch instantly from the edge-docking floating capsule widget on both Codex Desktop and CH Web — pure frontend with zero background processes.",
-    "zh-CN": "### 特性亮点\n\n- **100% 源自 GitHub 官方 Primer CSS**：全部颜色与语义变量（`--bgColor-*`、`--fgColor-*`、`--borderColor-*`、`--button-*`、`--diffBlob-*`、`--prettylights-syntax-*`）均直接读取自 GitHub 官方 [`primer/primitives`](https://github.com/primer/primitives)（`@primer/primitives@11.10.0`）主题样式表。\n- **完整收录 7 大主题 × 高对比度（共 14 套官方样式）**：\n  - **浅色模式（3 套）**：Light default、Light protanopia & deuteranopia（红绿色盲友好 `Beta`）、Light tritanopia（蓝黄色盲友好 `Beta`）。\n  - **深色模式（4 套）**：Dark default、Dark protanopia & deuteranopia（红绿色盲友好 `Beta`）、Dark tritanopia（蓝黄色盲友好 `Beta`）、**Soft dark**（`dark_dimmed` 柔和深色）。\n  - **增强对比度开关**：一键切换至每款主题对应的官方 `*-high-contrast.css` 高对比度变体。\n- **单一主题 & 跟随系统自动切换**：支持锁定单一主题，或按日间浅色 / 夜间深色分别指定 GitHub 主题并跟随系统自动切换。\n- **跨端主题偏好页 + 悬浮速切挂件**：完整复刻 GitHub Settings → Appearance 界面体验，同时提供主界面轻量悬浮速切胶囊；纯前端实现，零后台常驻进程，Desktop 与 Web 通过共享 Host 存储实时同步。"
+    "en": "### What's New in v2.0.0\n\n- **Upgraded to `@primer/primitives@11.10.1`**: Every official color, button, control, diff, chart, and PrettyLights syntax token is synced verbatim from GitHub's [`primer/primitives`](https://github.com/primer/primitives).\n- **Selectable Surface Hierarchy (`Standard` & `Dashboard`)**: Defaults to GitHub's calm **Standard** workspace layout (softer `#212830` canvas with deeper `#151b23` sidebar and `#262c36` cards in Soft dark) with one-click switching to the **Dashboard** layout (`#151b23` canvas with `#212830` sidebar/cards).\n- **Built for `codex-host v0.65+`**: Full coverage of the 14 inline accent tokens, 3-tier button system (`primary` / `tinted` / `neutral`), elevation/radius/font-mono scales, Git Workbench & Diff View, Roles showcase, Group Chat & Editor, Right Sidebar / DockKit / Split Panes, JsonTree, Plan Preview, Quota Floating Orb, Summary Island, Wallpaper coexistence, and live Interactive UI Card sync.\n- **Recursive Shadow DOM Engine (14 Roots)**: Automatically themes nested Settings shells, Usage Statistics, About / Contributors Pool, Sponsor, Accounts & Quota meters, Delegation, Release Announcements, and Codex Desktop single-source React surfaces (`desktop-surfaces.js`).\n- **All 7 GitHub Themes × High Contrast (14 Official Stylesheets)**: Light default, Light protanopia & deuteranopia (`Beta`), Light tritanopia (`Beta`), Dark default, Dark protanopia & deuteranopia (`Beta`), Dark tritanopia (`Beta`), and **Soft dark** (`dark_dimmed`).",
+    "zh-CN": "### v2.0.0 全新重构亮点\n\n- **同步最新 `@primer/primitives@11.10.1`**：全部背景、前景、边框、按钮、Diff、图表色板与 PrettyLights 语法高亮均逐字提取自 GitHub 官方 [`primer/primitives`](https://github.com/primer/primitives)。\n- **可选画布层次（标准工作台 / Dashboard）**：默认采用 GitHub **标准工作台层次**（Soft dark 下主画布 `#212830` 柔和耐看、侧栏 `#151b23` 沉稳分隔、卡片 `#262c36` 轻抬），并支持一键切换为 **Dashboard 层次**（主画布 `#151b23`、侧栏与卡片 `#212830`）。\n- **全面适配 `codex-host v0.65+` 新外观体系**：完整覆盖 14 个宿主内联强调色、三层按钮体系（`primary` / `tinted` / `neutral`）、Elevation 描边投影与圆角字体、Git Diff 与提交图谱、Roles 角色页、群聊与编辑弹窗、右侧栏/DockKit/分屏、JsonTree、Plan 预览、额度悬浮球、会话摘要浮岛、壁纸模式共存及交互卡片实时同步。\n- **递归 Shadow DOM 同步引擎（覆盖全部 14 处 Shadow Root）**：完整接管设置页及嵌套子页面、用量统计、关于/贡献者池、赞助页、账号额度条、委派、更新公告，以及 Codex Desktop 单源 React 界面（`desktop-surfaces.js`）与侧栏辅助卡片。\n- **完整收录 7 大主题 × 高对比度（共 14 套官方样式）**：3 款浅色 + 4 款深色（默认 **Soft dark**），支持单一主题与跟随系统自动切换。"
   },
   "author": "anlostsheep",
   "repository": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes",
@@ -94,6 +94,29 @@
         { "value": "dark_dimmed", "label": { "en": "Soft dark", "zh-CN": "Soft dark（柔和深色）" } }
       ],
       "default": "dark_dimmed"
+    },
+    {
+      "key": "surfaceLayout",
+      "type": "select",
+      "label": {
+        "en": "Surface hierarchy",
+        "zh-CN": "画布层次"
+      },
+      "description": {
+        "en": "Standard uses the calmer default canvas with a deeper sidebar (GitHub Repo/Editor); Dashboard uses a deeper inset canvas with lifted sidebar and cards.",
+        "zh-CN": "标准层次采用更柔和的主画布配深色侧栏（GitHub 仓库/编辑器风格）；Dashboard 层次采用深色凹陷主画布配浅一档侧栏与卡片。"
+      },
+      "options": [
+        {
+          "value": "standard",
+          "label": { "en": "Standard (Calm canvas, deep sidebar)", "zh-CN": "标准层次（柔和主画布 / 深色侧栏）" }
+        },
+        {
+          "value": "dashboard",
+          "label": { "en": "Dashboard (Deep canvas, lifted sidebar)", "zh-CN": "Dashboard 层次（深色主画布 / 浅色侧栏）" }
+        }
+      ],
+      "default": "standard"
     },
     {
       "key": "increaseContrast",

@@ -2,8 +2,8 @@
 /* Overlay stays pointer-events: none; ONLY interactive capsule & popover use pointer-events: auto */
 
 .ghw-overlay {
-  --ghw-bg: var(--cx-page-bg, #151b23);
-  --ghw-surface: var(--cx-page-surface, #212830);
+  --ghw-bg: var(--cx-page-bg, #212830);
+  --ghw-surface: var(--cx-page-surface, #262c36);
   --ghw-text: var(--cx-page-text, #d1d7e0);
   --ghw-muted: var(--cx-page-text-muted, #9198a1);
   --ghw-border: var(--cx-page-border, #3d444d);

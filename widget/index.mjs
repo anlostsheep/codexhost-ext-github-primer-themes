@@ -25,6 +25,9 @@ const COPY = {
     auto: "Sync",
     lightGroup: "Light themes",
     darkGroup: "Dark themes",
+    layoutLabel: "Surface hierarchy",
+    layoutStandard: "Standard",
+    layoutDashboard: "Dashboard",
     highContrast: "Increase contrast",
     on: "ON",
     off: "OFF",
@@ -38,6 +41,9 @@ const COPY = {
     auto: "跟随系统",
     lightGroup: "浅色主题 (3)",
     darkGroup: "深色主题 (4)",
+    layoutLabel: "画布层次",
+    layoutStandard: "标准层次",
+    layoutDashboard: "Dashboard",
     highContrast: "增强对比度",
     on: "开",
     off: "关",
@@ -365,8 +371,20 @@ export async function mount(root, api) {
       }),
     );
 
-    // High contrast toggle + quick hide button
+    // Surface hierarchy + High contrast toggle + quick hide button
     const footer = el(doc, "div", "ghw-footer-row");
+    const layoutWrap = el(doc, "div");
+    layoutWrap.append(el(doc, "div", "ghw-group-label", copy.layoutLabel));
+    const layoutSeg = el(doc, "div", "ghw-seg");
+    const stdBtn = el(doc, "button", "ghw-seg-btn", copy.layoutStandard);
+    stdBtn.setAttribute("aria-pressed", String(settings.surfaceLayout === "standard"));
+    stdBtn.addEventListener("click", () => void savePatch({ surfaceLayout: "standard" }));
+    const dashBtn = el(doc, "button", "ghw-seg-btn", copy.layoutDashboard);
+    dashBtn.setAttribute("aria-pressed", String(settings.surfaceLayout === "dashboard"));
+    dashBtn.addEventListener("click", () => void savePatch({ surfaceLayout: "dashboard" }));
+    layoutSeg.append(stdBtn, dashBtn);
+    layoutWrap.append(layoutSeg);
+
     const hcBtn = el(doc, "button", "ghw-hc-btn");
     hcBtn.setAttribute("aria-pressed", String(settings.increaseContrast));
     hcBtn.append(
@@ -383,7 +401,7 @@ export async function mount(root, api) {
       void savePatch({ showWidget: false });
     });
 
-    footer.append(hcBtn, hideBtn);
+    footer.append(layoutWrap, hcBtn, hideBtn);
     body.append(footer);
 
     panel.append(head, body);
@@ -398,6 +416,33 @@ export async function mount(root, api) {
     if (activePanel && !activePanel.hidden) placePanel(activeCapsule, activePanel);
   };
   win?.addEventListener?.("resize", onResize, { signal: api.signal });
+
+  const onOutsidePointerDown = (event) => {
+    if (!isOpen) return;
+    const path = typeof event.composedPath === "function" ? event.composedPath() : [];
+    const target = event.target;
+    const insidePanel =
+      activePanel &&
+      (path.includes(activePanel) ||
+        (typeof activePanel.contains === "function" && target && activePanel.contains(target)));
+    const insideCapsule =
+      activeCapsule &&
+      (path.includes(activeCapsule) ||
+        (typeof activeCapsule.contains === "function" && target && activeCapsule.contains(target)));
+    if (insidePanel || insideCapsule) return;
+    isOpen = false;
+    render();
+  };
+  doc.addEventListener("pointerdown", onOutsidePointerDown, { capture: true, signal: api.signal });
+
+  const onWindowBlur = () => {
+    if (!isOpen) return;
+    if (doc.activeElement?.tagName === "IFRAME") {
+      isOpen = false;
+      render();
+    }
+  };
+  win?.addEventListener?.("blur", onWindowBlur, { signal: api.signal });
 
   const onKeyDown = (event) => {
     if (event.key === "Escape" && isOpen) {
@@ -423,6 +468,10 @@ export async function mount(root, api) {
   });
 
   return () => {
+    win?.removeEventListener?.("resize", onResize);
+    win?.removeEventListener?.("blur", onWindowBlur);
+    doc.removeEventListener("pointerdown", onOutsidePointerDown, { capture: true });
+    doc.removeEventListener("keydown", onKeyDown);
     stopLocale();
     stopScheme();
     stopStorage();

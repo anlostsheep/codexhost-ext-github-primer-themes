@@ -1,12 +1,14 @@
 /*
- * Generated from GitHub's official @primer/primitives@11.10.0
+ * Generated from GitHub's official @primer/primitives@11.10.1
  * Repository: https://github.com/primer/primitives
+ * Target: Codex Desktop + codex-host v0.65+ renderer-extension
  * Every Primer token below is extracted verbatim from dist/css/functional/themes/*.css.
  * Do not hand-edit; run `node scripts/sync-primer-themes.mjs` to refresh from upstream.
  */
 
 html[data-cx-github-primer-themes-gh-light] {
   color-scheme: light;
+  --gh-overlay-bg: #ffffff;
   --bgColor-default: #ffffff;
   --bgColor-muted: #f6f8fa;
   --bgColor-inset: #f6f8fa;
@@ -32,6 +34,7 @@ html[data-cx-github-primer-themes-gh-light] {
   --bgColor-closed-emphasis: #cf222e;
   --bgColor-done-muted: #fbefff;
   --bgColor-done-emphasis: #8250df;
+  --bgColor-sponsors-muted: #ffeff7;
   --fgColor-default: #1f2328;
   --fgColor-muted: #59636e;
   --fgColor-onEmphasis: #ffffff;
@@ -47,6 +50,7 @@ html[data-cx-github-primer-themes-gh-light] {
   --fgColor-danger: #d1242f;
   --fgColor-closed: #d1242f;
   --fgColor-done: #8250df;
+  --fgColor-sponsors: #bf3989;
   --borderColor-default: #d1d9e0;
   --borderColor-muted: #d1d9e0b3;
   --borderColor-emphasis: #818b98;
@@ -67,6 +71,7 @@ html[data-cx-github-primer-themes-gh-light] {
   --borderColor-danger-emphasis: #cf222e;
   --borderColor-done-muted: #c297ff66;
   --borderColor-done-emphasis: #8250df;
+  --borderColor-sponsors-muted: #ff80c866;
   --button-primary-bgColor-rest: #1f883d;
   --button-primary-bgColor-hover: #1c8139;
   --button-primary-bgColor-active: #197935;
@@ -120,13 +125,23 @@ html[data-cx-github-primer-themes-gh-light] {
   --diffBlob-deletionWord-bgColor: #ffcecb;
   --diffBlob-hunkLine-bgColor: #ddf4ff;
   --diffBlob-hunkNum-bgColor-rest: #b6e3ff;
+  --data-blue-color-emphasis: #006edb;
+  --data-orange-color-emphasis: #eb670f;
+  --data-green-color-emphasis: #30a147;
+  --data-yellow-color-emphasis: #b88700;
+  --data-pink-color-emphasis: #ce2c85;
+  --data-purple-color-emphasis: #894ceb;
+  --data-teal-color-emphasis: #179b9b;
+  --data-gray-color-emphasis: #808fa3;
   --prettylights-syntax-comment: #59636e;
   --prettylights-syntax-constant: #0550ae;
   --prettylights-syntax-entity: #6639ba;
   --prettylights-syntax-entity-tag: #0550ae;
   --prettylights-syntax-keyword: #cf222e;
   --prettylights-syntax-string: #0a3069;
+  --prettylights-syntax-string-regexp: #116329;
   --prettylights-syntax-variable: #953800;
+  --prettylights-syntax-brackethighlighter-angle: #59636e;
   --prettylights-syntax-storage-modifier-import: #1f2328;
   --prettylights-syntax-markup-heading: #0550ae;
   --prettylights-syntax-sublimelinter-gutter-mark: #818b98;
@@ -134,6 +149,7 @@ html[data-cx-github-primer-themes-gh-light] {
 
 html[data-cx-github-primer-themes-gh-light-hc] {
   color-scheme: light;
+  --gh-overlay-bg: #ffffff;
   --bgColor-default: #ffffff;
   --bgColor-muted: #e6eaef;
   --bgColor-inset: #eff2f5;
@@ -159,6 +175,7 @@ html[data-cx-github-primer-themes-gh-light-hc] {
   --bgColor-closed-emphasis: #a0111f;
   --bgColor-done-muted: #faf0fe;
   --bgColor-done-emphasis: #622cbc;
+  --bgColor-sponsors-muted: #feeff7;
   --fgColor-default: #010409;
   --fgColor-muted: #454c54;
   --fgColor-onEmphasis: #ffffff;
@@ -174,6 +191,7 @@ html[data-cx-github-primer-themes-gh-light-hc] {
   --fgColor-danger: #960d1e;
   --fgColor-closed: #960d1e;
   --fgColor-done: #5e2bb4;
+  --fgColor-sponsors: #7d0c57;
   --borderColor-default: #454c54;
   --borderColor-muted: #454c54;
   --borderColor-emphasis: #454c54;
@@ -194,6 +212,7 @@ html[data-cx-github-primer-themes-gh-light-hc] {
   --borderColor-danger-emphasis: #a0111f;
   --borderColor-done-muted: #a371f7;
   --borderColor-done-emphasis: #622cbc;
+  --borderColor-sponsors-muted: #ed4baf;
   --button-primary-bgColor-rest: #055d20;
   --button-primary-bgColor-hover: #04571e;
   --button-primary-bgColor-active: #03501b;
@@ -247,13 +266,23 @@ html[data-cx-github-primer-themes-gh-light-hc] {
   --diffBlob-deletionWord-bgColor: #a0111f;
   --diffBlob-hunkLine-bgColor: #dff7ff;
   --diffBlob-hunkNum-bgColor-rest: #9cd7ff;
+  --data-blue-color-emphasis: #006edb;
+  --data-orange-color-emphasis: #eb670f;
+  --data-green-color-emphasis: #30a147;
+  --data-yellow-color-emphasis: #b88700;
+  --data-pink-color-emphasis: #ce2c85;
+  --data-purple-color-emphasis: #894ceb;
+  --data-teal-color-emphasis: #179b9b;
+  --data-gray-color-emphasis: #808fa3;
   --prettylights-syntax-comment: #59636e;
   --prettylights-syntax-constant: #023b95;
   --prettylights-syntax-entity: #512598;
   --prettylights-syntax-entity-tag: #023b95;
   --prettylights-syntax-keyword: #a0111f;
   --prettylights-syntax-string: #032563;
+  --prettylights-syntax-string-regexp: #024c1a;
   --prettylights-syntax-variable: #702c00;
+  --prettylights-syntax-brackethighlighter-angle: #59636e;
   --prettylights-syntax-storage-modifier-import: #010409;
   --prettylights-syntax-markup-heading: #023b95;
   --prettylights-syntax-sublimelinter-gutter-mark: #818b98;
@@ -261,6 +290,7 @@ html[data-cx-github-primer-themes-gh-light-hc] {
 
 html[data-cx-github-primer-themes-gh-light-cb] {
   color-scheme: light;
+  --gh-overlay-bg: #ffffff;
   --bgColor-default: #ffffff;
   --bgColor-muted: #f6f8fa;
   --bgColor-inset: #f6f8fa;
@@ -286,6 +316,7 @@ html[data-cx-github-primer-themes-gh-light-cb] {
   --bgColor-closed-emphasis: #59636e;
   --bgColor-done-muted: #fbefff;
   --bgColor-done-emphasis: #8250df;
+  --bgColor-sponsors-muted: #ffeff7;
   --fgColor-default: #1f2328;
   --fgColor-muted: #59636e;
   --fgColor-onEmphasis: #ffffff;
@@ -301,6 +332,7 @@ html[data-cx-github-primer-themes-gh-light-cb] {
   --fgColor-danger: #bc4c00;
   --fgColor-closed: #59636e;
   --fgColor-done: #8250df;
+  --fgColor-sponsors: #bf3989;
   --borderColor-default: #d1d9e0;
   --borderColor-muted: #d1d9e0b3;
   --borderColor-emphasis: #818b98;
@@ -317,10 +349,11 @@ html[data-cx-github-primer-themes-gh-light-cb] {
   --borderColor-open-emphasis: #bc4c00;
   --borderColor-attention-muted: #d4a72c66;
   --borderColor-attention-emphasis: #9a6700;
-  --borderColor-danger-muted: #fff1e5;
+  --borderColor-danger-muted: #fb8f4466;
   --borderColor-danger-emphasis: #bc4c00;
   --borderColor-done-muted: #c297ff66;
   --borderColor-done-emphasis: #8250df;
+  --borderColor-sponsors-muted: #ff80c866;
   --button-primary-bgColor-rest: #0969da;
   --button-primary-bgColor-hover: #0864d1;
   --button-primary-bgColor-active: #075fc8;
@@ -374,13 +407,23 @@ html[data-cx-github-primer-themes-gh-light-cb] {
   --diffBlob-deletionWord-bgColor: #ffd8b5;
   --diffBlob-hunkLine-bgColor: #f6f8fa;
   --diffBlob-hunkNum-bgColor-rest: #e6eaef;
+  --data-blue-color-emphasis: #006edb;
+  --data-orange-color-emphasis: #eb670f;
+  --data-green-color-emphasis: #30a147;
+  --data-yellow-color-emphasis: #b88700;
+  --data-pink-color-emphasis: #ce2c85;
+  --data-purple-color-emphasis: #894ceb;
+  --data-teal-color-emphasis: #179b9b;
+  --data-gray-color-emphasis: #808fa3;
   --prettylights-syntax-comment: #59636e;
   --prettylights-syntax-constant: #0550ae;
   --prettylights-syntax-entity: #6639ba;
   --prettylights-syntax-entity-tag: #0550ae;
   --prettylights-syntax-keyword: #bc4c00;
   --prettylights-syntax-string: #0a3069;
+  --prettylights-syntax-string-regexp: #0550ae;
   --prettylights-syntax-variable: #953800;
+  --prettylights-syntax-brackethighlighter-angle: #59636e;
   --prettylights-syntax-storage-modifier-import: #1f2328;
   --prettylights-syntax-markup-heading: #0550ae;
   --prettylights-syntax-sublimelinter-gutter-mark: #818b98;
@@ -388,6 +431,7 @@ html[data-cx-github-primer-themes-gh-light-cb] {
 
 html[data-cx-github-primer-themes-gh-light-cb-hc] {
   color-scheme: light;
+  --gh-overlay-bg: #ffffff;
   --bgColor-default: #ffffff;
   --bgColor-muted: #e6eaef;
   --bgColor-inset: #eff2f5;
@@ -413,6 +457,7 @@ html[data-cx-github-primer-themes-gh-light-cb-hc] {
   --bgColor-closed-emphasis: #454c54;
   --bgColor-done-muted: #faf0fe;
   --bgColor-done-emphasis: #622cbc;
+  --bgColor-sponsors-muted: #feeff7;
   --fgColor-default: #010409;
   --fgColor-muted: #393f46;
   --fgColor-onEmphasis: #ffffff;
@@ -428,6 +473,7 @@ html[data-cx-github-primer-themes-gh-light-cb-hc] {
   --fgColor-danger: #702c00;
   --fgColor-closed: #393f46;
   --fgColor-done: #512598;
+  --fgColor-sponsors: #7d0c57;
   --borderColor-default: #454c54;
   --borderColor-muted: #454c54;
   --borderColor-emphasis: #454c54;
@@ -448,6 +494,7 @@ html[data-cx-github-primer-themes-gh-light-cb-hc] {
   --borderColor-danger-emphasis: #873800;
   --borderColor-done-muted: #a371f7;
   --borderColor-done-emphasis: #622cbc;
+  --borderColor-sponsors-muted: #ed4baf;
   --button-primary-bgColor-rest: #0349b4;
   --button-primary-bgColor-hover: #0864d1;
   --button-primary-bgColor-active: #075fc8;
@@ -501,13 +548,23 @@ html[data-cx-github-primer-themes-gh-light-cb-hc] {
   --diffBlob-deletionWord-bgColor: #873800;
   --diffBlob-hunkLine-bgColor: #f6f8fa;
   --diffBlob-hunkNum-bgColor-rest: #e6eaef;
+  --data-blue-color-emphasis: #006edb;
+  --data-orange-color-emphasis: #eb670f;
+  --data-green-color-emphasis: #30a147;
+  --data-yellow-color-emphasis: #b88700;
+  --data-pink-color-emphasis: #ce2c85;
+  --data-purple-color-emphasis: #894ceb;
+  --data-teal-color-emphasis: #179b9b;
+  --data-gray-color-emphasis: #808fa3;
   --prettylights-syntax-comment: #59636e;
   --prettylights-syntax-constant: #023b95;
   --prettylights-syntax-entity: #512598;
   --prettylights-syntax-entity-tag: #023b95;
   --prettylights-syntax-keyword: #873800;
   --prettylights-syntax-string: #032563;
+  --prettylights-syntax-string-regexp: #023b95;
   --prettylights-syntax-variable: #702c00;
+  --prettylights-syntax-brackethighlighter-angle: #59636e;
   --prettylights-syntax-storage-modifier-import: #010409;
   --prettylights-syntax-markup-heading: #023b95;
   --prettylights-syntax-sublimelinter-gutter-mark: #818b98;
@@ -515,6 +572,7 @@ html[data-cx-github-primer-themes-gh-light-cb-hc] {
 
 html[data-cx-github-primer-themes-gh-light-trit] {
   color-scheme: light;
+  --gh-overlay-bg: #ffffff;
   --bgColor-default: #ffffff;
   --bgColor-muted: #f6f8fa;
   --bgColor-inset: #f6f8fa;
@@ -540,6 +598,7 @@ html[data-cx-github-primer-themes-gh-light-trit] {
   --bgColor-closed-emphasis: #59636e;
   --bgColor-done-muted: #fbefff;
   --bgColor-done-emphasis: #8250df;
+  --bgColor-sponsors-muted: #ffeff7;
   --fgColor-default: #1f2328;
   --fgColor-muted: #59636e;
   --fgColor-onEmphasis: #ffffff;
@@ -555,6 +614,7 @@ html[data-cx-github-primer-themes-gh-light-trit] {
   --fgColor-danger: #d1242f;
   --fgColor-closed: #59636e;
   --fgColor-done: #8250df;
+  --fgColor-sponsors: #bf3989;
   --borderColor-default: #d1d9e0;
   --borderColor-muted: #d1d9e0b3;
   --borderColor-emphasis: #818b98;
@@ -575,6 +635,7 @@ html[data-cx-github-primer-themes-gh-light-trit] {
   --borderColor-danger-emphasis: #cf222e;
   --borderColor-done-muted: #c297ff66;
   --borderColor-done-emphasis: #8250df;
+  --borderColor-sponsors-muted: #ff80c866;
   --button-primary-bgColor-rest: #0969da;
   --button-primary-bgColor-hover: #0864d1;
   --button-primary-bgColor-active: #075fc8;
@@ -628,13 +689,23 @@ html[data-cx-github-primer-themes-gh-light-trit] {
   --diffBlob-deletionWord-bgColor: #ffcecb;
   --diffBlob-hunkLine-bgColor: #f6f8fa;
   --diffBlob-hunkNum-bgColor-rest: #e6eaef;
+  --data-blue-color-emphasis: #006edb;
+  --data-orange-color-emphasis: #eb670f;
+  --data-green-color-emphasis: #30a147;
+  --data-yellow-color-emphasis: #b88700;
+  --data-pink-color-emphasis: #ce2c85;
+  --data-purple-color-emphasis: #894ceb;
+  --data-teal-color-emphasis: #179b9b;
+  --data-gray-color-emphasis: #808fa3;
   --prettylights-syntax-comment: #59636e;
   --prettylights-syntax-constant: #0550ae;
   --prettylights-syntax-entity: #6639ba;
   --prettylights-syntax-entity-tag: #0550ae;
   --prettylights-syntax-keyword: #cf222e;
   --prettylights-syntax-string: #0a3069;
+  --prettylights-syntax-string-regexp: #0550ae;
   --prettylights-syntax-variable: #a40e26;
+  --prettylights-syntax-brackethighlighter-angle: #59636e;
   --prettylights-syntax-storage-modifier-import: #1f2328;
   --prettylights-syntax-markup-heading: #0550ae;
   --prettylights-syntax-sublimelinter-gutter-mark: #818b98;
@@ -642,6 +713,7 @@ html[data-cx-github-primer-themes-gh-light-trit] {
 
 html[data-cx-github-primer-themes-gh-light-trit-hc] {
   color-scheme: light;
+  --gh-overlay-bg: #ffffff;
   --bgColor-default: #ffffff;
   --bgColor-muted: #e6eaef;
   --bgColor-inset: #eff2f5;
@@ -667,6 +739,7 @@ html[data-cx-github-primer-themes-gh-light-trit-hc] {
   --bgColor-closed-emphasis: #454c54;
   --bgColor-done-muted: #faf0fe;
   --bgColor-done-emphasis: #622cbc;
+  --bgColor-sponsors-muted: #feeff7;
   --fgColor-default: #010409;
   --fgColor-muted: #393f46;
   --fgColor-onEmphasis: #ffffff;
@@ -682,6 +755,7 @@ html[data-cx-github-primer-themes-gh-light-trit-hc] {
   --fgColor-danger: #86061d;
   --fgColor-closed: #393f46;
   --fgColor-done: #512598;
+  --fgColor-sponsors: #7d0c57;
   --borderColor-default: #454c54;
   --borderColor-muted: #454c54;
   --borderColor-emphasis: #454c54;
@@ -702,6 +776,7 @@ html[data-cx-github-primer-themes-gh-light-trit-hc] {
   --borderColor-danger-emphasis: #a0111f;
   --borderColor-done-muted: #a371f7;
   --borderColor-done-emphasis: #622cbc;
+  --borderColor-sponsors-muted: #ed4baf;
   --button-primary-bgColor-rest: #0349b4;
   --button-primary-bgColor-hover: #0864d1;
   --button-primary-bgColor-active: #075fc8;
@@ -755,13 +830,23 @@ html[data-cx-github-primer-themes-gh-light-trit-hc] {
   --diffBlob-deletionWord-bgColor: #a0111f;
   --diffBlob-hunkLine-bgColor: #f6f8fa;
   --diffBlob-hunkNum-bgColor-rest: #e6eaef;
+  --data-blue-color-emphasis: #006edb;
+  --data-orange-color-emphasis: #eb670f;
+  --data-green-color-emphasis: #30a147;
+  --data-yellow-color-emphasis: #b88700;
+  --data-pink-color-emphasis: #ce2c85;
+  --data-purple-color-emphasis: #894ceb;
+  --data-teal-color-emphasis: #179b9b;
+  --data-gray-color-emphasis: #808fa3;
   --prettylights-syntax-comment: #59636e;
   --prettylights-syntax-constant: #023b95;
   --prettylights-syntax-entity: #512598;
   --prettylights-syntax-entity-tag: #023b95;
   --prettylights-syntax-keyword: #a0111f;
   --prettylights-syntax-string: #032563;
+  --prettylights-syntax-string-regexp: #023b95;
   --prettylights-syntax-variable: #86061d;
+  --prettylights-syntax-brackethighlighter-angle: #59636e;
   --prettylights-syntax-storage-modifier-import: #010409;
   --prettylights-syntax-markup-heading: #023b95;
   --prettylights-syntax-sublimelinter-gutter-mark: #818b98;
@@ -769,6 +854,7 @@ html[data-cx-github-primer-themes-gh-light-trit-hc] {
 
 html[data-cx-github-primer-themes-gh-dark] {
   color-scheme: dark;
+  --gh-overlay-bg: #151b23;
   --bgColor-default: #0d1117;
   --bgColor-muted: #151b23;
   --bgColor-inset: #010409;
@@ -794,6 +880,7 @@ html[data-cx-github-primer-themes-gh-dark] {
   --bgColor-closed-emphasis: #da3633;
   --bgColor-done-muted: #ab7df826;
   --bgColor-done-emphasis: #8957e5;
+  --bgColor-sponsors-muted: #db61a21a;
   --fgColor-default: #f0f6fc;
   --fgColor-muted: #9198a1;
   --fgColor-onEmphasis: #ffffff;
@@ -809,6 +896,7 @@ html[data-cx-github-primer-themes-gh-dark] {
   --fgColor-danger: #f85149;
   --fgColor-closed: #f85149;
   --fgColor-done: #ab7df8;
+  --fgColor-sponsors: #db61a2;
   --borderColor-default: #3d444d;
   --borderColor-muted: #3d444db3;
   --borderColor-emphasis: #656c76;
@@ -829,6 +917,7 @@ html[data-cx-github-primer-themes-gh-dark] {
   --borderColor-danger-emphasis: #da3633;
   --borderColor-done-muted: #ab7df866;
   --borderColor-done-emphasis: #8957e5;
+  --borderColor-sponsors-muted: #db61a266;
   --button-primary-bgColor-rest: #238636;
   --button-primary-bgColor-hover: #29903b;
   --button-primary-bgColor-active: #2e9a40;
@@ -882,13 +971,23 @@ html[data-cx-github-primer-themes-gh-dark] {
   --diffBlob-deletionWord-bgColor: #f8514966;
   --diffBlob-hunkLine-bgColor: #388bfd1a;
   --diffBlob-hunkNum-bgColor-rest: #0c2d6b;
+  --data-blue-color-emphasis: #0576ff;
+  --data-orange-color-emphasis: #984b10;
+  --data-green-color-emphasis: #2f6f37;
+  --data-yellow-color-emphasis: #895906;
+  --data-pink-color-emphasis: #d34591;
+  --data-purple-color-emphasis: #975bf1;
+  --data-teal-color-emphasis: #106c70;
+  --data-gray-color-emphasis: #576270;
   --prettylights-syntax-comment: #9198a1;
   --prettylights-syntax-constant: #79c0ff;
   --prettylights-syntax-entity: #d2a8ff;
   --prettylights-syntax-entity-tag: #7ee787;
   --prettylights-syntax-keyword: #ff7b72;
   --prettylights-syntax-string: #a5d6ff;
+  --prettylights-syntax-string-regexp: #7ee787;
   --prettylights-syntax-variable: #ffa657;
+  --prettylights-syntax-brackethighlighter-angle: #9198a1;
   --prettylights-syntax-storage-modifier-import: #f0f6fc;
   --prettylights-syntax-markup-heading: #1f6feb;
   --prettylights-syntax-sublimelinter-gutter-mark: #3d444d;
@@ -896,6 +995,7 @@ html[data-cx-github-primer-themes-gh-dark] {
 
 html[data-cx-github-primer-themes-gh-dark-hc] {
   color-scheme: dark;
+  --gh-overlay-bg: #010409;
   --bgColor-default: #010409;
   --bgColor-muted: #151b23;
   --bgColor-inset: #010409;
@@ -921,6 +1021,7 @@ html[data-cx-github-primer-themes-gh-dark-hc] {
   --bgColor-closed-emphasis: #ad0116;
   --bgColor-done-muted: #bf8fff26;
   --bgColor-done-emphasis: #6921d7;
+  --bgColor-sponsors-muted: #f87cbd1a;
   --fgColor-default: #ffffff;
   --fgColor-muted: #b7bdc8;
   --fgColor-onEmphasis: #ffffff;
@@ -936,6 +1037,7 @@ html[data-cx-github-primer-themes-gh-dark-hc] {
   --fgColor-danger: #ff9492;
   --fgColor-closed: #ff9492;
   --fgColor-done: #d3abff;
+  --fgColor-sponsors: #ff90c8;
   --borderColor-default: #b7bdc8;
   --borderColor-muted: #b7bdc8;
   --borderColor-emphasis: #b7bdc8;
@@ -956,6 +1058,7 @@ html[data-cx-github-primer-themes-gh-dark-hc] {
   --borderColor-danger-emphasis: #ff6a69;
   --borderColor-done-muted: #bf8fff;
   --borderColor-done-emphasis: #b87fff;
+  --borderColor-sponsors-muted: #f87cbd;
   --button-primary-bgColor-rest: #006222;
   --button-primary-bgColor-hover: #08792b;
   --button-primary-bgColor-active: #109135;
@@ -1009,13 +1112,23 @@ html[data-cx-github-primer-themes-gh-dark-hc] {
   --diffBlob-deletionWord-bgColor: #ad0116;
   --diffBlob-hunkLine-bgColor: #5cacff33;
   --diffBlob-hunkNum-bgColor-rest: #5cacff66;
+  --data-blue-color-emphasis: #0576ff;
+  --data-orange-color-emphasis: #984b10;
+  --data-green-color-emphasis: #2f6f37;
+  --data-yellow-color-emphasis: #895906;
+  --data-pink-color-emphasis: #d34591;
+  --data-purple-color-emphasis: #975bf1;
+  --data-teal-color-emphasis: #106c70;
+  --data-gray-color-emphasis: #576270;
   --prettylights-syntax-comment: #9198a1;
   --prettylights-syntax-constant: #91cbff;
   --prettylights-syntax-entity: #dbb7ff;
   --prettylights-syntax-entity-tag: #72f088;
   --prettylights-syntax-keyword: #ff9492;
   --prettylights-syntax-string: #addcff;
+  --prettylights-syntax-string-regexp: #72f088;
   --prettylights-syntax-variable: #ffb757;
+  --prettylights-syntax-brackethighlighter-angle: #9198a1;
   --prettylights-syntax-storage-modifier-import: #f0f6fc;
   --prettylights-syntax-markup-heading: #409eff;
   --prettylights-syntax-sublimelinter-gutter-mark: #3d444d;
@@ -1023,6 +1136,7 @@ html[data-cx-github-primer-themes-gh-dark-hc] {
 
 html[data-cx-github-primer-themes-gh-dark-cb] {
   color-scheme: dark;
+  --gh-overlay-bg: #151b23;
   --bgColor-default: #0d1117;
   --bgColor-muted: #151b23;
   --bgColor-inset: #010409;
@@ -1048,6 +1162,7 @@ html[data-cx-github-primer-themes-gh-dark-cb] {
   --bgColor-closed-emphasis: #656c76;
   --bgColor-done-muted: #ab7df826;
   --bgColor-done-emphasis: #8957e5;
+  --bgColor-sponsors-muted: #db61a21a;
   --fgColor-default: #f0f6fc;
   --fgColor-muted: #9198a1;
   --fgColor-onEmphasis: #ffffff;
@@ -1063,6 +1178,7 @@ html[data-cx-github-primer-themes-gh-dark-cb] {
   --fgColor-danger: #f0883e;
   --fgColor-closed: #9198a1;
   --fgColor-done: #b7bdc8;
+  --fgColor-sponsors: #db61a2;
   --borderColor-default: #3d444d;
   --borderColor-muted: #3d444db3;
   --borderColor-emphasis: #656c76;
@@ -1083,6 +1199,7 @@ html[data-cx-github-primer-themes-gh-dark-cb] {
   --borderColor-danger-emphasis: #bd561d;
   --borderColor-done-muted: #ab7df866;
   --borderColor-done-emphasis: #8957e5;
+  --borderColor-sponsors-muted: #db61a266;
   --button-primary-bgColor-rest: #1f6feb;
   --button-primary-bgColor-hover: #2a7aef;
   --button-primary-bgColor-active: #3685f3;
@@ -1136,13 +1253,23 @@ html[data-cx-github-primer-themes-gh-dark-cb] {
   --diffBlob-deletionWord-bgColor: #db6d2866;
   --diffBlob-hunkLine-bgColor: #212830;
   --diffBlob-hunkNum-bgColor-rest: #2f3742;
+  --data-blue-color-emphasis: #0576ff;
+  --data-orange-color-emphasis: #984b10;
+  --data-green-color-emphasis: #2f6f37;
+  --data-yellow-color-emphasis: #895906;
+  --data-pink-color-emphasis: #d34591;
+  --data-purple-color-emphasis: #975bf1;
+  --data-teal-color-emphasis: #106c70;
+  --data-gray-color-emphasis: #576270;
   --prettylights-syntax-comment: #9198a1;
   --prettylights-syntax-constant: #79c0ff;
   --prettylights-syntax-entity: #d2a8ff;
   --prettylights-syntax-entity-tag: #a5d6ff;
   --prettylights-syntax-keyword: #f0883e;
   --prettylights-syntax-string: #a5d6ff;
+  --prettylights-syntax-string-regexp: #a5d6ff;
   --prettylights-syntax-variable: #ffa657;
+  --prettylights-syntax-brackethighlighter-angle: #9198a1;
   --prettylights-syntax-storage-modifier-import: #f0f6fc;
   --prettylights-syntax-markup-heading: #1f6feb;
   --prettylights-syntax-sublimelinter-gutter-mark: #3d444d;
@@ -1150,6 +1277,7 @@ html[data-cx-github-primer-themes-gh-dark-cb] {
 
 html[data-cx-github-primer-themes-gh-dark-cb-hc] {
   color-scheme: dark;
+  --gh-overlay-bg: #010409;
   --bgColor-default: #010409;
   --bgColor-muted: #151b23;
   --bgColor-inset: #010409;
@@ -1169,12 +1297,13 @@ html[data-cx-github-primer-themes-gh-dark-cb-hc] {
   --bgColor-attention-emphasis: #7b4900;
   --bgColor-severe-muted: #f48b251a;
   --bgColor-severe-emphasis: #8f3c00;
-  --bgColor-danger-muted: #ff80801a;
+  --bgColor-danger-muted: #f48b251a;
   --bgColor-danger-emphasis: #8f3c00;
   --bgColor-closed-muted: #2128301a;
   --bgColor-closed-emphasis: #3d444d;
   --bgColor-done-muted: #bf8fff26;
   --bgColor-done-emphasis: #6921d7;
+  --bgColor-sponsors-muted: #f87cbd1a;
   --fgColor-default: #ffffff;
   --fgColor-muted: #b7bdc8;
   --fgColor-onEmphasis: #ffffff;
@@ -1190,6 +1319,7 @@ html[data-cx-github-primer-themes-gh-dark-cb-hc] {
   --fgColor-danger: #ffb757;
   --fgColor-closed: #b7bdc8;
   --fgColor-done: #d3abff;
+  --fgColor-sponsors: #ff90c8;
   --borderColor-default: #b7bdc8;
   --borderColor-muted: #b7bdc8;
   --borderColor-emphasis: #b7bdc8;
@@ -1210,6 +1340,7 @@ html[data-cx-github-primer-themes-gh-dark-cb-hc] {
   --borderColor-danger-emphasis: #e7811d;
   --borderColor-done-muted: #bf8fff;
   --borderColor-done-emphasis: #b87fff;
+  --borderColor-sponsors-muted: #f87cbd;
   --button-primary-bgColor-rest: #194fb1;
   --button-primary-bgColor-hover: #2a7aef;
   --button-primary-bgColor-active: #3685f3;
@@ -1257,19 +1388,29 @@ html[data-cx-github-primer-themes-gh-dark-cb-hc] {
   --diffBlob-additionNum-bgColor: #71b7ff4d;
   --diffBlob-additionNum-fgColor: #ffffff;
   --diffBlob-additionWord-bgColor: #194fb1;
-  --diffBlob-deletionLine-bgColor: #ff808033;
+  --diffBlob-deletionLine-bgColor: #f48b2533;
   --diffBlob-deletionNum-bgColor: #f48b254d;
   --diffBlob-deletionNum-fgColor: #ffffff;
   --diffBlob-deletionWord-bgColor: #f48b2566;
   --diffBlob-hunkLine-bgColor: #212830;
   --diffBlob-hunkNum-bgColor-rest: #2f3742;
+  --data-blue-color-emphasis: #0576ff;
+  --data-orange-color-emphasis: #984b10;
+  --data-green-color-emphasis: #2f6f37;
+  --data-yellow-color-emphasis: #895906;
+  --data-pink-color-emphasis: #d34591;
+  --data-purple-color-emphasis: #975bf1;
+  --data-teal-color-emphasis: #106c70;
+  --data-gray-color-emphasis: #576270;
   --prettylights-syntax-comment: #9198a1;
   --prettylights-syntax-constant: #91cbff;
   --prettylights-syntax-entity: #dbb7ff;
   --prettylights-syntax-entity-tag: #addcff;
   --prettylights-syntax-keyword: #fe9a2d;
   --prettylights-syntax-string: #addcff;
+  --prettylights-syntax-string-regexp: #addcff;
   --prettylights-syntax-variable: #ffb757;
+  --prettylights-syntax-brackethighlighter-angle: #9198a1;
   --prettylights-syntax-storage-modifier-import: #f0f6fc;
   --prettylights-syntax-markup-heading: #409eff;
   --prettylights-syntax-sublimelinter-gutter-mark: #3d444d;
@@ -1277,6 +1418,7 @@ html[data-cx-github-primer-themes-gh-dark-cb-hc] {
 
 html[data-cx-github-primer-themes-gh-dark-trit] {
   color-scheme: dark;
+  --gh-overlay-bg: #151b23;
   --bgColor-default: #0d1117;
   --bgColor-muted: #151b23;
   --bgColor-inset: #010409;
@@ -1302,6 +1444,7 @@ html[data-cx-github-primer-themes-gh-dark-trit] {
   --bgColor-closed-emphasis: #656c76;
   --bgColor-done-muted: #ab7df826;
   --bgColor-done-emphasis: #8957e5;
+  --bgColor-sponsors-muted: #db61a21a;
   --fgColor-default: #f0f6fc;
   --fgColor-muted: #9198a1;
   --fgColor-onEmphasis: #ffffff;
@@ -1317,6 +1460,7 @@ html[data-cx-github-primer-themes-gh-dark-trit] {
   --fgColor-danger: #f85149;
   --fgColor-closed: #9198a1;
   --fgColor-done: #ab7df8;
+  --fgColor-sponsors: #db61a2;
   --borderColor-default: #3d444d;
   --borderColor-muted: #3d444db3;
   --borderColor-emphasis: #656c76;
@@ -1337,6 +1481,7 @@ html[data-cx-github-primer-themes-gh-dark-trit] {
   --borderColor-danger-emphasis: #da3633;
   --borderColor-done-muted: #ab7df866;
   --borderColor-done-emphasis: #8957e5;
+  --borderColor-sponsors-muted: #db61a266;
   --button-primary-bgColor-rest: #1f6feb;
   --button-primary-bgColor-hover: #2a7aef;
   --button-primary-bgColor-active: #3685f3;
@@ -1390,13 +1535,23 @@ html[data-cx-github-primer-themes-gh-dark-trit] {
   --diffBlob-deletionWord-bgColor: #f8514966;
   --diffBlob-hunkLine-bgColor: #212830;
   --diffBlob-hunkNum-bgColor-rest: #2f3742;
+  --data-blue-color-emphasis: #0576ff;
+  --data-orange-color-emphasis: #984b10;
+  --data-green-color-emphasis: #2f6f37;
+  --data-yellow-color-emphasis: #895906;
+  --data-pink-color-emphasis: #d34591;
+  --data-purple-color-emphasis: #975bf1;
+  --data-teal-color-emphasis: #106c70;
+  --data-gray-color-emphasis: #576270;
   --prettylights-syntax-comment: #9198a1;
   --prettylights-syntax-constant: #79c0ff;
   --prettylights-syntax-entity: #d2a8ff;
   --prettylights-syntax-entity-tag: #a5d6ff;
   --prettylights-syntax-keyword: #ff7b72;
   --prettylights-syntax-string: #a5d6ff;
+  --prettylights-syntax-string-regexp: #a5d6ff;
   --prettylights-syntax-variable: #ffa198;
+  --prettylights-syntax-brackethighlighter-angle: #9198a1;
   --prettylights-syntax-storage-modifier-import: #f0f6fc;
   --prettylights-syntax-markup-heading: #1f6feb;
   --prettylights-syntax-sublimelinter-gutter-mark: #3d444d;
@@ -1404,6 +1559,7 @@ html[data-cx-github-primer-themes-gh-dark-trit] {
 
 html[data-cx-github-primer-themes-gh-dark-trit-hc] {
   color-scheme: dark;
+  --gh-overlay-bg: #010409;
   --bgColor-default: #010409;
   --bgColor-muted: #151b23;
   --bgColor-inset: #010409;
@@ -1421,14 +1577,15 @@ html[data-cx-github-primer-themes-gh-dark-trit-hc] {
   --bgColor-open-emphasis: #ad0116;
   --bgColor-attention-muted: #edaa2726;
   --bgColor-attention-emphasis: #7b4900;
-  --bgColor-severe-muted: #f48b251a;
+  --bgColor-severe-muted: #ff80801a;
   --bgColor-severe-emphasis: #ad0116;
   --bgColor-danger-muted: #ff80801a;
   --bgColor-danger-emphasis: #ad0116;
-  --bgColor-closed-muted: #ff80801a;
+  --bgColor-closed-muted: #2128301a;
   --bgColor-closed-emphasis: #3d444d;
   --bgColor-done-muted: #bf8fff26;
   --bgColor-done-emphasis: #6921d7;
+  --bgColor-sponsors-muted: #f87cbd1a;
   --fgColor-default: #ffffff;
   --fgColor-muted: #b7bdc8;
   --fgColor-onEmphasis: #ffffff;
@@ -1444,6 +1601,7 @@ html[data-cx-github-primer-themes-gh-dark-trit-hc] {
   --fgColor-danger: #ff9492;
   --fgColor-closed: #b7bdc8;
   --fgColor-done: #d3abff;
+  --fgColor-sponsors: #ff90c8;
   --borderColor-default: #b7bdc8;
   --borderColor-muted: #b7bdc8;
   --borderColor-emphasis: #b7bdc8;
@@ -1464,6 +1622,7 @@ html[data-cx-github-primer-themes-gh-dark-trit-hc] {
   --borderColor-danger-emphasis: #ff6a69;
   --borderColor-done-muted: #bf8fff;
   --borderColor-done-emphasis: #b87fff;
+  --borderColor-sponsors-muted: #f87cbd;
   --button-primary-bgColor-rest: #194fb1;
   --button-primary-bgColor-hover: #2a7aef;
   --button-primary-bgColor-active: #3685f3;
@@ -1517,13 +1676,23 @@ html[data-cx-github-primer-themes-gh-dark-trit-hc] {
   --diffBlob-deletionWord-bgColor: #ad0116;
   --diffBlob-hunkLine-bgColor: #212830;
   --diffBlob-hunkNum-bgColor-rest: #2f3742;
+  --data-blue-color-emphasis: #0576ff;
+  --data-orange-color-emphasis: #984b10;
+  --data-green-color-emphasis: #2f6f37;
+  --data-yellow-color-emphasis: #895906;
+  --data-pink-color-emphasis: #d34591;
+  --data-purple-color-emphasis: #975bf1;
+  --data-teal-color-emphasis: #106c70;
+  --data-gray-color-emphasis: #576270;
   --prettylights-syntax-comment: #9198a1;
   --prettylights-syntax-constant: #91cbff;
   --prettylights-syntax-entity: #dbb7ff;
   --prettylights-syntax-entity-tag: #addcff;
   --prettylights-syntax-keyword: #ff9492;
   --prettylights-syntax-string: #addcff;
+  --prettylights-syntax-string-regexp: #addcff;
   --prettylights-syntax-variable: #ffb1af;
+  --prettylights-syntax-brackethighlighter-angle: #9198a1;
   --prettylights-syntax-storage-modifier-import: #f0f6fc;
   --prettylights-syntax-markup-heading: #409eff;
   --prettylights-syntax-sublimelinter-gutter-mark: #3d444d;
@@ -1531,6 +1700,7 @@ html[data-cx-github-primer-themes-gh-dark-trit-hc] {
 
 html[data-cx-github-primer-themes-gh-soft-dark] {
   color-scheme: dark;
+  --gh-overlay-bg: #2a313c;
   --bgColor-default: #212830;
   --bgColor-muted: #262c36;
   --bgColor-inset: #151b23;
@@ -1556,6 +1726,7 @@ html[data-cx-github-primer-themes-gh-soft-dark] {
   --bgColor-closed-emphasis: #c93c37;
   --bgColor-done-muted: #986ee226;
   --bgColor-done-emphasis: #8256d0;
+  --bgColor-sponsors-muted: #c961981a;
   --fgColor-default: #d1d7e0;
   --fgColor-muted: #9198a1;
   --fgColor-onEmphasis: #f0f6fc;
@@ -1571,6 +1742,7 @@ html[data-cx-github-primer-themes-gh-soft-dark] {
   --fgColor-danger: #e5534b;
   --fgColor-closed: #e5534b;
   --fgColor-done: #986ee2;
+  --fgColor-sponsors: #c96198;
   --borderColor-default: #3d444d;
   --borderColor-muted: #3d444db3;
   --borderColor-emphasis: #656c76;
@@ -1591,6 +1763,7 @@ html[data-cx-github-primer-themes-gh-soft-dark] {
   --borderColor-danger-emphasis: #c93c37;
   --borderColor-done-muted: #986ee266;
   --borderColor-done-emphasis: #8256d0;
+  --borderColor-sponsors-muted: #c9619866;
   --button-primary-bgColor-rest: #347d39;
   --button-primary-bgColor-hover: #3b8640;
   --button-primary-bgColor-active: #428f46;
@@ -1618,7 +1791,7 @@ html[data-cx-github-primer-themes-gh-soft-dark] {
   --control-transparent-bgColor-hover: #656c7626;
   --control-transparent-bgColor-active: #656c7633;
   --control-transparent-bgColor-selected: #656c761a;
-  --focus-outlineColor: #316dca;
+  --focus-outlineColor: #478be6;
   --overlay-bgColor: #2a313c;
   --overlay-borderColor: #3d444db3;
   --overlay-backdrop-bgColor: #262c3666;
@@ -1644,13 +1817,23 @@ html[data-cx-github-primer-themes-gh-soft-dark] {
   --diffBlob-deletionWord-bgColor: #e5534b66;
   --diffBlob-hunkLine-bgColor: #4184e41a;
   --diffBlob-hunkNum-bgColor-rest: #143d79;
+  --data-blue-color-emphasis: #0576ff;
+  --data-orange-color-emphasis: #984b10;
+  --data-green-color-emphasis: #2f6f37;
+  --data-yellow-color-emphasis: #895906;
+  --data-pink-color-emphasis: #d34591;
+  --data-purple-color-emphasis: #975bf1;
+  --data-teal-color-emphasis: #106c70;
+  --data-gray-color-emphasis: #576270;
   --prettylights-syntax-comment: #9198a1;
   --prettylights-syntax-constant: #6cb6ff;
   --prettylights-syntax-entity: #dcbdfb;
   --prettylights-syntax-entity-tag: #8ddb8c;
   --prettylights-syntax-keyword: #f47067;
   --prettylights-syntax-string: #96d0ff;
+  --prettylights-syntax-string-regexp: #8ddb8c;
   --prettylights-syntax-variable: #f69d50;
+  --prettylights-syntax-brackethighlighter-angle: #9198a1;
   --prettylights-syntax-storage-modifier-import: #f0f6fc;
   --prettylights-syntax-markup-heading: #316dca;
   --prettylights-syntax-sublimelinter-gutter-mark: #3d444d;
@@ -1658,6 +1841,7 @@ html[data-cx-github-primer-themes-gh-soft-dark] {
 
 html[data-cx-github-primer-themes-gh-soft-dark-hc] {
   color-scheme: dark;
+  --gh-overlay-bg: #262c36;
   --bgColor-default: #212830;
   --bgColor-muted: #262c36;
   --bgColor-inset: #151b23;
@@ -1683,6 +1867,7 @@ html[data-cx-github-primer-themes-gh-soft-dark-hc] {
   --bgColor-closed-emphasis: #922323;
   --bgColor-done-muted: #986ee226;
   --bgColor-done-emphasis: #5936a2;
+  --bgColor-sponsors-muted: #c961981a;
   --fgColor-default: #f0f6fc;
   --fgColor-muted: #b7bdc8;
   --fgColor-onEmphasis: #ffffff;
@@ -1698,6 +1883,7 @@ html[data-cx-github-primer-themes-gh-soft-dark-hc] {
   --fgColor-danger: #ffb8b0;
   --fgColor-closed: #ffb8b0;
   --fgColor-done: #dcbdfb;
+  --fgColor-sponsors: #ffb3d8;
   --borderColor-default: #b7bdc8;
   --borderColor-muted: #b7bdc8;
   --borderColor-emphasis: #b7bdc8;
@@ -1718,6 +1904,7 @@ html[data-cx-github-primer-themes-gh-soft-dark-hc] {
   --borderColor-danger-emphasis: #ff938a;
   --borderColor-done-muted: #dcbdfb;
   --borderColor-done-emphasis: #dcbdfb;
+  --borderColor-sponsors-muted: #fc8dc7;
   --button-primary-bgColor-rest: #245829;
   --button-primary-bgColor-hover: #2b6a30;
   --button-primary-bgColor-active: #347d39;
@@ -1771,45 +1958,84 @@ html[data-cx-github-primer-themes-gh-soft-dark-hc] {
   --diffBlob-deletionWord-bgColor: #e5534b66;
   --diffBlob-hunkLine-bgColor: #4184e41a;
   --diffBlob-hunkNum-bgColor-rest: #143d79;
+  --data-blue-color-emphasis: #0576ff;
+  --data-orange-color-emphasis: #984b10;
+  --data-green-color-emphasis: #2f6f37;
+  --data-yellow-color-emphasis: #895906;
+  --data-pink-color-emphasis: #d34591;
+  --data-purple-color-emphasis: #975bf1;
+  --data-teal-color-emphasis: #106c70;
+  --data-gray-color-emphasis: #576270;
   --prettylights-syntax-comment: #9198a1;
   --prettylights-syntax-constant: #6cb6ff;
   --prettylights-syntax-entity: #dcbdfb;
   --prettylights-syntax-entity-tag: #8ddb8c;
   --prettylights-syntax-keyword: #f47067;
   --prettylights-syntax-string: #96d0ff;
+  --prettylights-syntax-string-regexp: #8ddb8c;
   --prettylights-syntax-variable: #f69d50;
+  --prettylights-syntax-brackethighlighter-angle: #9198a1;
   --prettylights-syntax-storage-modifier-import: #f0f6fc;
   --prettylights-syntax-markup-heading: #316dca;
   --prettylights-syntax-sublimelinter-gutter-mark: #3d444d;
 }
 
-/* Map official GitHub Primer tokens onto Codex Desktop & codexhost settings surfaces */
+/* Surface hierarchy on Codex Desktop (Standard default vs Dashboard) */
+html[data-cx-github-primer-themes-gh-active] {
+  --gh-canvas-bg: var(--bgColor-default);
+  --gh-sidebar-bg: var(--bgColor-inset);
+  --gh-card-bg: var(--bgColor-muted);
+  --gh-input-bg: var(--bgColor-muted);
+  --gh-subpanel-bg: var(--bgColor-inset);
+}
+
+html[data-cx-github-primer-themes-gh-active][data-cx-github-primer-themes-gh-scheme-light] {
+  --gh-input-bg: var(--bgColor-default);
+}
+
+html[data-cx-github-primer-themes-gh-active][data-cx-github-primer-themes-gh-layout-dashboard] {
+  --gh-canvas-bg: var(--bgColor-inset);
+  --gh-sidebar-bg: var(--bgColor-default);
+  --gh-card-bg: var(--bgColor-default);
+  --gh-input-bg: var(--bgColor-default);
+  --gh-subpanel-bg: var(--bgColor-muted);
+}
+
+/* Map official GitHub Primer tokens onto Codex Desktop & codexhost v0.65+ renderer-extension surfaces */
 html[data-cx-github-primer-themes-gh-active],
 html[data-cx-github-primer-themes-gh-active] body,
 html[data-cx-github-primer-themes-gh-active].dark,
 html[data-cx-github-primer-themes-gh-active].light,
 html[data-cx-github-primer-themes-gh-active][data-theme="dark"],
 html[data-cx-github-primer-themes-gh-active][data-theme="light"] {
-  /* Core Codex Desktop semantic color tokens (matches GitHub Dashboard hierarchy) */
-  --color-background-default: var(--bgColor-inset);
-  --color-background-primary: var(--bgColor-inset);
-  --color-background-secondary: var(--bgColor-default);
-  --color-background-surface: var(--bgColor-default);
-  --color-background-surface-primary: var(--bgColor-default);
+  /* Core Codex Desktop semantic color tokens */
+  --color-background-default: var(--gh-canvas-bg);
+  --color-background-primary: var(--gh-canvas-bg);
+  --color-background-secondary: var(--gh-card-bg);
+  --color-background-sidebar: var(--gh-sidebar-bg);
+  --color-background-surface: var(--gh-card-bg);
+  --color-background-surface-primary: var(--gh-card-bg);
   --color-background-surface-secondary: var(--bgColor-muted);
-  --color-background-surface-tertiary: var(--bgColor-inset);
-  --color-background-elevated: var(--overlay-bgColor);
+  --color-background-surface-tertiary: var(--gh-subpanel-bg);
+  --color-background-elevated: var(--gh-overlay-bg);
   --color-background-inset: var(--bgColor-inset);
   --color-background-hover: var(--control-transparent-bgColor-hover);
   --color-background-active: var(--control-transparent-bgColor-active);
+  --color-background-secondary-ghost-hover: var(--control-transparent-bgColor-hover);
+  --color-background-secondary-ghost-active: var(--control-transparent-bgColor-active);
   --color-background-selected: var(--bgColor-accent-muted);
   --color-background-accent: var(--bgColor-accent-emphasis);
   --color-background-danger: var(--bgColor-danger-muted);
   --color-background-success: var(--bgColor-success-muted);
   --color-background-warning: var(--bgColor-attention-muted);
+  --color-background-warning-solid: var(--bgColor-attention-emphasis);
+  --color-list-hover-background: var(--control-transparent-bgColor-hover);
+  --app-color-accent-orange: var(--fgColor-attention);
 
   --color-text-primary: var(--fgColor-default);
   --color-text-secondary: var(--fgColor-muted);
+  --color-text-secondary-ghost: var(--fgColor-muted);
+  --color-text-secondary-ghost-hover: var(--fgColor-default);
   --color-text-tertiary: var(--fgColor-muted);
   --color-text-muted: var(--fgColor-muted);
   --color-text-disabled: var(--fgColor-disabled);
@@ -1826,17 +2052,18 @@ html[data-cx-github-primer-themes-gh-active][data-theme="light"] {
   --color-border-muted: var(--borderColor-muted);
   --color-border-strong: var(--borderColor-emphasis);
   --color-border-accent: var(--borderColor-accent-emphasis);
+  --color-border-focus: var(--focus-outlineColor);
   --color-border-danger: var(--borderColor-danger-emphasis);
 
   /* Codex Desktop --color-token-* variables */
-  --color-token-bg-primary: var(--bgColor-inset);
-  --color-token-bg-secondary: var(--bgColor-default);
+  --color-token-bg-primary: var(--gh-canvas-bg);
+  --color-token-bg-secondary: var(--gh-card-bg);
   --color-token-bg-tertiary: var(--bgColor-muted);
-  --color-token-bg-elevated: var(--overlay-bgColor);
-  --color-token-side-bar-background: var(--bgColor-default);
-  --color-token-editor-background: var(--bgColor-inset);
-  --color-token-input-background: var(--bgColor-default);
-  --color-token-dropdown-background: var(--overlay-bgColor);
+  --color-token-bg-elevated: var(--gh-overlay-bg);
+  --color-token-side-bar-background: var(--gh-sidebar-bg);
+  --color-token-editor-background: var(--gh-canvas-bg);
+  --color-token-input-background: var(--gh-input-bg);
+  --color-token-dropdown-background: var(--gh-overlay-bg);
   --color-token-list-hover-background: var(--control-transparent-bgColor-hover);
   --color-token-list-active-background: var(--control-transparent-bgColor-selected);
   --color-token-text-primary: var(--fgColor-default);
@@ -1852,10 +2079,19 @@ html[data-cx-github-primer-themes-gh-active][data-theme="light"] {
   --color-token-diff-added-background: var(--diffBlob-additionLine-bgColor);
   --color-token-diff-removed-background: var(--diffBlob-deletionLine-bgColor);
 
-  /* codexhost Settings shell & extension page variables */
-  --settings-bg: var(--bgColor-default);
-  --settings-sidebar: var(--bgColor-inset);
-  --settings-panel: var(--bgColor-default);
+  /* Bridge --dsw-alias-state-business-primary for shell.css --settings-focus */
+  --dsw-alias-state-business-primary: var(--focus-outlineColor);
+
+  /* codexhost v0.65+ Settings shell (all 40 tokens) */
+  --settings-bg: var(--gh-canvas-bg);
+  --settings-sidebar: var(--gh-sidebar-bg);
+  --settings-panel: var(--gh-card-bg);
+  --settings-card-radius: 6px;
+  --settings-card-shadow: 0 0 0 1px var(--borderColor-default);
+  --settings-control-fill: var(--control-bgColor-rest);
+  --settings-control-shadow: 0 0 0 1px var(--control-borderColor-rest);
+  --settings-control-shadow-hover: 0 0 0 1px var(--borderColor-emphasis);
+  --settings-subpanel-fill: var(--gh-subpanel-bg);
   --settings-surface: var(--bgColor-muted);
   --settings-surface-hover: var(--control-bgColor-hover);
   --settings-inset: var(--bgColor-inset);
@@ -1870,6 +2106,9 @@ html[data-cx-github-primer-themes-gh-active][data-theme="light"] {
   --settings-primary: var(--button-primary-bgColor-rest);
   --settings-primary-hover: var(--button-primary-bgColor-hover);
   --settings-primary-text: var(--button-primary-fgColor-rest);
+  --settings-tinted-fill: var(--bgColor-accent-muted);
+  --settings-tinted-hover: color-mix(in srgb, var(--bgColor-accent-emphasis) 20%, transparent);
+  --settings-tinted-label: var(--fgColor-accent);
   --settings-warning: var(--fgColor-attention);
   --settings-warning-bg: var(--bgColor-attention-muted);
   --settings-warning-border: var(--borderColor-attention-muted);
@@ -1877,10 +2116,16 @@ html[data-cx-github-primer-themes-gh-active][data-theme="light"] {
   --settings-danger-bg: var(--bgColor-danger-muted);
   --settings-danger-border: var(--borderColor-danger-muted);
   --settings-success: var(--fgColor-success);
+  --settings-backdrop: var(--overlay-backdrop-bgColor);
+  --settings-modal-border: var(--overlay-borderColor);
+  --settings-modal-shadow-ambient: rgba(1, 4, 9, 0.45);
+  --settings-modal-shadow-key: rgba(1, 4, 9, 0.25);
+  --settings-modal-highlight: transparent;
+  --settings-skeleton: var(--bgColor-neutral-muted);
 
   /* Standard codexhost extension surface variables */
-  --cx-page-bg: var(--bgColor-default);
-  --cx-page-surface: var(--bgColor-muted);
+  --cx-page-bg: var(--gh-canvas-bg);
+  --cx-page-surface: var(--gh-card-bg);
   --cx-page-text: var(--fgColor-default);
   --cx-page-text-muted: var(--fgColor-muted);
   --cx-page-border: var(--borderColor-default);
@@ -1890,7 +2135,7 @@ html[data-cx-github-primer-themes-gh-active][data-theme="light"] {
 
   /* Syntax highlighting (Shiki / PrettyLights alignment) */
   --shiki-foreground: var(--fgColor-default);
-  --shiki-background: var(--bgColor-muted);
+  --shiki-background: var(--gh-card-bg);
   --shiki-token-constant: var(--prettylights-syntax-constant);
   --shiki-token-string: var(--prettylights-syntax-string);
   --shiki-token-comment: var(--prettylights-syntax-comment);
@@ -1898,10 +2143,10 @@ html[data-cx-github-primer-themes-gh-active][data-theme="light"] {
   --shiki-token-parameter: var(--prettylights-syntax-variable);
   --shiki-token-function: var(--prettylights-syntax-entity);
   --shiki-token-string-expression: var(--prettylights-syntax-entity-tag);
-  --shiki-token-punctuation: var(--fgColor-default);
+  --shiki-token-punctuation: var(--prettylights-syntax-brackethighlighter-angle);
   --shiki-token-link: var(--fgColor-link);
 
-  background-color: var(--bgColor-default);
+  background-color: var(--gh-canvas-bg);
   color: var(--fgColor-default);
 }
 
@@ -1910,8 +2155,8 @@ html[data-cx-github-primer-themes-gh-active] ::selection {
 }
 
 html[data-cx-github-primer-themes-gh-active] ::-webkit-scrollbar {
-  width: 8px;
-  height: 8px;
+  width: 6px;
+  height: 6px;
 }
 
 html[data-cx-github-primer-themes-gh-active] ::-webkit-scrollbar-track {

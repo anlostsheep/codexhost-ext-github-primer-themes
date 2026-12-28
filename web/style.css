@@ -1,18 +1,14 @@
 /*
- * Generated from GitHub's official @primer/primitives@11.10.0
+ * Generated from GitHub's official @primer/primitives@11.10.1
  * Repository: https://github.com/primer/primitives
+ * Target: codex-host v0.65+ (Web / PWA / Tauri Desktop Shell)
  * Every Primer token below is extracted verbatim from dist/css/functional/themes/*.css.
  * Do not hand-edit; run `node scripts/sync-primer-themes.mjs` to refresh from upstream.
  */
 
 html[data-cx-ext-github-primer-themes-gh-light] {
   color-scheme: light;
-  --gh-canvas-bg: var(--bgColor-inset);
-  --gh-topbar-bg: var(--bgColor-inset);
-  --gh-sidebar-bg: var(--bgColor-default);
-  --gh-card-bg: var(--bgColor-default);
-  --gh-input-bg: var(--bgColor-default);
-  --gh-sidebar-active-bg: var(--bgColor-neutral-muted);
+  --gh-overlay-bg: #ffffff;
   --bgColor-default: #ffffff;
   --bgColor-muted: #f6f8fa;
   --bgColor-inset: #f6f8fa;
@@ -38,6 +34,7 @@ html[data-cx-ext-github-primer-themes-gh-light] {
   --bgColor-closed-emphasis: #cf222e;
   --bgColor-done-muted: #fbefff;
   --bgColor-done-emphasis: #8250df;
+  --bgColor-sponsors-muted: #ffeff7;
   --fgColor-default: #1f2328;
   --fgColor-muted: #59636e;
   --fgColor-onEmphasis: #ffffff;
@@ -53,6 +50,7 @@ html[data-cx-ext-github-primer-themes-gh-light] {
   --fgColor-danger: #d1242f;
   --fgColor-closed: #d1242f;
   --fgColor-done: #8250df;
+  --fgColor-sponsors: #bf3989;
   --borderColor-default: #d1d9e0;
   --borderColor-muted: #d1d9e0b3;
   --borderColor-emphasis: #818b98;
@@ -73,6 +71,7 @@ html[data-cx-ext-github-primer-themes-gh-light] {
   --borderColor-danger-emphasis: #cf222e;
   --borderColor-done-muted: #c297ff66;
   --borderColor-done-emphasis: #8250df;
+  --borderColor-sponsors-muted: #ff80c866;
   --button-primary-bgColor-rest: #1f883d;
   --button-primary-bgColor-hover: #1c8139;
   --button-primary-bgColor-active: #197935;
@@ -126,13 +125,23 @@ html[data-cx-ext-github-primer-themes-gh-light] {
   --diffBlob-deletionWord-bgColor: #ffcecb;
   --diffBlob-hunkLine-bgColor: #ddf4ff;
   --diffBlob-hunkNum-bgColor-rest: #b6e3ff;
+  --data-blue-color-emphasis: #006edb;
+  --data-orange-color-emphasis: #eb670f;
+  --data-green-color-emphasis: #30a147;
+  --data-yellow-color-emphasis: #b88700;
+  --data-pink-color-emphasis: #ce2c85;
+  --data-purple-color-emphasis: #894ceb;
+  --data-teal-color-emphasis: #179b9b;
+  --data-gray-color-emphasis: #808fa3;
   --prettylights-syntax-comment: #59636e;
   --prettylights-syntax-constant: #0550ae;
   --prettylights-syntax-entity: #6639ba;
   --prettylights-syntax-entity-tag: #0550ae;
   --prettylights-syntax-keyword: #cf222e;
   --prettylights-syntax-string: #0a3069;
+  --prettylights-syntax-string-regexp: #116329;
   --prettylights-syntax-variable: #953800;
+  --prettylights-syntax-brackethighlighter-angle: #59636e;
   --prettylights-syntax-storage-modifier-import: #1f2328;
   --prettylights-syntax-markup-heading: #0550ae;
   --prettylights-syntax-sublimelinter-gutter-mark: #818b98;
@@ -140,12 +149,7 @@ html[data-cx-ext-github-primer-themes-gh-light] {
 
 html[data-cx-ext-github-primer-themes-gh-light-hc] {
   color-scheme: light;
-  --gh-canvas-bg: var(--bgColor-inset);
-  --gh-topbar-bg: var(--bgColor-inset);
-  --gh-sidebar-bg: var(--bgColor-default);
-  --gh-card-bg: var(--bgColor-default);
-  --gh-input-bg: var(--bgColor-default);
-  --gh-sidebar-active-bg: var(--bgColor-neutral-muted);
+  --gh-overlay-bg: #ffffff;
   --bgColor-default: #ffffff;
   --bgColor-muted: #e6eaef;
   --bgColor-inset: #eff2f5;
@@ -171,6 +175,7 @@ html[data-cx-ext-github-primer-themes-gh-light-hc] {
   --bgColor-closed-emphasis: #a0111f;
   --bgColor-done-muted: #faf0fe;
   --bgColor-done-emphasis: #622cbc;
+  --bgColor-sponsors-muted: #feeff7;
   --fgColor-default: #010409;
   --fgColor-muted: #454c54;
   --fgColor-onEmphasis: #ffffff;
@@ -186,6 +191,7 @@ html[data-cx-ext-github-primer-themes-gh-light-hc] {
   --fgColor-danger: #960d1e;
   --fgColor-closed: #960d1e;
   --fgColor-done: #5e2bb4;
+  --fgColor-sponsors: #7d0c57;
   --borderColor-default: #454c54;
   --borderColor-muted: #454c54;
   --borderColor-emphasis: #454c54;
@@ -206,6 +212,7 @@ html[data-cx-ext-github-primer-themes-gh-light-hc] {
   --borderColor-danger-emphasis: #a0111f;
   --borderColor-done-muted: #a371f7;
   --borderColor-done-emphasis: #622cbc;
+  --borderColor-sponsors-muted: #ed4baf;
   --button-primary-bgColor-rest: #055d20;
   --button-primary-bgColor-hover: #04571e;
   --button-primary-bgColor-active: #03501b;
@@ -259,13 +266,23 @@ html[data-cx-ext-github-primer-themes-gh-light-hc] {
   --diffBlob-deletionWord-bgColor: #a0111f;
   --diffBlob-hunkLine-bgColor: #dff7ff;
   --diffBlob-hunkNum-bgColor-rest: #9cd7ff;
+  --data-blue-color-emphasis: #006edb;
+  --data-orange-color-emphasis: #eb670f;
+  --data-green-color-emphasis: #30a147;
+  --data-yellow-color-emphasis: #b88700;
+  --data-pink-color-emphasis: #ce2c85;
+  --data-purple-color-emphasis: #894ceb;
+  --data-teal-color-emphasis: #179b9b;
+  --data-gray-color-emphasis: #808fa3;
   --prettylights-syntax-comment: #59636e;
   --prettylights-syntax-constant: #023b95;
   --prettylights-syntax-entity: #512598;
   --prettylights-syntax-entity-tag: #023b95;
   --prettylights-syntax-keyword: #a0111f;
   --prettylights-syntax-string: #032563;
+  --prettylights-syntax-string-regexp: #024c1a;
   --prettylights-syntax-variable: #702c00;
+  --prettylights-syntax-brackethighlighter-angle: #59636e;
   --prettylights-syntax-storage-modifier-import: #010409;
   --prettylights-syntax-markup-heading: #023b95;
   --prettylights-syntax-sublimelinter-gutter-mark: #818b98;
@@ -273,12 +290,7 @@ html[data-cx-ext-github-primer-themes-gh-light-hc] {
 
 html[data-cx-ext-github-primer-themes-gh-light-cb] {
   color-scheme: light;
-  --gh-canvas-bg: var(--bgColor-inset);
-  --gh-topbar-bg: var(--bgColor-inset);
-  --gh-sidebar-bg: var(--bgColor-default);
-  --gh-card-bg: var(--bgColor-default);
-  --gh-input-bg: var(--bgColor-default);
-  --gh-sidebar-active-bg: var(--bgColor-neutral-muted);
+  --gh-overlay-bg: #ffffff;
   --bgColor-default: #ffffff;
   --bgColor-muted: #f6f8fa;
   --bgColor-inset: #f6f8fa;
@@ -304,6 +316,7 @@ html[data-cx-ext-github-primer-themes-gh-light-cb] {
   --bgColor-closed-emphasis: #59636e;
   --bgColor-done-muted: #fbefff;
   --bgColor-done-emphasis: #8250df;
+  --bgColor-sponsors-muted: #ffeff7;
   --fgColor-default: #1f2328;
   --fgColor-muted: #59636e;
   --fgColor-onEmphasis: #ffffff;
@@ -319,6 +332,7 @@ html[data-cx-ext-github-primer-themes-gh-light-cb] {
   --fgColor-danger: #bc4c00;
   --fgColor-closed: #59636e;
   --fgColor-done: #8250df;
+  --fgColor-sponsors: #bf3989;
   --borderColor-default: #d1d9e0;
   --borderColor-muted: #d1d9e0b3;
   --borderColor-emphasis: #818b98;
@@ -335,10 +349,11 @@ html[data-cx-ext-github-primer-themes-gh-light-cb] {
   --borderColor-open-emphasis: #bc4c00;
   --borderColor-attention-muted: #d4a72c66;
   --borderColor-attention-emphasis: #9a6700;
-  --borderColor-danger-muted: #fff1e5;
+  --borderColor-danger-muted: #fb8f4466;
   --borderColor-danger-emphasis: #bc4c00;
   --borderColor-done-muted: #c297ff66;
   --borderColor-done-emphasis: #8250df;
+  --borderColor-sponsors-muted: #ff80c866;
   --button-primary-bgColor-rest: #0969da;
   --button-primary-bgColor-hover: #0864d1;
   --button-primary-bgColor-active: #075fc8;
@@ -392,13 +407,23 @@ html[data-cx-ext-github-primer-themes-gh-light-cb] {
   --diffBlob-deletionWord-bgColor: #ffd8b5;
   --diffBlob-hunkLine-bgColor: #f6f8fa;
   --diffBlob-hunkNum-bgColor-rest: #e6eaef;
+  --data-blue-color-emphasis: #006edb;
+  --data-orange-color-emphasis: #eb670f;
+  --data-green-color-emphasis: #30a147;
+  --data-yellow-color-emphasis: #b88700;
+  --data-pink-color-emphasis: #ce2c85;
+  --data-purple-color-emphasis: #894ceb;
+  --data-teal-color-emphasis: #179b9b;
+  --data-gray-color-emphasis: #808fa3;
   --prettylights-syntax-comment: #59636e;
   --prettylights-syntax-constant: #0550ae;
   --prettylights-syntax-entity: #6639ba;
   --prettylights-syntax-entity-tag: #0550ae;
   --prettylights-syntax-keyword: #bc4c00;
   --prettylights-syntax-string: #0a3069;
+  --prettylights-syntax-string-regexp: #0550ae;
   --prettylights-syntax-variable: #953800;
+  --prettylights-syntax-brackethighlighter-angle: #59636e;
   --prettylights-syntax-storage-modifier-import: #1f2328;
   --prettylights-syntax-markup-heading: #0550ae;
   --prettylights-syntax-sublimelinter-gutter-mark: #818b98;
@@ -406,12 +431,7 @@ html[data-cx-ext-github-primer-themes-gh-light-cb] {
 
 html[data-cx-ext-github-primer-themes-gh-light-cb-hc] {
   color-scheme: light;
-  --gh-canvas-bg: var(--bgColor-inset);
-  --gh-topbar-bg: var(--bgColor-inset);
-  --gh-sidebar-bg: var(--bgColor-default);
-  --gh-card-bg: var(--bgColor-default);
-  --gh-input-bg: var(--bgColor-default);
-  --gh-sidebar-active-bg: var(--bgColor-neutral-muted);
+  --gh-overlay-bg: #ffffff;
   --bgColor-default: #ffffff;
   --bgColor-muted: #e6eaef;
   --bgColor-inset: #eff2f5;
@@ -437,6 +457,7 @@ html[data-cx-ext-github-primer-themes-gh-light-cb-hc] {
   --bgColor-closed-emphasis: #454c54;
   --bgColor-done-muted: #faf0fe;
   --bgColor-done-emphasis: #622cbc;
+  --bgColor-sponsors-muted: #feeff7;
   --fgColor-default: #010409;
   --fgColor-muted: #393f46;
   --fgColor-onEmphasis: #ffffff;
@@ -452,6 +473,7 @@ html[data-cx-ext-github-primer-themes-gh-light-cb-hc] {
   --fgColor-danger: #702c00;
   --fgColor-closed: #393f46;
   --fgColor-done: #512598;
+  --fgColor-sponsors: #7d0c57;
   --borderColor-default: #454c54;
   --borderColor-muted: #454c54;
   --borderColor-emphasis: #454c54;
@@ -472,6 +494,7 @@ html[data-cx-ext-github-primer-themes-gh-light-cb-hc] {
   --borderColor-danger-emphasis: #873800;
   --borderColor-done-muted: #a371f7;
   --borderColor-done-emphasis: #622cbc;
+  --borderColor-sponsors-muted: #ed4baf;
   --button-primary-bgColor-rest: #0349b4;
   --button-primary-bgColor-hover: #0864d1;
   --button-primary-bgColor-active: #075fc8;
@@ -525,13 +548,23 @@ html[data-cx-ext-github-primer-themes-gh-light-cb-hc] {
   --diffBlob-deletionWord-bgColor: #873800;
   --diffBlob-hunkLine-bgColor: #f6f8fa;
   --diffBlob-hunkNum-bgColor-rest: #e6eaef;
+  --data-blue-color-emphasis: #006edb;
+  --data-orange-color-emphasis: #eb670f;
+  --data-green-color-emphasis: #30a147;
+  --data-yellow-color-emphasis: #b88700;
+  --data-pink-color-emphasis: #ce2c85;
+  --data-purple-color-emphasis: #894ceb;
+  --data-teal-color-emphasis: #179b9b;
+  --data-gray-color-emphasis: #808fa3;
   --prettylights-syntax-comment: #59636e;
   --prettylights-syntax-constant: #023b95;
   --prettylights-syntax-entity: #512598;
   --prettylights-syntax-entity-tag: #023b95;
   --prettylights-syntax-keyword: #873800;
   --prettylights-syntax-string: #032563;
+  --prettylights-syntax-string-regexp: #023b95;
   --prettylights-syntax-variable: #702c00;
+  --prettylights-syntax-brackethighlighter-angle: #59636e;
   --prettylights-syntax-storage-modifier-import: #010409;
   --prettylights-syntax-markup-heading: #023b95;
   --prettylights-syntax-sublimelinter-gutter-mark: #818b98;
@@ -539,12 +572,7 @@ html[data-cx-ext-github-primer-themes-gh-light-cb-hc] {
 
 html[data-cx-ext-github-primer-themes-gh-light-trit] {
   color-scheme: light;
-  --gh-canvas-bg: var(--bgColor-inset);
-  --gh-topbar-bg: var(--bgColor-inset);
-  --gh-sidebar-bg: var(--bgColor-default);
-  --gh-card-bg: var(--bgColor-default);
-  --gh-input-bg: var(--bgColor-default);
-  --gh-sidebar-active-bg: var(--bgColor-neutral-muted);
+  --gh-overlay-bg: #ffffff;
   --bgColor-default: #ffffff;
   --bgColor-muted: #f6f8fa;
   --bgColor-inset: #f6f8fa;
@@ -570,6 +598,7 @@ html[data-cx-ext-github-primer-themes-gh-light-trit] {
   --bgColor-closed-emphasis: #59636e;
   --bgColor-done-muted: #fbefff;
   --bgColor-done-emphasis: #8250df;
+  --bgColor-sponsors-muted: #ffeff7;
   --fgColor-default: #1f2328;
   --fgColor-muted: #59636e;
   --fgColor-onEmphasis: #ffffff;
@@ -585,6 +614,7 @@ html[data-cx-ext-github-primer-themes-gh-light-trit] {
   --fgColor-danger: #d1242f;
   --fgColor-closed: #59636e;
   --fgColor-done: #8250df;
+  --fgColor-sponsors: #bf3989;
   --borderColor-default: #d1d9e0;
   --borderColor-muted: #d1d9e0b3;
   --borderColor-emphasis: #818b98;
@@ -605,6 +635,7 @@ html[data-cx-ext-github-primer-themes-gh-light-trit] {
   --borderColor-danger-emphasis: #cf222e;
   --borderColor-done-muted: #c297ff66;
   --borderColor-done-emphasis: #8250df;
+  --borderColor-sponsors-muted: #ff80c866;
   --button-primary-bgColor-rest: #0969da;
   --button-primary-bgColor-hover: #0864d1;
   --button-primary-bgColor-active: #075fc8;
@@ -658,13 +689,23 @@ html[data-cx-ext-github-primer-themes-gh-light-trit] {
   --diffBlob-deletionWord-bgColor: #ffcecb;
   --diffBlob-hunkLine-bgColor: #f6f8fa;
   --diffBlob-hunkNum-bgColor-rest: #e6eaef;
+  --data-blue-color-emphasis: #006edb;
+  --data-orange-color-emphasis: #eb670f;
+  --data-green-color-emphasis: #30a147;
+  --data-yellow-color-emphasis: #b88700;
+  --data-pink-color-emphasis: #ce2c85;
+  --data-purple-color-emphasis: #894ceb;
+  --data-teal-color-emphasis: #179b9b;
+  --data-gray-color-emphasis: #808fa3;
   --prettylights-syntax-comment: #59636e;
   --prettylights-syntax-constant: #0550ae;
   --prettylights-syntax-entity: #6639ba;
   --prettylights-syntax-entity-tag: #0550ae;
   --prettylights-syntax-keyword: #cf222e;
   --prettylights-syntax-string: #0a3069;
+  --prettylights-syntax-string-regexp: #0550ae;
   --prettylights-syntax-variable: #a40e26;
+  --prettylights-syntax-brackethighlighter-angle: #59636e;
   --prettylights-syntax-storage-modifier-import: #1f2328;
   --prettylights-syntax-markup-heading: #0550ae;
   --prettylights-syntax-sublimelinter-gutter-mark: #818b98;
@@ -672,12 +713,7 @@ html[data-cx-ext-github-primer-themes-gh-light-trit] {
 
 html[data-cx-ext-github-primer-themes-gh-light-trit-hc] {
   color-scheme: light;
-  --gh-canvas-bg: var(--bgColor-inset);
-  --gh-topbar-bg: var(--bgColor-inset);
-  --gh-sidebar-bg: var(--bgColor-default);
-  --gh-card-bg: var(--bgColor-default);
-  --gh-input-bg: var(--bgColor-default);
-  --gh-sidebar-active-bg: var(--bgColor-neutral-muted);
+  --gh-overlay-bg: #ffffff;
   --bgColor-default: #ffffff;
   --bgColor-muted: #e6eaef;
   --bgColor-inset: #eff2f5;
@@ -703,6 +739,7 @@ html[data-cx-ext-github-primer-themes-gh-light-trit-hc] {
   --bgColor-closed-emphasis: #454c54;
   --bgColor-done-muted: #faf0fe;
   --bgColor-done-emphasis: #622cbc;
+  --bgColor-sponsors-muted: #feeff7;
   --fgColor-default: #010409;
   --fgColor-muted: #393f46;
   --fgColor-onEmphasis: #ffffff;
@@ -718,6 +755,7 @@ html[data-cx-ext-github-primer-themes-gh-light-trit-hc] {
   --fgColor-danger: #86061d;
   --fgColor-closed: #393f46;
   --fgColor-done: #512598;
+  --fgColor-sponsors: #7d0c57;
   --borderColor-default: #454c54;
   --borderColor-muted: #454c54;
   --borderColor-emphasis: #454c54;
@@ -738,6 +776,7 @@ html[data-cx-ext-github-primer-themes-gh-light-trit-hc] {
   --borderColor-danger-emphasis: #a0111f;
   --borderColor-done-muted: #a371f7;
   --borderColor-done-emphasis: #622cbc;
+  --borderColor-sponsors-muted: #ed4baf;
   --button-primary-bgColor-rest: #0349b4;
   --button-primary-bgColor-hover: #0864d1;
   --button-primary-bgColor-active: #075fc8;
@@ -791,13 +830,23 @@ html[data-cx-ext-github-primer-themes-gh-light-trit-hc] {
   --diffBlob-deletionWord-bgColor: #a0111f;
   --diffBlob-hunkLine-bgColor: #f6f8fa;
   --diffBlob-hunkNum-bgColor-rest: #e6eaef;
+  --data-blue-color-emphasis: #006edb;
+  --data-orange-color-emphasis: #eb670f;
+  --data-green-color-emphasis: #30a147;
+  --data-yellow-color-emphasis: #b88700;
+  --data-pink-color-emphasis: #ce2c85;
+  --data-purple-color-emphasis: #894ceb;
+  --data-teal-color-emphasis: #179b9b;
+  --data-gray-color-emphasis: #808fa3;
   --prettylights-syntax-comment: #59636e;
   --prettylights-syntax-constant: #023b95;
   --prettylights-syntax-entity: #512598;
   --prettylights-syntax-entity-tag: #023b95;
   --prettylights-syntax-keyword: #a0111f;
   --prettylights-syntax-string: #032563;
+  --prettylights-syntax-string-regexp: #023b95;
   --prettylights-syntax-variable: #86061d;
+  --prettylights-syntax-brackethighlighter-angle: #59636e;
   --prettylights-syntax-storage-modifier-import: #010409;
   --prettylights-syntax-markup-heading: #023b95;
   --prettylights-syntax-sublimelinter-gutter-mark: #818b98;
@@ -805,12 +854,7 @@ html[data-cx-ext-github-primer-themes-gh-light-trit-hc] {
 
 html[data-cx-ext-github-primer-themes-gh-dark] {
   color-scheme: dark;
-  --gh-canvas-bg: var(--bgColor-inset);
-  --gh-topbar-bg: var(--bgColor-inset);
-  --gh-sidebar-bg: var(--bgColor-default);
-  --gh-card-bg: var(--bgColor-default);
-  --gh-input-bg: var(--bgColor-default);
-  --gh-sidebar-active-bg: var(--bgColor-neutral-muted);
+  --gh-overlay-bg: #151b23;
   --bgColor-default: #0d1117;
   --bgColor-muted: #151b23;
   --bgColor-inset: #010409;
@@ -836,6 +880,7 @@ html[data-cx-ext-github-primer-themes-gh-dark] {
   --bgColor-closed-emphasis: #da3633;
   --bgColor-done-muted: #ab7df826;
   --bgColor-done-emphasis: #8957e5;
+  --bgColor-sponsors-muted: #db61a21a;
   --fgColor-default: #f0f6fc;
   --fgColor-muted: #9198a1;
   --fgColor-onEmphasis: #ffffff;
@@ -851,6 +896,7 @@ html[data-cx-ext-github-primer-themes-gh-dark] {
   --fgColor-danger: #f85149;
   --fgColor-closed: #f85149;
   --fgColor-done: #ab7df8;
+  --fgColor-sponsors: #db61a2;
   --borderColor-default: #3d444d;
   --borderColor-muted: #3d444db3;
   --borderColor-emphasis: #656c76;
@@ -871,6 +917,7 @@ html[data-cx-ext-github-primer-themes-gh-dark] {
   --borderColor-danger-emphasis: #da3633;
   --borderColor-done-muted: #ab7df866;
   --borderColor-done-emphasis: #8957e5;
+  --borderColor-sponsors-muted: #db61a266;
   --button-primary-bgColor-rest: #238636;
   --button-primary-bgColor-hover: #29903b;
   --button-primary-bgColor-active: #2e9a40;
@@ -924,13 +971,23 @@ html[data-cx-ext-github-primer-themes-gh-dark] {
   --diffBlob-deletionWord-bgColor: #f8514966;
   --diffBlob-hunkLine-bgColor: #388bfd1a;
   --diffBlob-hunkNum-bgColor-rest: #0c2d6b;
+  --data-blue-color-emphasis: #0576ff;
+  --data-orange-color-emphasis: #984b10;
+  --data-green-color-emphasis: #2f6f37;
+  --data-yellow-color-emphasis: #895906;
+  --data-pink-color-emphasis: #d34591;
+  --data-purple-color-emphasis: #975bf1;
+  --data-teal-color-emphasis: #106c70;
+  --data-gray-color-emphasis: #576270;
   --prettylights-syntax-comment: #9198a1;
   --prettylights-syntax-constant: #79c0ff;
   --prettylights-syntax-entity: #d2a8ff;
   --prettylights-syntax-entity-tag: #7ee787;
   --prettylights-syntax-keyword: #ff7b72;
   --prettylights-syntax-string: #a5d6ff;
+  --prettylights-syntax-string-regexp: #7ee787;
   --prettylights-syntax-variable: #ffa657;
+  --prettylights-syntax-brackethighlighter-angle: #9198a1;
   --prettylights-syntax-storage-modifier-import: #f0f6fc;
   --prettylights-syntax-markup-heading: #1f6feb;
   --prettylights-syntax-sublimelinter-gutter-mark: #3d444d;
@@ -938,12 +995,7 @@ html[data-cx-ext-github-primer-themes-gh-dark] {
 
 html[data-cx-ext-github-primer-themes-gh-dark-hc] {
   color-scheme: dark;
-  --gh-canvas-bg: var(--bgColor-inset);
-  --gh-topbar-bg: var(--bgColor-inset);
-  --gh-sidebar-bg: var(--bgColor-default);
-  --gh-card-bg: var(--bgColor-default);
-  --gh-input-bg: var(--bgColor-default);
-  --gh-sidebar-active-bg: var(--bgColor-neutral-muted);
+  --gh-overlay-bg: #010409;
   --bgColor-default: #010409;
   --bgColor-muted: #151b23;
   --bgColor-inset: #010409;
@@ -969,6 +1021,7 @@ html[data-cx-ext-github-primer-themes-gh-dark-hc] {
   --bgColor-closed-emphasis: #ad0116;
   --bgColor-done-muted: #bf8fff26;
   --bgColor-done-emphasis: #6921d7;
+  --bgColor-sponsors-muted: #f87cbd1a;
   --fgColor-default: #ffffff;
   --fgColor-muted: #b7bdc8;
   --fgColor-onEmphasis: #ffffff;
@@ -984,6 +1037,7 @@ html[data-cx-ext-github-primer-themes-gh-dark-hc] {
   --fgColor-danger: #ff9492;
   --fgColor-closed: #ff9492;
   --fgColor-done: #d3abff;
+  --fgColor-sponsors: #ff90c8;
   --borderColor-default: #b7bdc8;
   --borderColor-muted: #b7bdc8;
   --borderColor-emphasis: #b7bdc8;
@@ -1004,6 +1058,7 @@ html[data-cx-ext-github-primer-themes-gh-dark-hc] {
   --borderColor-danger-emphasis: #ff6a69;
   --borderColor-done-muted: #bf8fff;
   --borderColor-done-emphasis: #b87fff;
+  --borderColor-sponsors-muted: #f87cbd;
   --button-primary-bgColor-rest: #006222;
   --button-primary-bgColor-hover: #08792b;
   --button-primary-bgColor-active: #109135;
@@ -1057,13 +1112,23 @@ html[data-cx-ext-github-primer-themes-gh-dark-hc] {
   --diffBlob-deletionWord-bgColor: #ad0116;
   --diffBlob-hunkLine-bgColor: #5cacff33;
   --diffBlob-hunkNum-bgColor-rest: #5cacff66;
+  --data-blue-color-emphasis: #0576ff;
+  --data-orange-color-emphasis: #984b10;
+  --data-green-color-emphasis: #2f6f37;
+  --data-yellow-color-emphasis: #895906;
+  --data-pink-color-emphasis: #d34591;
+  --data-purple-color-emphasis: #975bf1;
+  --data-teal-color-emphasis: #106c70;
+  --data-gray-color-emphasis: #576270;
   --prettylights-syntax-comment: #9198a1;
   --prettylights-syntax-constant: #91cbff;
   --prettylights-syntax-entity: #dbb7ff;
   --prettylights-syntax-entity-tag: #72f088;
   --prettylights-syntax-keyword: #ff9492;
   --prettylights-syntax-string: #addcff;
+  --prettylights-syntax-string-regexp: #72f088;
   --prettylights-syntax-variable: #ffb757;
+  --prettylights-syntax-brackethighlighter-angle: #9198a1;
   --prettylights-syntax-storage-modifier-import: #f0f6fc;
   --prettylights-syntax-markup-heading: #409eff;
   --prettylights-syntax-sublimelinter-gutter-mark: #3d444d;
@@ -1071,12 +1136,7 @@ html[data-cx-ext-github-primer-themes-gh-dark-hc] {
 
 html[data-cx-ext-github-primer-themes-gh-dark-cb] {
   color-scheme: dark;
-  --gh-canvas-bg: var(--bgColor-inset);
-  --gh-topbar-bg: var(--bgColor-inset);
-  --gh-sidebar-bg: var(--bgColor-default);
-  --gh-card-bg: var(--bgColor-default);
-  --gh-input-bg: var(--bgColor-default);
-  --gh-sidebar-active-bg: var(--bgColor-neutral-muted);
+  --gh-overlay-bg: #151b23;
   --bgColor-default: #0d1117;
   --bgColor-muted: #151b23;
   --bgColor-inset: #010409;
@@ -1102,6 +1162,7 @@ html[data-cx-ext-github-primer-themes-gh-dark-cb] {
   --bgColor-closed-emphasis: #656c76;
   --bgColor-done-muted: #ab7df826;
   --bgColor-done-emphasis: #8957e5;
+  --bgColor-sponsors-muted: #db61a21a;
   --fgColor-default: #f0f6fc;
   --fgColor-muted: #9198a1;
   --fgColor-onEmphasis: #ffffff;
@@ -1117,6 +1178,7 @@ html[data-cx-ext-github-primer-themes-gh-dark-cb] {
   --fgColor-danger: #f0883e;
   --fgColor-closed: #9198a1;
   --fgColor-done: #b7bdc8;
+  --fgColor-sponsors: #db61a2;
   --borderColor-default: #3d444d;
   --borderColor-muted: #3d444db3;
   --borderColor-emphasis: #656c76;
@@ -1137,6 +1199,7 @@ html[data-cx-ext-github-primer-themes-gh-dark-cb] {
   --borderColor-danger-emphasis: #bd561d;
   --borderColor-done-muted: #ab7df866;
   --borderColor-done-emphasis: #8957e5;
+  --borderColor-sponsors-muted: #db61a266;
   --button-primary-bgColor-rest: #1f6feb;
   --button-primary-bgColor-hover: #2a7aef;
   --button-primary-bgColor-active: #3685f3;
@@ -1190,13 +1253,23 @@ html[data-cx-ext-github-primer-themes-gh-dark-cb] {
   --diffBlob-deletionWord-bgColor: #db6d2866;
   --diffBlob-hunkLine-bgColor: #212830;
   --diffBlob-hunkNum-bgColor-rest: #2f3742;
+  --data-blue-color-emphasis: #0576ff;
+  --data-orange-color-emphasis: #984b10;
+  --data-green-color-emphasis: #2f6f37;
+  --data-yellow-color-emphasis: #895906;
+  --data-pink-color-emphasis: #d34591;
+  --data-purple-color-emphasis: #975bf1;
+  --data-teal-color-emphasis: #106c70;
+  --data-gray-color-emphasis: #576270;
   --prettylights-syntax-comment: #9198a1;
   --prettylights-syntax-constant: #79c0ff;
   --prettylights-syntax-entity: #d2a8ff;
   --prettylights-syntax-entity-tag: #a5d6ff;
   --prettylights-syntax-keyword: #f0883e;
   --prettylights-syntax-string: #a5d6ff;
+  --prettylights-syntax-string-regexp: #a5d6ff;
   --prettylights-syntax-variable: #ffa657;
+  --prettylights-syntax-brackethighlighter-angle: #9198a1;
   --prettylights-syntax-storage-modifier-import: #f0f6fc;
   --prettylights-syntax-markup-heading: #1f6feb;
   --prettylights-syntax-sublimelinter-gutter-mark: #3d444d;
@@ -1204,12 +1277,7 @@ html[data-cx-ext-github-primer-themes-gh-dark-cb] {
 
 html[data-cx-ext-github-primer-themes-gh-dark-cb-hc] {
   color-scheme: dark;
-  --gh-canvas-bg: var(--bgColor-inset);
-  --gh-topbar-bg: var(--bgColor-inset);
-  --gh-sidebar-bg: var(--bgColor-default);
-  --gh-card-bg: var(--bgColor-default);
-  --gh-input-bg: var(--bgColor-default);
-  --gh-sidebar-active-bg: var(--bgColor-neutral-muted);
+  --gh-overlay-bg: #010409;
   --bgColor-default: #010409;
   --bgColor-muted: #151b23;
   --bgColor-inset: #010409;
@@ -1229,12 +1297,13 @@ html[data-cx-ext-github-primer-themes-gh-dark-cb-hc] {
   --bgColor-attention-emphasis: #7b4900;
   --bgColor-severe-muted: #f48b251a;
   --bgColor-severe-emphasis: #8f3c00;
-  --bgColor-danger-muted: #ff80801a;
+  --bgColor-danger-muted: #f48b251a;
   --bgColor-danger-emphasis: #8f3c00;
   --bgColor-closed-muted: #2128301a;
   --bgColor-closed-emphasis: #3d444d;
   --bgColor-done-muted: #bf8fff26;
   --bgColor-done-emphasis: #6921d7;
+  --bgColor-sponsors-muted: #f87cbd1a;
   --fgColor-default: #ffffff;
   --fgColor-muted: #b7bdc8;
   --fgColor-onEmphasis: #ffffff;
@@ -1250,6 +1319,7 @@ html[data-cx-ext-github-primer-themes-gh-dark-cb-hc] {
   --fgColor-danger: #ffb757;
   --fgColor-closed: #b7bdc8;
   --fgColor-done: #d3abff;
+  --fgColor-sponsors: #ff90c8;
   --borderColor-default: #b7bdc8;
   --borderColor-muted: #b7bdc8;
   --borderColor-emphasis: #b7bdc8;
@@ -1270,6 +1340,7 @@ html[data-cx-ext-github-primer-themes-gh-dark-cb-hc] {
   --borderColor-danger-emphasis: #e7811d;
   --borderColor-done-muted: #bf8fff;
   --borderColor-done-emphasis: #b87fff;
+  --borderColor-sponsors-muted: #f87cbd;
   --button-primary-bgColor-rest: #194fb1;
   --button-primary-bgColor-hover: #2a7aef;
   --button-primary-bgColor-active: #3685f3;
@@ -1317,19 +1388,29 @@ html[data-cx-ext-github-primer-themes-gh-dark-cb-hc] {
   --diffBlob-additionNum-bgColor: #71b7ff4d;
   --diffBlob-additionNum-fgColor: #ffffff;
   --diffBlob-additionWord-bgColor: #194fb1;
-  --diffBlob-deletionLine-bgColor: #ff808033;
+  --diffBlob-deletionLine-bgColor: #f48b2533;
   --diffBlob-deletionNum-bgColor: #f48b254d;
   --diffBlob-deletionNum-fgColor: #ffffff;
   --diffBlob-deletionWord-bgColor: #f48b2566;
   --diffBlob-hunkLine-bgColor: #212830;
   --diffBlob-hunkNum-bgColor-rest: #2f3742;
+  --data-blue-color-emphasis: #0576ff;
+  --data-orange-color-emphasis: #984b10;
+  --data-green-color-emphasis: #2f6f37;
+  --data-yellow-color-emphasis: #895906;
+  --data-pink-color-emphasis: #d34591;
+  --data-purple-color-emphasis: #975bf1;
+  --data-teal-color-emphasis: #106c70;
+  --data-gray-color-emphasis: #576270;
   --prettylights-syntax-comment: #9198a1;
   --prettylights-syntax-constant: #91cbff;
   --prettylights-syntax-entity: #dbb7ff;
   --prettylights-syntax-entity-tag: #addcff;
   --prettylights-syntax-keyword: #fe9a2d;
   --prettylights-syntax-string: #addcff;
+  --prettylights-syntax-string-regexp: #addcff;
   --prettylights-syntax-variable: #ffb757;
+  --prettylights-syntax-brackethighlighter-angle: #9198a1;
   --prettylights-syntax-storage-modifier-import: #f0f6fc;
   --prettylights-syntax-markup-heading: #409eff;
   --prettylights-syntax-sublimelinter-gutter-mark: #3d444d;
@@ -1337,12 +1418,7 @@ html[data-cx-ext-github-primer-themes-gh-dark-cb-hc] {
 
 html[data-cx-ext-github-primer-themes-gh-dark-trit] {
   color-scheme: dark;
-  --gh-canvas-bg: var(--bgColor-inset);
-  --gh-topbar-bg: var(--bgColor-inset);
-  --gh-sidebar-bg: var(--bgColor-default);
-  --gh-card-bg: var(--bgColor-default);
-  --gh-input-bg: var(--bgColor-default);
-  --gh-sidebar-active-bg: var(--bgColor-neutral-muted);
+  --gh-overlay-bg: #151b23;
   --bgColor-default: #0d1117;
   --bgColor-muted: #151b23;
   --bgColor-inset: #010409;
@@ -1368,6 +1444,7 @@ html[data-cx-ext-github-primer-themes-gh-dark-trit] {
   --bgColor-closed-emphasis: #656c76;
   --bgColor-done-muted: #ab7df826;
   --bgColor-done-emphasis: #8957e5;
+  --bgColor-sponsors-muted: #db61a21a;
   --fgColor-default: #f0f6fc;
   --fgColor-muted: #9198a1;
   --fgColor-onEmphasis: #ffffff;
@@ -1383,6 +1460,7 @@ html[data-cx-ext-github-primer-themes-gh-dark-trit] {
   --fgColor-danger: #f85149;
   --fgColor-closed: #9198a1;
   --fgColor-done: #ab7df8;
+  --fgColor-sponsors: #db61a2;
   --borderColor-default: #3d444d;
   --borderColor-muted: #3d444db3;
   --borderColor-emphasis: #656c76;
@@ -1403,6 +1481,7 @@ html[data-cx-ext-github-primer-themes-gh-dark-trit] {
   --borderColor-danger-emphasis: #da3633;
   --borderColor-done-muted: #ab7df866;
   --borderColor-done-emphasis: #8957e5;
+  --borderColor-sponsors-muted: #db61a266;
   --button-primary-bgColor-rest: #1f6feb;
   --button-primary-bgColor-hover: #2a7aef;
   --button-primary-bgColor-active: #3685f3;
@@ -1456,13 +1535,23 @@ html[data-cx-ext-github-primer-themes-gh-dark-trit] {
   --diffBlob-deletionWord-bgColor: #f8514966;
   --diffBlob-hunkLine-bgColor: #212830;
   --diffBlob-hunkNum-bgColor-rest: #2f3742;
+  --data-blue-color-emphasis: #0576ff;
+  --data-orange-color-emphasis: #984b10;
+  --data-green-color-emphasis: #2f6f37;
+  --data-yellow-color-emphasis: #895906;
+  --data-pink-color-emphasis: #d34591;
+  --data-purple-color-emphasis: #975bf1;
+  --data-teal-color-emphasis: #106c70;
+  --data-gray-color-emphasis: #576270;
   --prettylights-syntax-comment: #9198a1;
   --prettylights-syntax-constant: #79c0ff;
   --prettylights-syntax-entity: #d2a8ff;
   --prettylights-syntax-entity-tag: #a5d6ff;
   --prettylights-syntax-keyword: #ff7b72;
   --prettylights-syntax-string: #a5d6ff;
+  --prettylights-syntax-string-regexp: #a5d6ff;
   --prettylights-syntax-variable: #ffa198;
+  --prettylights-syntax-brackethighlighter-angle: #9198a1;
   --prettylights-syntax-storage-modifier-import: #f0f6fc;
   --prettylights-syntax-markup-heading: #1f6feb;
   --prettylights-syntax-sublimelinter-gutter-mark: #3d444d;
@@ -1470,12 +1559,7 @@ html[data-cx-ext-github-primer-themes-gh-dark-trit] {
 
 html[data-cx-ext-github-primer-themes-gh-dark-trit-hc] {
   color-scheme: dark;
-  --gh-canvas-bg: var(--bgColor-inset);
-  --gh-topbar-bg: var(--bgColor-inset);
-  --gh-sidebar-bg: var(--bgColor-default);
-  --gh-card-bg: var(--bgColor-default);
-  --gh-input-bg: var(--bgColor-default);
-  --gh-sidebar-active-bg: var(--bgColor-neutral-muted);
+  --gh-overlay-bg: #010409;
   --bgColor-default: #010409;
   --bgColor-muted: #151b23;
   --bgColor-inset: #010409;
@@ -1493,14 +1577,15 @@ html[data-cx-ext-github-primer-themes-gh-dark-trit-hc] {
   --bgColor-open-emphasis: #ad0116;
   --bgColor-attention-muted: #edaa2726;
   --bgColor-attention-emphasis: #7b4900;
-  --bgColor-severe-muted: #f48b251a;
+  --bgColor-severe-muted: #ff80801a;
   --bgColor-severe-emphasis: #ad0116;
   --bgColor-danger-muted: #ff80801a;
   --bgColor-danger-emphasis: #ad0116;
-  --bgColor-closed-muted: #ff80801a;
+  --bgColor-closed-muted: #2128301a;
   --bgColor-closed-emphasis: #3d444d;
   --bgColor-done-muted: #bf8fff26;
   --bgColor-done-emphasis: #6921d7;
+  --bgColor-sponsors-muted: #f87cbd1a;
   --fgColor-default: #ffffff;
   --fgColor-muted: #b7bdc8;
   --fgColor-onEmphasis: #ffffff;
@@ -1516,6 +1601,7 @@ html[data-cx-ext-github-primer-themes-gh-dark-trit-hc] {
   --fgColor-danger: #ff9492;
   --fgColor-closed: #b7bdc8;
   --fgColor-done: #d3abff;
+  --fgColor-sponsors: #ff90c8;
   --borderColor-default: #b7bdc8;
   --borderColor-muted: #b7bdc8;
   --borderColor-emphasis: #b7bdc8;
@@ -1536,6 +1622,7 @@ html[data-cx-ext-github-primer-themes-gh-dark-trit-hc] {
   --borderColor-danger-emphasis: #ff6a69;
   --borderColor-done-muted: #bf8fff;
   --borderColor-done-emphasis: #b87fff;
+  --borderColor-sponsors-muted: #f87cbd;
   --button-primary-bgColor-rest: #194fb1;
   --button-primary-bgColor-hover: #2a7aef;
   --button-primary-bgColor-active: #3685f3;
@@ -1589,13 +1676,23 @@ html[data-cx-ext-github-primer-themes-gh-dark-trit-hc] {
   --diffBlob-deletionWord-bgColor: #ad0116;
   --diffBlob-hunkLine-bgColor: #212830;
   --diffBlob-hunkNum-bgColor-rest: #2f3742;
+  --data-blue-color-emphasis: #0576ff;
+  --data-orange-color-emphasis: #984b10;
+  --data-green-color-emphasis: #2f6f37;
+  --data-yellow-color-emphasis: #895906;
+  --data-pink-color-emphasis: #d34591;
+  --data-purple-color-emphasis: #975bf1;
+  --data-teal-color-emphasis: #106c70;
+  --data-gray-color-emphasis: #576270;
   --prettylights-syntax-comment: #9198a1;
   --prettylights-syntax-constant: #91cbff;
   --prettylights-syntax-entity: #dbb7ff;
   --prettylights-syntax-entity-tag: #addcff;
   --prettylights-syntax-keyword: #ff9492;
   --prettylights-syntax-string: #addcff;
+  --prettylights-syntax-string-regexp: #addcff;
   --prettylights-syntax-variable: #ffb1af;
+  --prettylights-syntax-brackethighlighter-angle: #9198a1;
   --prettylights-syntax-storage-modifier-import: #f0f6fc;
   --prettylights-syntax-markup-heading: #409eff;
   --prettylights-syntax-sublimelinter-gutter-mark: #3d444d;
@@ -1603,12 +1700,7 @@ html[data-cx-ext-github-primer-themes-gh-dark-trit-hc] {
 
 html[data-cx-ext-github-primer-themes-gh-soft-dark] {
   color-scheme: dark;
-  --gh-canvas-bg: var(--bgColor-inset);
-  --gh-topbar-bg: var(--bgColor-inset);
-  --gh-sidebar-bg: var(--bgColor-default);
-  --gh-card-bg: var(--bgColor-default);
-  --gh-input-bg: var(--bgColor-default);
-  --gh-sidebar-active-bg: var(--bgColor-neutral-muted);
+  --gh-overlay-bg: #2a313c;
   --bgColor-default: #212830;
   --bgColor-muted: #262c36;
   --bgColor-inset: #151b23;
@@ -1634,6 +1726,7 @@ html[data-cx-ext-github-primer-themes-gh-soft-dark] {
   --bgColor-closed-emphasis: #c93c37;
   --bgColor-done-muted: #986ee226;
   --bgColor-done-emphasis: #8256d0;
+  --bgColor-sponsors-muted: #c961981a;
   --fgColor-default: #d1d7e0;
   --fgColor-muted: #9198a1;
   --fgColor-onEmphasis: #f0f6fc;
@@ -1649,6 +1742,7 @@ html[data-cx-ext-github-primer-themes-gh-soft-dark] {
   --fgColor-danger: #e5534b;
   --fgColor-closed: #e5534b;
   --fgColor-done: #986ee2;
+  --fgColor-sponsors: #c96198;
   --borderColor-default: #3d444d;
   --borderColor-muted: #3d444db3;
   --borderColor-emphasis: #656c76;
@@ -1669,6 +1763,7 @@ html[data-cx-ext-github-primer-themes-gh-soft-dark] {
   --borderColor-danger-emphasis: #c93c37;
   --borderColor-done-muted: #986ee266;
   --borderColor-done-emphasis: #8256d0;
+  --borderColor-sponsors-muted: #c9619866;
   --button-primary-bgColor-rest: #347d39;
   --button-primary-bgColor-hover: #3b8640;
   --button-primary-bgColor-active: #428f46;
@@ -1696,7 +1791,7 @@ html[data-cx-ext-github-primer-themes-gh-soft-dark] {
   --control-transparent-bgColor-hover: #656c7626;
   --control-transparent-bgColor-active: #656c7633;
   --control-transparent-bgColor-selected: #656c761a;
-  --focus-outlineColor: #316dca;
+  --focus-outlineColor: #478be6;
   --overlay-bgColor: #2a313c;
   --overlay-borderColor: #3d444db3;
   --overlay-backdrop-bgColor: #262c3666;
@@ -1722,13 +1817,23 @@ html[data-cx-ext-github-primer-themes-gh-soft-dark] {
   --diffBlob-deletionWord-bgColor: #e5534b66;
   --diffBlob-hunkLine-bgColor: #4184e41a;
   --diffBlob-hunkNum-bgColor-rest: #143d79;
+  --data-blue-color-emphasis: #0576ff;
+  --data-orange-color-emphasis: #984b10;
+  --data-green-color-emphasis: #2f6f37;
+  --data-yellow-color-emphasis: #895906;
+  --data-pink-color-emphasis: #d34591;
+  --data-purple-color-emphasis: #975bf1;
+  --data-teal-color-emphasis: #106c70;
+  --data-gray-color-emphasis: #576270;
   --prettylights-syntax-comment: #9198a1;
   --prettylights-syntax-constant: #6cb6ff;
   --prettylights-syntax-entity: #dcbdfb;
   --prettylights-syntax-entity-tag: #8ddb8c;
   --prettylights-syntax-keyword: #f47067;
   --prettylights-syntax-string: #96d0ff;
+  --prettylights-syntax-string-regexp: #8ddb8c;
   --prettylights-syntax-variable: #f69d50;
+  --prettylights-syntax-brackethighlighter-angle: #9198a1;
   --prettylights-syntax-storage-modifier-import: #f0f6fc;
   --prettylights-syntax-markup-heading: #316dca;
   --prettylights-syntax-sublimelinter-gutter-mark: #3d444d;
@@ -1736,12 +1841,7 @@ html[data-cx-ext-github-primer-themes-gh-soft-dark] {
 
 html[data-cx-ext-github-primer-themes-gh-soft-dark-hc] {
   color-scheme: dark;
-  --gh-canvas-bg: var(--bgColor-inset);
-  --gh-topbar-bg: var(--bgColor-inset);
-  --gh-sidebar-bg: var(--bgColor-default);
-  --gh-card-bg: var(--bgColor-default);
-  --gh-input-bg: var(--bgColor-default);
-  --gh-sidebar-active-bg: var(--bgColor-neutral-muted);
+  --gh-overlay-bg: #262c36;
   --bgColor-default: #212830;
   --bgColor-muted: #262c36;
   --bgColor-inset: #151b23;
@@ -1767,6 +1867,7 @@ html[data-cx-ext-github-primer-themes-gh-soft-dark-hc] {
   --bgColor-closed-emphasis: #922323;
   --bgColor-done-muted: #986ee226;
   --bgColor-done-emphasis: #5936a2;
+  --bgColor-sponsors-muted: #c961981a;
   --fgColor-default: #f0f6fc;
   --fgColor-muted: #b7bdc8;
   --fgColor-onEmphasis: #ffffff;
@@ -1782,6 +1883,7 @@ html[data-cx-ext-github-primer-themes-gh-soft-dark-hc] {
   --fgColor-danger: #ffb8b0;
   --fgColor-closed: #ffb8b0;
   --fgColor-done: #dcbdfb;
+  --fgColor-sponsors: #ffb3d8;
   --borderColor-default: #b7bdc8;
   --borderColor-muted: #b7bdc8;
   --borderColor-emphasis: #b7bdc8;
@@ -1802,6 +1904,7 @@ html[data-cx-ext-github-primer-themes-gh-soft-dark-hc] {
   --borderColor-danger-emphasis: #ff938a;
   --borderColor-done-muted: #dcbdfb;
   --borderColor-done-emphasis: #dcbdfb;
+  --borderColor-sponsors-muted: #fc8dc7;
   --button-primary-bgColor-rest: #245829;
   --button-primary-bgColor-hover: #2b6a30;
   --button-primary-bgColor-active: #347d39;
@@ -1855,33 +1958,63 @@ html[data-cx-ext-github-primer-themes-gh-soft-dark-hc] {
   --diffBlob-deletionWord-bgColor: #e5534b66;
   --diffBlob-hunkLine-bgColor: #4184e41a;
   --diffBlob-hunkNum-bgColor-rest: #143d79;
+  --data-blue-color-emphasis: #0576ff;
+  --data-orange-color-emphasis: #984b10;
+  --data-green-color-emphasis: #2f6f37;
+  --data-yellow-color-emphasis: #895906;
+  --data-pink-color-emphasis: #d34591;
+  --data-purple-color-emphasis: #975bf1;
+  --data-teal-color-emphasis: #106c70;
+  --data-gray-color-emphasis: #576270;
   --prettylights-syntax-comment: #9198a1;
   --prettylights-syntax-constant: #6cb6ff;
   --prettylights-syntax-entity: #dcbdfb;
   --prettylights-syntax-entity-tag: #8ddb8c;
   --prettylights-syntax-keyword: #f47067;
   --prettylights-syntax-string: #96d0ff;
+  --prettylights-syntax-string-regexp: #8ddb8c;
   --prettylights-syntax-variable: #f69d50;
+  --prettylights-syntax-brackethighlighter-angle: #9198a1;
   --prettylights-syntax-storage-modifier-import: #f0f6fc;
   --prettylights-syntax-markup-heading: #316dca;
   --prettylights-syntax-sublimelinter-gutter-mark: #3d444d;
 }
 
-/* Map official GitHub Primer tokens onto CH Web (--dsw-*, --shiki-*, --cx-page-*) */
+/* ==========================================================================
+ * 1. Surface Layout Hierarchy
+ *    - Standard (default): Calm --bgColor-default main canvas (#212830 Soft dark / #0d1117 Dark / #ffffff Light),
+ *      deeper --bgColor-inset sidebar (#151b23 / #010409 / #f6f8fa), --bgColor-muted cards (#262c36 / #151b23 / #f6f8fa).
+ *    - Dashboard: Deeper --bgColor-inset main canvas & topbar, lifted --bgColor-default sidebar, composer & cards.
+ * ========================================================================== */
 html[data-cx-ext-github-primer-themes-gh-active] {
+  --gh-canvas-bg: var(--bgColor-default);
+  --gh-topbar-bg: var(--bgColor-default);
+  --gh-sidebar-bg: var(--bgColor-inset);
+  --gh-card-bg: var(--bgColor-muted);
+  --gh-input-bg: var(--bgColor-muted);
+  --gh-subpanel-bg: var(--bgColor-inset);
+  --gh-sidebar-active-bg: var(--bgColor-neutral-muted);
+
+  /* Typography & crisp GitHub Primer geometry */
   --dsw-font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif;
-  --ds-font-family-code: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", "PingFang SC", "Microsoft YaHei", monospace;
-  /* Official @primer/primitives radius.css scale: crisp 3px/6px GitHub geometry (no DeepSeek 28px pills/squircles) */
+  --dsw-font-family-brand: var(--dsw-font-family);
+  --dsw-font-mono: ui-monospace, SFMono-Regular, "SF Mono", "JetBrains Mono", Menlo, Consolas, "Liberation Mono", "PingFang SC", "Microsoft YaHei", monospace;
+  --ds-font-family-code: var(--dsw-font-mono);
   --dsw-corner-shape: round;
-  --dsw-radius-xs: 3px;
+  --dsw-radius-xs: 4px;
   --dsw-radius-sm: 6px;
   --dsw-radius-md: 6px;
-  --dsw-radius-lg: 6px;
-  --dsw-radius-xl: 6px;
-  --dsw-radius-panel: 6px;
+  --dsw-radius-lg: 8px;
+  --dsw-radius-xl: 8px;
+  --dsw-radius-panel: 8px;
+  --dsw-radius-composer: 10px;
+  --dsw-radius-composer-tray: 8px;
+  --dsw-radius-user-bubble: 10px;
   --dsw-focus-ring-color: var(--focus-outlineColor);
+
+  /* Syntax highlighting (Shiki CSS-variables theme -> Primer PrettyLights) */
   --shiki-foreground: var(--fgColor-default);
-  --shiki-background: var(--bgColor-muted);
+  --shiki-background: var(--gh-card-bg);
   --shiki-token-constant: var(--prettylights-syntax-constant);
   --shiki-token-string: var(--prettylights-syntax-string);
   --shiki-token-comment: var(--prettylights-syntax-comment);
@@ -1889,15 +2022,34 @@ html[data-cx-ext-github-primer-themes-gh-active] {
   --shiki-token-parameter: var(--prettylights-syntax-variable);
   --shiki-token-function: var(--prettylights-syntax-entity);
   --shiki-token-string-expression: var(--prettylights-syntax-entity-tag);
-  --shiki-token-punctuation: var(--fgColor-default);
+  --shiki-token-punctuation: var(--prettylights-syntax-brackethighlighter-angle);
   --shiki-token-link: var(--fgColor-link);
 }
 
+/* Light Standard: crisp white composer input with Primer border on white canvas */
+html[data-cx-ext-github-primer-themes-gh-active][data-cx-ext-github-primer-themes-gh-scheme-light] {
+  --gh-input-bg: var(--bgColor-default);
+}
+
+/* Dashboard hierarchy override (matches live GitHub Dashboard) */
+html[data-cx-ext-github-primer-themes-gh-active][data-cx-ext-github-primer-themes-gh-layout-dashboard] {
+  --gh-canvas-bg: var(--bgColor-inset);
+  --gh-topbar-bg: var(--bgColor-inset);
+  --gh-sidebar-bg: var(--bgColor-default);
+  --gh-card-bg: var(--bgColor-default);
+  --gh-input-bg: var(--bgColor-default);
+  --gh-subpanel-bg: var(--bgColor-muted);
+  --gh-sidebar-active-bg: var(--bgColor-neutral-muted);
+}
+
+/* ==========================================================================
+ * 2. Full codex-host v0.65+ Design Platform Token Binding (--dsw-*, --shiki-*, --cx-page-*)
+ * ========================================================================== */
 html[data-cx-ext-github-primer-themes-gh-active] body,
 html[data-cx-ext-github-primer-themes-gh-active] body[data-ds-dark-theme],
-html[data-cx-ext-github-primer-themes-gh-active][data-platform="darwin"]:not([data-tauri-shell]) body,
-html[data-cx-ext-github-primer-themes-gh-active][data-platform="darwin"]:not([data-tauri-shell]) body[data-ds-dark-theme] {
-  /* Rebind static brand/semantic scales so DeepSeek blue/green/red never leaks */
+html[data-cx-ext-github-primer-themes-gh-active][data-platform="darwin"]:not([data-codexhost-shell]):not([data-tauri-shell]) body,
+html[data-cx-ext-github-primer-themes-gh-active][data-platform="darwin"]:not([data-codexhost-shell]):not([data-tauri-shell]) body[data-ds-dark-theme] {
+  /* Rebind static brand/semantic scales so DeepSeek blue/green/red/amber never leak */
   --dsw-static-deepseek-50: var(--bgColor-accent-muted);
   --dsw-static-deepseek-100: var(--bgColor-accent-muted);
   --dsw-static-deepseek-200: var(--borderColor-accent-muted);
@@ -1908,12 +2060,15 @@ html[data-cx-ext-github-primer-themes-gh-active][data-platform="darwin"]:not([da
   --dsw-static-deepseek-600: var(--bgColor-accent-emphasis);
   --dsw-static-deepseek-800: var(--bgColor-accent-muted);
   --dsw-static-deepseek-900: var(--bgColor-inset);
+  --dsw-static-blue-300: var(--fgColor-accent);
   --dsw-static-blue-400: var(--fgColor-accent);
   --dsw-static-blue-450: var(--fgColor-accent);
   --dsw-static-blue-500: var(--bgColor-accent-emphasis);
   --dsw-static-blue-600: var(--bgColor-accent-emphasis);
   --dsw-static-green-400: var(--fgColor-success);
+  --dsw-static-green-450: var(--fgColor-success);
   --dsw-static-green-500: var(--bgColor-success-emphasis);
+  --dsw-static-green-600: var(--bgColor-success-emphasis);
   --dsw-static-green-900: var(--bgColor-success-muted);
   --dsw-static-red-400: var(--fgColor-danger);
   --dsw-static-red-500: var(--bgColor-danger-emphasis);
@@ -1924,23 +2079,36 @@ html[data-cx-ext-github-primer-themes-gh-active][data-platform="darwin"]:not([da
   --dsw-static-amber-600: var(--fgColor-attention);
   --dsw-static-amber-900: var(--bgColor-attention-muted);
 
+  /* Surfaces & settings tiers */
   --dsw-alias-bg-base: var(--gh-canvas-bg);
   --dsw-alias-bg-secondary: var(--bgColor-muted);
+  --dsw-alias-bg-layer-0: var(--gh-canvas-bg);
   --dsw-alias-bg-layer-1: var(--gh-card-bg);
-  --dsw-alias-bg-layer-2: var(--bgColor-muted);
+  --dsw-alias-bg-layer-2: var(--gh-card-bg);
   --dsw-alias-bg-layer-3: var(--control-bgColor-rest);
+  --dsw-alias-bg-layer-4: var(--control-bgColor-hover);
+  --dsw-alias-bg-l1: var(--gh-card-bg);
+  --dsw-alias-bg-l2: var(--bgColor-muted);
   --dsw-alias-bg-document-preview: var(--gh-canvas-bg);
   --dsw-alias-bg-document-selection: var(--selection-bgColor);
   --dsw-alias-bg-module-platform: var(--gh-card-bg);
   --dsw-alias-bg-multi-select: var(--bgColor-accent-muted);
-  --dsw-alias-bg-overlay: var(--overlay-bgColor);
+  --dsw-alias-bg-overlay: var(--gh-overlay-bg);
   --dsw-alias-bg-skeleton: var(--bgColor-neutral-muted);
   --dsw-alias-bg-mask-1: var(--overlay-backdrop-bgColor);
   --dsw-alias-bg-mask-2: var(--overlay-backdrop-bgColor);
+  --dsw-alias-bg-mask-3: var(--overlay-backdrop-bgColor);
   --dsw-alias-bg-mask-drop: var(--overlay-backdrop-bgColor);
+  --dsw-alias-fill-tertiary: var(--bgColor-neutral-muted);
   --dsw-alias-settings-card-fill: var(--gh-card-bg);
   --dsw-alias-settings-card-stroke: var(--borderColor-default);
+  --dsw-alias-settings-card-radius: 6px;
+  --dsw-alias-settings-control-fill: var(--control-bgColor-rest);
+  --dsw-alias-settings-subpanel-fill: var(--gh-subpanel-bg);
+  --dsw-specific-settings-nav-fill: var(--gh-sidebar-bg);
 
+  /* Borders */
+  --dsw-alias-border-main: var(--borderColor-default);
   --dsw-alias-border-inverted: var(--borderColor-muted);
   --dsw-alias-border-inverted2: var(--borderColor-default);
   --dsw-alias-border-l1: var(--borderColor-muted);
@@ -1949,16 +2117,39 @@ html[data-cx-ext-github-primer-themes-gh-active][data-platform="darwin"]:not([da
   --dsw-alias-border-l3: var(--borderColor-default);
   --dsw-alias-border-l4: var(--borderColor-emphasis);
 
-  /* ThemePresenter.apply() writes all 13 accent tokens inline on <body> (even for accentColor="default");
-     !important ensures GitHub Primer tokens win over host inline styles across cross-scheme switches. */
+  /* Elevation & shadow grammar (flat crisp Primer 1px hairlines + calibrated Primer floating shadows) */
+  --dsw-elevation-stroke-color: var(--borderColor-default);
+  --dsw-elevation-highlight: inset 0 0 0 0 transparent;
+  --dsw-elevation-panel-shadow: var(--shadow-resting-small);
+  --dsw-elevation-prominent-shadow: var(--shadow-floating-medium);
+  --dsw-elevation-soft-shadow: var(--shadow-resting-small);
+  --dsw-elevation-composer-shadow: var(--shadow-resting-small);
+  --dsw-elevation-settings-card: 0 0 0 1px var(--borderColor-default);
+  --dsw-elevation-settings-control: 0 0 0 1px var(--control-borderColor-rest);
+  --dsw-elevation-settings-control-hover: 0 0 0 1px var(--borderColor-emphasis);
+  --dsw-control-shadow: var(--shadow-resting-xsmall);
+  --dsw-control-shadow-active: var(--shadow-inset);
+  --dsw-shadow-lv1: var(--shadow-resting-small);
+  --dsw-shadow-lv1-blur: var(--shadow-floating-small);
+  --dsw-shadow-lv2: var(--shadow-floating-small);
+  --dsw-shadow-lv3: var(--shadow-floating-medium);
+  --dsw-linear-gradient-think: linear-gradient(180deg, var(--gh-canvas-bg) 20%, transparent 100%);
+  --dsw-linear-think-select: linear-gradient(180deg, var(--gh-card-bg) 20%, transparent 100%);
+  --dsw-menu-backdrop-filter: none;
+
+  /* ALL 14 accent tokens written inline on <body> by ThemePresenter.apply() — !important wins across cross-scheme switches */
   --dsw-alias-brand-primary: var(--button-primary-bgColor-rest) !important;
   --dsw-alias-brand-primary-invert: var(--fgColor-default);
   --dsw-alias-brand-primary-new-colorprimary-new-color: var(--bgColor-accent-emphasis) !important;
   --dsw-alias-brand-text: var(--fgColor-default);
 
+  /* 3-tier action button system (Primary = Primer green CTA, Tinted = Primer accent blue wash, Neutral = Primer default control) */
   --dsw-alias-button-primary-fill: var(--button-primary-bgColor-rest) !important;
   --dsw-alias-button-primary-hover: var(--button-primary-bgColor-hover) !important;
   --dsw-alias-button-primary-dimmed: var(--button-primary-bgColor-disabled);
+  --dsw-alias-button-tinted-fill: var(--bgColor-accent-muted);
+  --dsw-alias-button-tinted-hover: color-mix(in srgb, var(--bgColor-accent-emphasis) 20%, transparent);
+  --dsw-alias-button-tinted-label: var(--fgColor-accent) !important;
   --dsw-alias-button-contrast-fill: var(--button-default-bgColor-rest);
   --dsw-alias-button-elevated-fill: var(--button-default-bgColor-rest);
   --dsw-alias-button-floating-fill: var(--button-default-bgColor-rest);
@@ -1968,32 +2159,43 @@ html[data-cx-ext-github-primer-themes-gh-active][data-platform="darwin"]:not([da
   --dsw-alias-button-ghost-active-hover: var(--control-bgColor-hover);
   --dsw-alias-button-info-fill: var(--bgColor-accent-emphasis) !important;
   --dsw-alias-button-info-hover: var(--control-checked-bgColor-hover) !important;
+  --dsw-alias-button-tool-bar-fill: var(--bgColor-neutral-emphasis);
+  --dsw-alias-button-tool-bar-hover: var(--fgColor-muted);
+  --dsw-alias-button-tool-bar-fill-invisible: var(--bgColor-neutral-muted);
 
+  --dsw-alias-interactive-primary: var(--fgColor-accent);
   --dsw-alias-interactive-bg-hover: var(--control-transparent-bgColor-hover);
   --dsw-alias-interactive-bg-hover-solid: var(--control-bgColor-hover);
   --dsw-alias-interactive-bg-hover-accent: var(--bgColor-accent-muted);
   --dsw-alias-interactive-bg-hover-danger: var(--bgColor-danger-muted);
   --dsw-alias-interactive-bg-active: var(--control-transparent-bgColor-active);
 
+  /* Labels & ink */
   --dsw-alias-label-primary: var(--fgColor-default);
   --dsw-alias-label-primary-bluish: var(--fgColor-default);
   --dsw-alias-label-primary-dimmed: var(--fgColor-default);
   --dsw-alias-label-primary-foreground: var(--button-primary-fgColor-rest) !important;
   --dsw-alias-label-primary-inverted: var(--fgColor-onEmphasis);
+  --dsw-alias-label-on-primary: var(--button-primary-fgColor-rest);
+  --dsw-alias-label-inverse: var(--fgColor-onInverse);
   --dsw-alias-label-secondary: var(--fgColor-muted);
   --dsw-alias-label-tertiary: var(--fgColor-muted);
+  --dsw-alias-label-quaternary: var(--fgColor-disabled);
   --dsw-alias-label-caption: var(--fgColor-muted);
   --dsw-alias-label-dimmed: var(--fgColor-disabled);
+  --dsw-alias-label-error: var(--fgColor-danger);
   --dsw-alias-label-shimmer: var(--fgColor-muted);
   --dsw-alias-label-document-preview: var(--fgColor-muted);
   --dsw-alias-label-deep-diving: var(--fgColor-accent);
   --dsw-alias-label-deep-diving-shimmer: var(--fgColor-done);
+  --dsw-alias-text-secondary: var(--fgColor-muted);
   --dsw-alias-menu-icon: var(--fgColor-muted);
   --dsw-alias-link: var(--fgColor-link) !important;
 
+  /* Markdown, code & scrollbars */
   --dsw-alias-markdown-citation: var(--bgColor-neutral-muted);
-  --dsw-alias-markdown-code-block: var(--bgColor-muted);
-  --dsw-alias-markdown-code-block-banner: var(--bgColor-inset);
+  --dsw-alias-markdown-code-block: var(--gh-card-bg);
+  --dsw-alias-markdown-code-block-banner: var(--gh-subpanel-bg);
   --dsw-alias-markdown-code-segment-selected: var(--bgColor-default);
   --dsw-alias-markdown-code-segment-unselected: var(--bgColor-muted);
   --dsw-alias-markdown-inline-code: var(--bgColor-neutral-muted);
@@ -2004,11 +2206,20 @@ html[data-cx-ext-github-primer-themes-gh-active][data-platform="darwin"]:not([da
   --dsw-alias-scrollbar-bg-l2: var(--borderColor-emphasis);
   --dsw-alias-scrollbar-hover-l1: var(--fgColor-muted);
   --dsw-alias-scrollbar-hover-l2: var(--fgColor-muted);
+  --dsh-scrollbar-thumb: var(--borderColor-default);
+  --dsh-scrollbar-thumb-hover: var(--fgColor-muted);
 
+  /* Semantic states & diffs */
   --dsw-alias-state-business-primary: var(--bgColor-accent-emphasis) !important;
   --dsw-alias-state-business-tertiary: var(--bgColor-accent-muted) !important;
+  --dsw-alias-state-business-hover: var(--control-checked-bgColor-hover);
+  --dsw-alias-state-error: var(--fgColor-danger);
   --dsw-alias-state-error-primary: var(--fgColor-danger);
   --dsw-alias-state-error-secondary: var(--bgColor-danger-emphasis);
+  --dsw-alias-state-error-foreground: var(--fgColor-onEmphasis);
+  --dsw-alias-state-error-bg: var(--bgColor-danger-muted);
+  --dsw-alias-state-error-border: var(--borderColor-danger-muted);
+  --dsw-alias-state-danger-primary: var(--fgColor-danger);
   --dsw-alias-state-idle-primary: var(--fgColor-neutral);
   --dsw-alias-state-success-primary: var(--bgColor-success-emphasis);
   --dsw-alias-state-success-secondary: var(--fgColor-success);
@@ -2017,6 +2228,7 @@ html[data-cx-ext-github-primer-themes-gh-active][data-platform="darwin"]:not([da
   --dsw-alias-state-warn-primary: var(--bgColor-attention-emphasis);
   --dsw-alias-state-warn-secondary: var(--fgColor-attention);
   --dsw-alias-state-warn-tertiary: var(--bgColor-attention-muted);
+  --dsw-alias-state-warning-primary: var(--fgColor-attention);
 
   --dsw-alias-code-diff-added: var(--diffBlob-additionLine-bgColor);
   --dsw-alias-code-diff-deleted: var(--diffBlob-deletionLine-bgColor);
@@ -2031,21 +2243,29 @@ html[data-cx-ext-github-primer-themes-gh-active][data-platform="darwin"]:not([da
   --dsw-alias-toast-bg: var(--tooltip-bgColor);
   --dsw-alias-toast-label: var(--tooltip-fgColor);
   --dsw-alias-tooltip-bg: var(--tooltip-bgColor);
-  --dsw-alias-turn-trigger-bg: var(--bgColor-muted);
+  --dsw-alias-tooltip-key-bg: var(--bgColor-neutral-muted);
+  --dsw-alias-turn-trigger-bg: var(--gh-card-bg);
   --dsw-alias-turn-trigger-bg-hover: var(--control-bgColor-hover);
 
+  /* Onboarding */
+  --dsw-alias-onboarding-accent: var(--bgColor-accent-emphasis);
+  --dsw-alias-onboarding-card-fill: var(--gh-card-bg);
+  --dsw-alias-onboarding-checkbox-border: var(--borderColor-default);
+  --dsw-alias-onboarding-secondary-fill: var(--control-bgColor-rest);
+
+  /* Specific surfaces */
   --dsw-specific-bubble: var(--bgColor-accent-muted) !important;
   --dsw-specific-bubble-highlight: var(--borderColor-accent-muted) !important;
   --dsw-specific-bubble-text: var(--fgColor-default) !important;
   --dsw-specific-input-major: var(--gh-input-bg);
-  --dsw-specific-input-tray: var(--bgColor-muted);
+  --dsw-specific-input-tray: var(--gh-subpanel-bg);
   --dsw-specific-input-tray-border: var(--borderColor-default);
   --dsw-specific-input-stroke: var(--borderColor-default);
   --dsw-specific-input-stroke-focus: var(--focus-outlineColor);
   --dsw-specific-login-input: var(--gh-input-bg);
-  --dsw-menu-surface-fill: var(--overlay-bgColor);
+  --dsw-menu-surface-fill: var(--gh-overlay-bg);
   --dsw-alias-menu-group-header-fill: var(--bgColor-muted);
-  --dsw-specific-menu: var(--overlay-bgColor);
+  --dsw-specific-menu: var(--gh-overlay-bg);
   --dsw-specific-selector: var(--control-bgColor-rest);
   --dsw-specific-sidebar-fill: var(--gh-sidebar-bg);
   --dsw-specific-sidebar-text-primary: var(--fgColor-default);
@@ -2056,7 +2276,10 @@ html[data-cx-ext-github-primer-themes-gh-active][data-platform="darwin"]:not([da
   --dsw-specific-sidebar-nav-item-active-accent: var(--bgColor-accent-muted);
   --dsw-specific-sidebar-nav-item-hover: var(--control-transparent-bgColor-hover);
   --dsw-specific-tip: var(--gh-card-bg);
+  --dsh-settings-mobile-canvas: var(--gh-canvas-bg);
+  --dsh-settings-mobile-surface: var(--gh-card-bg);
 
+  /* Shiki syntax on body */
   --shiki-foreground: var(--fgColor-default);
   --shiki-background: var(--gh-card-bg);
   --shiki-token-constant: var(--prettylights-syntax-constant);
@@ -2066,9 +2289,10 @@ html[data-cx-ext-github-primer-themes-gh-active][data-platform="darwin"]:not([da
   --shiki-token-parameter: var(--prettylights-syntax-variable);
   --shiki-token-function: var(--prettylights-syntax-entity);
   --shiki-token-string-expression: var(--prettylights-syntax-entity-tag);
-  --shiki-token-punctuation: var(--fgColor-default);
+  --shiki-token-punctuation: var(--prettylights-syntax-brackethighlighter-angle);
   --shiki-token-link: var(--fgColor-link);
 
+  /* Standard extension page variables */
   --cx-page-bg: var(--gh-canvas-bg);
   --cx-page-surface: var(--gh-card-bg);
   --cx-page-text: var(--fgColor-default);
@@ -2082,25 +2306,48 @@ html[data-cx-ext-github-primer-themes-gh-active][data-platform="darwin"]:not([da
   color: var(--fgColor-default);
 }
 
-/* ==========================================================================
- * High-Fidelity GitHub Primer Chrome Surfaces (matches GitHub Dashboard layout)
- *   - Top header bar & Main center canvas : --bgColor-inset  (e.g. #151b23 Soft dark / #010409 Dark / #f6f8fa Light)
- *   - Left sidebar, Composer & Cards      : --bgColor-default (e.g. #212830 Soft dark / #0d1117 Dark / #ffffff Light)
- * ========================================================================== */
-
-/* 1. App frame & Sidebar: solid GitHub sidebar (--bgColor-default) + darker main canvas (--bgColor-inset) */
-html[data-cx-ext-github-primer-themes-gh-active][data-platform="darwin"],
-html[data-cx-ext-github-primer-themes-gh-active][data-platform="darwin"] body,
-html[data-cx-ext-github-primer-themes-gh-active] [data-cx-region="app"] {
-  background: var(--gh-canvas-bg) !important;
+/* Match host @media (min-resolution: 2dppx) & reduced-transparency overrides cleanly */
+@media (min-resolution: 2dppx) {
+  html[data-cx-ext-github-primer-themes-gh-active] body,
+  html[data-cx-ext-github-primer-themes-gh-active] body[data-ds-dark-theme] {
+    --dsw-elevation-settings-card: 0 0 0 1px var(--borderColor-default);
+    --dsw-elevation-settings-control: 0 0 0 1px var(--control-borderColor-rest);
+    --dsw-elevation-settings-control-hover: 0 0 0 1px var(--borderColor-emphasis);
+    --dsw-shadow-lv3: var(--shadow-floating-medium);
+  }
 }
 
-html[data-cx-ext-github-primer-themes-gh-active] [data-cx-region="app"] > div:has(> [data-cx-region="sidebar"]) {
+@media (prefers-reduced-transparency: reduce), (prefers-contrast: more) {
+  html[data-cx-ext-github-primer-themes-gh-active] body,
+  html[data-cx-ext-github-primer-themes-gh-active] body[data-ds-dark-theme] {
+    --dsw-menu-surface-fill: var(--gh-overlay-bg);
+    --dsw-alias-menu-group-header-fill: var(--gh-overlay-bg);
+  }
+}
+
+/* ==========================================================================
+ * 3. App Frame, Sidebar, Topbar & Right Sidebar / Split Panes (Wallpaper-safe)
+ * ========================================================================== */
+html[data-cx-ext-github-primer-themes-gh-active] body:not([data-codexhost-wallpaper]) [data-cx-region="app"] {
+  --dsh-shell-surface: var(--gh-sidebar-bg);
+  --dsh-main-seam-border: var(--borderColor-default);
+  --dsh-canvas-shadow: none;
+  --dsh-canvas-highlight: inset 0 0 0 0 transparent;
+  background: var(--gh-sidebar-bg) !important;
+}
+
+html[data-cx-ext-github-primer-themes-gh-active][data-platform="darwin"] body:not([data-codexhost-wallpaper]),
+html[data-cx-ext-github-primer-themes-gh-active][data-platform="darwin"] body:not([data-codexhost-wallpaper]) [data-cx-region="app"] {
+  background: var(--gh-sidebar-bg) !important;
+}
+
+html[data-cx-ext-github-primer-themes-gh-active] body:not([data-codexhost-wallpaper]) [data-cx-region="app"] > div:has(> [data-cx-region="sidebar"]) {
   background: var(--gh-sidebar-bg) !important;
   border-right: 1px solid var(--borderColor-default) !important;
 }
 
-html[data-cx-ext-github-primer-themes-gh-active] [data-cx-region="app"] > div:has([data-cx-region="topbar"]) {
+html[data-cx-ext-github-primer-themes-gh-active] body:not([data-codexhost-wallpaper]) [data-cx-region="app"] > div:has([data-cx-region="topbar"]),
+html[data-cx-ext-github-primer-themes-gh-active] body:not([data-codexhost-wallpaper]) [data-layout-center-col] {
   background: var(--gh-canvas-bg) !important;
   border-left: none !important;
   box-shadow: none !important;
@@ -2108,17 +2355,24 @@ html[data-cx-ext-github-primer-themes-gh-active] [data-cx-region="app"] > div:ha
 
 html[data-cx-ext-github-primer-themes-gh-active] [data-cx-region="sidebar"] {
   --ch-sidebar-text-primary: var(--fgColor-default) !important;
+  --ch-sidebar-text-selected: var(--fgColor-default) !important;
+  --ch-sidebar-text-secondary: var(--fgColor-muted) !important;
   --ch-sidebar-text-muted: var(--fgColor-muted) !important;
+  --ch-sidebar-tool-muted: var(--fgColor-muted) !important;
+  --ch-sidebar-scrollbar-thumb: var(--borderColor-default) !important;
+  --ch-sidebar-scrollbar-thumb-hover: var(--fgColor-muted) !important;
   --dsw-alias-label-primary: var(--fgColor-default) !important;
   --dsw-alias-label-secondary: var(--fgColor-muted) !important;
   --dsw-alias-label-tertiary: var(--fgColor-muted) !important;
   --dsw-alias-label-caption: var(--fgColor-muted) !important;
-  background: var(--gh-sidebar-bg) !important;
   color: var(--fgColor-default) !important;
 }
 
-/* Override Rows.module.css local --ch-sidebar-text-primary (#ffffff under body[data-ds-dark-theme])
-   so thread titles stay legible in Light GitHub themes even when CH Web native mode is Dark */
+html[data-cx-ext-github-primer-themes-gh-active] body:not([data-codexhost-wallpaper]) [data-cx-region="sidebar"] {
+  background: var(--gh-sidebar-bg) !important;
+}
+
+/* Override Rows.module.css local dark-mode text vars for full cross-scheme legibility */
 html[data-cx-ext-github-primer-themes-gh-active] [data-cx-region="sidebar"] [data-row-key],
 html[data-cx-ext-github-primer-themes-gh-active] [data-cx-region="sidebar"] [class*="sessionRow"],
 html[data-cx-ext-github-primer-themes-gh-active] [data-cx-region="sidebar"] [class*="searchResultRow"],
@@ -2129,7 +2383,8 @@ html[data-cx-ext-github-primer-themes-gh-active] [data-cx-region="sidebar"] [cla
   color: var(--fgColor-default) !important;
 }
 
-/* Brand HOST badge & otter darkPlate: follow active GitHub scheme instead of host body[data-ds-dark-theme] */
+/* Brand HOST badge & otter darkPlate follow active GitHub scheme */
+html[data-cx-ext-github-primer-themes-gh-active] [data-codexhost-word="host"],
 html[data-cx-ext-github-primer-themes-gh-active] [class*="hostBadge"] {
   fill: var(--bgColor-emphasis) !important;
 }
@@ -2138,15 +2393,15 @@ html[data-cx-ext-github-primer-themes-gh-active] [class*="hostBadgeText"] {
   fill: var(--fgColor-onEmphasis) !important;
 }
 
-html[data-cx-ext-github-primer-themes-gh-scheme-light] [class*="darkPlate"] {
+html[data-cx-ext-github-primer-themes-gh-active][data-cx-ext-github-primer-themes-gh-scheme-light] [class*="darkPlate"] {
   display: none !important;
 }
 
-html[data-cx-ext-github-primer-themes-gh-scheme-dark] [class*="darkPlate"] {
+html[data-cx-ext-github-primer-themes-gh-active][data-cx-ext-github-primer-themes-gh-scheme-dark] [class*="darkPlate"] {
   display: inline !important;
 }
 
-/* Sidebar "New Session" button: authentic GitHub Primer default button (replaces macOS translucent white slab) */
+/* Sidebar "New Session" button: GitHub Primer default control */
 html[data-cx-ext-github-primer-themes-gh-active] [data-cx-region="sidebar"] button[class*="newSession"] {
   background: var(--button-default-bgColor-rest) !important;
   color: var(--button-default-fgColor-rest) !important;
@@ -2165,7 +2420,7 @@ html[data-cx-ext-github-primer-themes-gh-active] [data-cx-region="sidebar"] butt
   background: var(--button-default-bgColor-active) !important;
 }
 
-/* Sidebar active thread row: GitHub Primer ActionList active highlight + 3px left accent indicator */
+/* Sidebar active thread row: GitHub Primer ActionList active highlight + 3px accent bar */
 html[data-cx-ext-github-primer-themes-gh-active] [data-cx-region="sidebar"] [data-row-key][class*="selected"] {
   position: relative;
   --dsh-row-surface: var(--gh-sidebar-active-bg) !important;
@@ -2185,13 +2440,31 @@ html[data-cx-ext-github-primer-themes-gh-active] [data-cx-region="sidebar"] [dat
   background: var(--bgColor-accent-emphasis);
 }
 
-/* 2. Conversation Topbar Header: GitHub global header bar (--bgColor-inset) with crisp 1px bottom divider */
-html[data-cx-ext-github-primer-themes-gh-active] [data-cx-region="topbar"] {
+/* Topbar */
+html[data-cx-ext-github-primer-themes-gh-active] body:not([data-codexhost-wallpaper]) [data-cx-region="topbar"] {
   background: var(--gh-topbar-bg) !important;
-  border-bottom: 1px solid var(--borderColor-default) !important;
+  border-bottom: 1px solid var(--borderColor-muted) !important;
 }
 
-/* 3. Composer Input Card: authentic GitHub Copilot / Dashboard prompt box (--bgColor-default floating on --bgColor-inset) */
+/* Right Sidebar / DockKit / Split Panes */
+html[data-cx-ext-github-primer-themes-gh-active] [data-sidebar-right-panel] {
+  --dsh-inspector-radius: 8px;
+  --dsh-inspector-border: var(--borderColor-default);
+  --dsh-inspector-shadow: none;
+  --dsh-inspector-highlight: inset 0 0 0 0 transparent;
+  --dsh-tab-pill-bg: var(--bgColor-neutral-muted);
+  --dsh-tab-pill-shadow: var(--shadow-resting-xsmall);
+}
+
+html[data-cx-ext-github-primer-themes-gh-active] [data-split-workspace],
+html[data-cx-ext-github-primer-themes-gh-active] [data-split-pane="true"] {
+  --split-pane-border: var(--borderColor-default);
+  --split-pane-border-focused: var(--focus-outlineColor);
+}
+
+/* ==========================================================================
+ * 4. Composer, Messages, Markdown, Tables & Code Blocks
+ * ========================================================================== */
 html[data-cx-ext-github-primer-themes-gh-active] [data-composer-card] {
   background: var(--gh-input-bg) !important;
   border: 1px solid var(--borderColor-default) !important;
@@ -2230,7 +2503,7 @@ html[data-cx-ext-github-primer-themes-gh-active] [data-composer-card] [data-tool
   opacity: 0.7;
 }
 
-/* Streaming stop button (<svg><rect /></svg>) uses GitHub danger emphasis instead of green submit */
+/* Streaming stop button uses GitHub danger emphasis */
 html[data-cx-ext-github-primer-themes-gh-active] [data-composer-card] [data-toolbar-fixed="end"] button:has(svg rect) {
   background: var(--bgColor-danger-emphasis) !important;
   border-color: var(--borderColor-danger-emphasis) !important;
@@ -2241,14 +2514,15 @@ html[data-cx-ext-github-primer-themes-gh-active] [data-composer-card] [data-tool
   background: var(--button-danger-bgColor-hover) !important;
 }
 
-html[data-cx-ext-github-primer-themes-gh-active] [data-composer-top-bar] {
-  background: var(--gh-card-bg) !important;
+html[data-cx-ext-github-primer-themes-gh-active] [data-composer-top-bar],
+html[data-cx-ext-github-primer-themes-gh-active] [data-draft-worktree-dock] {
+  background: var(--gh-subpanel-bg) !important;
   border: 1px solid var(--borderColor-default);
   border-bottom: 0;
   border-radius: 8px 8px 0 0 !important;
 }
 
-/* 4. Turn Changes Card ("已编辑 ...") & Review Button: GitHub Dashboard card (--bgColor-default on --bgColor-inset) */
+/* Turn Changes Card */
 html[data-cx-ext-github-primer-themes-gh-active] [data-turn-changes] {
   background: var(--gh-card-bg) !important;
   border: 1px solid var(--borderColor-default) !important;
@@ -2271,7 +2545,7 @@ html[data-cx-ext-github-primer-themes-gh-active] [data-turn-changes] button[clas
   border-color: var(--borderColor-emphasis) !important;
 }
 
-/* 5. GitHub Primer Markdown: inline code, code blocks, blockquotes, headings, tables */
+/* Primer Markdown: inline code, code blocks, blockquotes, tables */
 html[data-cx-ext-github-primer-themes-gh-active] :not(pre) > code {
   background-color: var(--bgColor-neutral-muted) !important;
   border: 0 !important;
@@ -2288,7 +2562,7 @@ html[data-cx-ext-github-primer-themes-gh-active] [class*="CodeBlock"][class*="bl
 }
 
 html[data-cx-ext-github-primer-themes-gh-active] [data-code-block-banner] {
-  background: var(--bgColor-muted) !important;
+  background: var(--gh-subpanel-bg) !important;
   border-bottom: 1px solid var(--borderColor-default) !important;
   border-radius: 5px 5px 0 0 !important;
 }
@@ -2298,7 +2572,6 @@ html[data-cx-ext-github-primer-themes-gh-active] blockquote {
   color: var(--fgColor-muted) !important;
 }
 
-/* GitHub Primer Markdown tables: 1px cell grid + muted header & subtle zebra rows */
 html[data-cx-ext-github-primer-themes-gh-active] table {
   border-collapse: collapse;
 }
@@ -2318,19 +2591,147 @@ html[data-cx-ext-github-primer-themes-gh-active] table tbody tr:nth-child(2n) {
   background: var(--bgColor-muted);
 }
 
-/* 6. GitHub ActionMenu / Popover / Slash-Command Overlays:
- * MenuSurface paints its backdrop on the inner [aria-hidden="true"] .material child (z-index: -1
- * inside the z-index: 0 surface) via --dsw-menu-surface-fill. MenuView.module.css ("/" & "@" menus)
- * locally overrides --dsw-menu-surface-fill / --dsw-specific-menu / --dsw-alias-menu-group-header-fill
- * to hardcoded rgb(248, 249, 250) / rgb(48, 49, 54) keyed on body[data-ds-dark-theme].
- * Rebinding these tokens on [data-menu-material] (excluding mobile sidebar phoneList) fixes the
- * backdrop, sticky group headings, and bottom overflow fade across all 14 GitHub themes. */
+/* ==========================================================================
+ * 5. v0.65+ Feature Surfaces: Git Diff/Graph, JsonTree, Plan, Roles, Groups
+ * ========================================================================== */
+
+/* 5a. Git Workbench, Diff View & Commit Graph */
+html[data-cx-ext-github-primer-themes-gh-active] [data-git-layout] {
+  --git-sidebar-bg: var(--gh-sidebar-bg) !important;
+  --git-graph-c0: var(--data-blue-color-emphasis) !important;
+  --git-graph-c1: var(--data-green-color-emphasis) !important;
+  --git-graph-c2: var(--data-purple-color-emphasis) !important;
+  --git-graph-c3: var(--data-orange-color-emphasis) !important;
+  --git-graph-c4: var(--data-pink-color-emphasis) !important;
+  --git-graph-c5: var(--data-teal-color-emphasis) !important;
+  --git-graph-c6: var(--data-yellow-color-emphasis) !important;
+  --git-graph-c7: var(--data-gray-color-emphasis) !important;
+}
+
+html[data-cx-ext-github-primer-themes-gh-active] [data-git-layout] :has([data-diff-pane]),
+html[data-cx-ext-github-primer-themes-gh-active] [data-diff-pane] {
+  --git-diff-add-bg: var(--diffBlob-additionLine-bgColor) !important;
+  --git-diff-add-gutter: var(--diffBlob-additionNum-bgColor) !important;
+  --git-diff-add-word: var(--diffBlob-additionWord-bgColor) !important;
+  --git-diff-add-ribbon: var(--diffBlob-additionNum-bgColor) !important;
+  --git-diff-del-bg: var(--diffBlob-deletionLine-bgColor) !important;
+  --git-diff-del-gutter: var(--diffBlob-deletionNum-bgColor) !important;
+  --git-diff-del-word: var(--diffBlob-deletionWord-bgColor) !important;
+  --git-diff-del-ribbon: var(--diffBlob-deletionNum-bgColor) !important;
+  --git-diff-mod-bg: var(--bgColor-accent-muted) !important;
+  --git-diff-mod-gutter: var(--borderColor-accent-muted) !important;
+  --git-diff-mod-word: var(--borderColor-accent-muted) !important;
+  --git-diff-mod-ribbon: var(--borderColor-accent-muted) !important;
+  --git-diff-moved-bg: var(--bgColor-done-muted) !important;
+  --git-diff-moved-gutter: var(--borderColor-done-muted) !important;
+  --git-diff-moved-ribbon: var(--borderColor-done-muted) !important;
+  --git-gutter-bg: var(--gh-canvas-bg) !important;
+  --git-divider-bg: var(--bgColor-muted) !important;
+  --git-fold-stripe: var(--borderColor-muted) !important;
+}
+
+/* 5b. JsonTree syntax -> Primer PrettyLights */
+html[data-cx-ext-github-primer-themes-gh-active] [data-json-block],
+html[data-cx-ext-github-primer-themes-gh-active] :has(> [data-json-root-row]),
+html[data-cx-ext-github-primer-themes-gh-active] [class*="JsonTree"][class*="root"] {
+  --json-tree-property: var(--prettylights-syntax-constant) !important;
+  --json-tree-string: var(--prettylights-syntax-string) !important;
+  --json-tree-number: var(--prettylights-syntax-constant) !important;
+  --json-tree-keyword: var(--prettylights-syntax-keyword) !important;
+  --json-tree-punctuation: var(--prettylights-syntax-brackethighlighter-angle) !important;
+  --json-tree-icon: var(--fgColor-muted) !important;
+  --json-tree-hover: var(--control-transparent-bgColor-hover) !important;
+}
+
+/* 5c. Plan Preview & Guide Hero */
+html[data-cx-ext-github-primer-themes-gh-active] [data-plan-preview],
+html[data-cx-ext-github-primer-themes-gh-active] [data-plan-card] {
+  --plan-card-fill: var(--gh-card-bg) !important;
+  --plan-card-hover: var(--control-bgColor-hover) !important;
+}
+
+/* 5d. Group Editor Modal, Shared Memory & Group Settings Popover */
+html[data-cx-ext-github-primer-themes-gh-active] [data-group-editor-host],
+html[data-cx-ext-github-primer-themes-gh-active] [data-group-editor-host] [class*="modal"] {
+  --ge-hairline: var(--borderColor-muted) !important;
+  --ge-rail-bg: var(--gh-sidebar-bg) !important;
+  --ge-card-bg: var(--gh-card-bg) !important;
+  --ge-card-hairline: var(--borderColor-default) !important;
+  --ge-surface-soft: var(--gh-subpanel-bg) !important;
+  --ge-surface-soft-hover: var(--control-transparent-bgColor-hover) !important;
+  --ge-surface-control: var(--control-bgColor-rest) !important;
+  --ge-surface-control-hover: var(--control-bgColor-hover) !important;
+  --ge-track-bg: var(--bgColor-neutral-muted) !important;
+  --ge-row-hover: var(--control-transparent-bgColor-hover) !important;
+  --ge-pill-bg: var(--bgColor-neutral-muted) !important;
+}
+
+html[data-cx-ext-github-primer-themes-gh-active] [data-group-memory-panel] {
+  --gm-divider: var(--borderColor-muted) !important;
+  --gm-pill-bg: var(--bgColor-neutral-muted) !important;
+  --gm-toolbar-bg: var(--gh-card-bg) !important;
+}
+
+html[data-cx-ext-github-primer-themes-gh-active] [data-group-settings-popover] {
+  --gsp-divider: var(--borderColor-muted) !important;
+  --gsp-surface-subtle: var(--gh-subpanel-bg) !important;
+}
+
+/* 5e. Roles Showcase Page & Cards (calm Primer surfaces, legible in cross-scheme switches) */
+html[data-cx-ext-github-primer-themes-gh-active] [data-roles-page] {
+  background: var(--gh-canvas-bg) !important;
+  color: var(--fgColor-default) !important;
+}
+
+html[data-cx-ext-github-primer-themes-gh-active] [data-roles-page]::before {
+  background: radial-gradient(ellipse 60% 60% at 50% -10%, var(--bgColor-accent-muted) 0%, transparent 72%) !important;
+}
+
+html[data-cx-ext-github-primer-themes-gh-active] [data-roles-page] [class*="count"] {
+  background: var(--bgColor-neutral-muted) !important;
+  border-color: var(--borderColor-default) !important;
+  color: var(--fgColor-muted) !important;
+  box-shadow: none !important;
+}
+
+html[data-cx-ext-github-primer-themes-gh-active] [data-roles-page] [class*="newButton"] {
+  background: var(--button-primary-bgColor-rest) !important;
+  color: var(--button-primary-fgColor-rest) !important;
+  border: 1px solid var(--button-primary-borderColor-rest) !important;
+  box-shadow: var(--shadow-resting-xsmall) !important;
+}
+
+html[data-cx-ext-github-primer-themes-gh-active] [data-roles-page] [class*="newButton"]:hover {
+  background: var(--button-primary-bgColor-hover) !important;
+}
+
+html[data-cx-ext-github-primer-themes-gh-active] [data-role-card] [class*="face"],
+html[data-cx-ext-github-primer-themes-gh-active] [data-role-catalog-card] {
+  background: var(--gh-card-bg) !important;
+  border-color: var(--borderColor-default) !important;
+  color: var(--fgColor-default) !important;
+  box-shadow: var(--shadow-resting-small) !important;
+}
+
+html[data-cx-ext-github-primer-themes-gh-active] [data-role-editor],
+html[data-cx-ext-github-primer-themes-gh-active] [data-role-prompt-popover] {
+  background: var(--gh-overlay-bg) !important;
+  border-color: var(--overlay-borderColor) !important;
+  color: var(--fgColor-default) !important;
+}
+
+/* ==========================================================================
+ * 6. Overlays: ActionMenus, Selection Actions, Quota Orb, Summary Island, Floating Chat
+ * ========================================================================== */
+
+/* 6a. Menus & Popovers (skips mobile phoneList; never targets SlidingListHighlight [aria-hidden="true"]) */
 html[data-cx-ext-github-primer-themes-gh-active] [data-menu-material]:not([class*="phoneList"]) {
-  --dsw-menu-surface-fill: var(--overlay-bgColor) !important;
-  --dsw-specific-menu: var(--overlay-bgColor) !important;
-  --dsw-alias-menu-group-header-fill: var(--overlay-bgColor) !important;
+  --dsw-menu-surface-fill: var(--gh-overlay-bg) !important;
+  --dsw-specific-menu: var(--gh-overlay-bg) !important;
+  --dsw-alias-menu-group-header-fill: var(--gh-overlay-bg) !important;
   --dsw-menu-backdrop-filter: none !important;
-  background: var(--overlay-bgColor) !important;
+  --dsw-elevation-stroke-color: var(--overlay-borderColor);
+  background: var(--gh-overlay-bg) !important;
   border: 1px solid var(--overlay-borderColor) !important;
   border-radius: 6px !important;
   box-shadow: var(--shadow-floating-medium) !important;
@@ -2339,7 +2740,7 @@ html[data-cx-ext-github-primer-themes-gh-active] [data-menu-material]:not([class
 }
 
 html[data-cx-ext-github-primer-themes-gh-active] [data-menu-material]:not([class*="phoneList"]) > [aria-hidden="true"][class*="material"] {
-  background: var(--overlay-bgColor) !important;
+  background: var(--gh-overlay-bg) !important;
   -webkit-backdrop-filter: none !important;
   backdrop-filter: none !important;
 }
@@ -2349,19 +2750,18 @@ html[data-cx-ext-github-primer-themes-gh-active] [data-menu-material] [data-menu
 }
 
 html[data-cx-ext-github-primer-themes-gh-active] [data-menu-material] [data-menu-group-heading][data-stuck] {
-  background: var(--overlay-bgColor) !important;
+  background: var(--gh-overlay-bg) !important;
 }
 
-/* 7. CodexHost Selection Actions & Annotation Comment Card (overrides hardcoded #000000 island) */
+/* 6b. Selection Actions & Inline Annotation Comment Card */
 html[data-cx-ext-github-primer-themes-gh-active] [data-selection-actions] {
-  background: var(--overlay-bgColor) !important;
+  background: var(--gh-overlay-bg) !important;
   border: 1px solid var(--overlay-borderColor) !important;
   box-shadow: var(--shadow-floating-medium) !important;
   color: var(--fgColor-default) !important;
   font-family: var(--dsw-font-family) !important;
 }
 
-/* Floating selection toolbar ("Add to chat | Comment") */
 html[data-cx-ext-github-primer-themes-gh-active] [data-selection-actions]:not(:has(textarea)) {
   border-radius: 6px !important;
 }
@@ -2388,7 +2788,6 @@ html[data-cx-ext-github-primer-themes-gh-active] [data-selection-actions]:not(:h
   color: var(--fgColor-default) !important;
 }
 
-/* Inline annotation comment card ("添加批注") */
 html[data-cx-ext-github-primer-themes-gh-active] [data-selection-actions]:has(textarea) {
   border-radius: 8px !important;
   padding: 10px !important;
@@ -2453,18 +2852,14 @@ html[data-cx-ext-github-primer-themes-gh-active] [data-selection-actions]:has(te
   color: var(--fgColor-danger) !important;
 }
 
-/* 8. CodexHost Quota Floating Orb & Session Summary Island
- * QuotaFloatingOrb.module.css declares hardcoded light/dark --orb-* variables on .viewportAnchor
- * and .popover keyed strictly on body[data-ds-dark-theme], causing light glass with light text
- * when host native scheme differs from the active GitHub Primer theme. Rebind via stable data-*
- * attributes onto official Primer overlay & semantic tokens. */
+/* 6c. Quota Floating Orb, Summary Island, Schedule Quick Popover & Preview Floating Chat */
 html[data-cx-ext-github-primer-themes-gh-active] :has(> [data-quota-orb="dock"]),
 html[data-cx-ext-github-primer-themes-gh-active] [data-quota-orb="dock"] {
   --orb-tone-normal: var(--fgColor-success) !important;
   --orb-tone-warn: var(--fgColor-attention) !important;
   --orb-tone-critical: var(--fgColor-danger) !important;
   --orb-indicator-muted: var(--borderColor-emphasis) !important;
-  --orb-glass-bg: var(--overlay-bgColor) !important;
+  --orb-glass-bg: var(--gh-overlay-bg) !important;
   --orb-glass-shadow: 0 0 0 1px var(--overlay-borderColor), var(--shadow-floating-medium) !important;
   --orb-glass-shadow-rest: 0 0 0 1px var(--borderColor-default), var(--shadow-floating-small) !important;
   --orb-track: var(--borderColor-muted) !important;
@@ -2476,7 +2871,7 @@ html[data-cx-ext-github-primer-themes-gh-active] [data-quota-orb="dock"] {
 }
 
 html[data-cx-ext-github-primer-themes-gh-active] [data-quota-orb="dock"] > [class*="dockSurface"] {
-  background: var(--overlay-bgColor) !important;
+  background: var(--gh-overlay-bg) !important;
   box-shadow: var(--orb-glass-shadow) !important;
   color: var(--fgColor-default) !important;
   -webkit-backdrop-filter: none !important;
@@ -2489,14 +2884,25 @@ html[data-cx-ext-github-primer-themes-gh-active] [data-quota-orb-popover] {
   --orb-tone-critical: var(--fgColor-danger) !important;
 }
 
-html[data-cx-ext-github-primer-themes-gh-active] [class*="island"]:has([data-summary-island-section]) {
-  --csp-bg: var(--overlay-bgColor) !important;
+html[data-cx-ext-github-primer-themes-gh-active] [data-floating-summary-island],
+html[data-cx-ext-github-primer-themes-gh-active] [class*="island"]:has([data-summary-island-section]),
+html[data-cx-ext-github-primer-themes-gh-active] [class*="ScheduleQuickPopover"][class*="popover"] {
+  --csp-bg: var(--gh-overlay-bg) !important;
   --csp-ring: var(--overlay-borderColor) !important;
   --csp-shadow: var(--shadow-floating-medium) !important;
 }
 
-/* Extension surface containers also inherit Primer page tokens immediately */
+html[data-cx-ext-github-primer-themes-gh-active] [data-preview-floating-chat],
+html[data-cx-ext-github-primer-themes-gh-active] [data-preview-floating-chat-capsule],
+html[data-cx-ext-github-primer-themes-gh-active] [data-preview-floating-chat-drawer] {
+  --pfc-surface: var(--gh-overlay-bg) !important;
+  --pfc-inner-border: var(--overlay-borderColor) !important;
+  --pfc-shadow: var(--shadow-floating-medium) !important;
+}
+
+/* 6d. Extension surface containers */
 html[data-cx-ext-github-primer-themes-gh-active] [data-cx-host-widget],
+html[data-cx-ext-github-primer-themes-gh-active] [data-host-extension-page],
 html[data-cx-ext-github-primer-themes-gh-active] [class*="surface_theme"] {
   --cx-page-bg: var(--gh-canvas-bg);
   --cx-page-surface: var(--gh-card-bg);

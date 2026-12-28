@@ -1,8 +1,8 @@
 # GitHub Primer Themes (`github-primer-themes`)
 
-codexhost 统一 Host 扩展（`manifestVersion: 2`），100% 源自 GitHub 官方 [`primer/primitives`](https://github.com/primer/primitives)（`@primer/primitives@11.10.0`）CSS 主题仓库，在 **Codex Desktop** 与 **CH Web** 完整还原 GitHub 官方外观主题。
+codexhost 统一 Host 扩展（`manifestVersion: 2`，`v2.0.0`），100% 源自 GitHub 官方 [`primer/primitives`](https://github.com/primer/primitives)（`@primer/primitives@11.10.1`）CSS 主题仓库，针对 **`codex-host v0.65+`** 全新重构，在 **Codex Desktop** 与 **CH Web** 完整还原 GitHub 官方外观主题与 14 处 Shadow DOM 界面。
 
-## 支持的官方主题（7 大基础主题 × 高对比度 = 14 套官方 CSS）
+## 支持的官方主题（7 大基础主题 × 高对比度 = 14 套官方 CSS × 2 种画布层次）
 
 ### 浅色模式（3 套 + 3 套高对比度）
 - **Light default**（`light.css` / `light-high-contrast.css`）
@@ -13,7 +13,11 @@ codexhost 统一 Host 扩展（`manifestVersion: 2`），100% 源自 GitHub 官�
 - **Dark default**（`dark.css` / `dark-high-contrast.css`）
 - **Dark protanopia and deuteranopia** `Beta`（`dark-colorblind.css` / `dark-colorblind-high-contrast.css`）
 - **Dark tritanopia** `Beta`（`dark-tritanopia.css` / `dark-tritanopia-high-contrast.css`）
-- **Soft dark**（`dark-dimmed.css` / `dark-dimmed-high-contrast.css`）
+- **Soft dark**（`dark-dimmed.css` / `dark-dimmed-high-contrast.css`，默认）
+
+### 画布层次（Surface hierarchy）
+- **标准层次（`standard`，默认）**：GitHub 仓库/编辑器风格，主画布使用柔和 `--bgColor-default`（Soft dark `#212830`），侧栏使用深沉 `--bgColor-inset`（`#151b23`），卡片/输入框使用 `--bgColor-muted`（`#262c36`）。
+- **Dashboard 层次（`dashboard`）**：GitHub Dashboard 风格，主画布与顶栏使用 `--bgColor-inset`（Soft dark `#151b23`），侧栏与卡片使用 `--bgColor-default`（`#212830`）。
 
 ## 目录结构
 
@@ -43,19 +47,19 @@ github-primer-themes/
 │   ├── generate-assets.mjs       # 生成图标与真实浏览器渲染截图
 │   └── pack-and-validate.mjs     # 校验 manifestVersion: 2 契约、运行测试并打包 dist/*.zip
 └── dist/
-    └── github-primer-themes-1.2.4.zip
+    └── github-primer-themes-2.0.0.zip
 ```
 
 ## 导入与启用
 
 ### 1. Codex Desktop
 1. 打开 **设置 → 插件**（Settings → Extensions / Plugins）。
-2. 点击 **导入插件**，选择 `dist/github-primer-themes-1.2.4.zip`（开发调试期也可直接导入本机目录）。
-3. 启用 **GitHub 官方外观主题**，立即生效；点击 **打开页面** 或从设置左侧 **插件页面** 分组进入「GitHub 主题外观」切换主题与高对比度，也可在主窗口右侧中部贴边使用可拖动的悬浮速切小耳（远离底部发送按钮，避免误触）。
+2. 点击 **导入插件**，选择 `dist/github-primer-themes-2.0.0.zip`（开发调试期也可直接导入本机目录）。
+3. 启用 **GitHub 官方外观主题**，立即生效；点击 **打开页面** 或从设置左侧 **插件页面** 分组进入「GitHub 主题外观」切换主题、画布层次与高对比度，也可在主窗口右侧中部贴边使用可拖动的悬浮速切小耳（远离底部发送按钮，避免误触）。
 
 ### 2. CH Web
 1. 从左侧一级导航进入 **插件 → 插件中心**。
-2. 点击 **导入插件** 并上传 `dist/github-primer-themes-1.2.4.zip`，随后点击 **启用**。
+2. 点击 **导入插件** 并上传 `dist/github-primer-themes-2.0.0.zip`，随后点击 **启用**。
 3. 启用后，可直接从 **插件工作区顶部的切页栏** 打开独立管理页「GitHub 主题外观」，也可在主界面使用右下角悬浮胶囊快速切主题，或在插件详情弹窗的声明式设置表单中修改选项。
 
 ## 从官方 Primer 仓库同步与重新打包

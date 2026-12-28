@@ -22,6 +22,13 @@ const COPY = {
     modeAuto: "Sync with system",
     hintSingle: "GitHub will use your selected theme across Codex Desktop and CH Web.",
     hintAuto: "Automatically switch between your Day (Light) and Night (Dark) GitHub themes.",
+    layoutLabel: "Surface hierarchy",
+    layoutStandard: "Standard",
+    layoutDashboard: "Dashboard",
+    layoutHintStandard: (p) =>
+      `Calm default canvas (${p.canvas}) with inset sidebar (${p.inset}) — GitHub Repo / Editor style.`,
+    layoutHintDashboard: (p) =>
+      `Inset canvas (${p.inset}) with lifted sidebar and cards (${p.canvas}) — GitHub Dashboard style.`,
     activePrefix: "Active:",
     dayGroup: "Day theme (Light mode)",
     dayNote: "Used when your host or system is in Light mode",
@@ -53,6 +60,13 @@ const COPY = {
     modeAuto: "跟随系统 (Sync with system)",
     hintSingle: "在 Codex Desktop 与 CH Web 中统一应用所选的 GitHub 官方主题。",
     hintAuto: "根据当前浅色/深色模式自动在日间浅色主题与夜间深色主题之间切换。",
+    layoutLabel: "画布层次",
+    layoutStandard: "标准层次",
+    layoutDashboard: "Dashboard",
+    layoutHintStandard: (p) =>
+      `默认主画布（${p.canvas}）+ 凹陷侧栏（${p.inset}），适合长时间阅读与编码（GitHub 仓库/编辑器风格）。`,
+    layoutHintDashboard: (p) =>
+      `凹陷主画布（${p.inset}）+ 抬升侧栏与卡片（${p.canvas}）（GitHub Dashboard 风格）。`,
     activePrefix: "当前生效：",
     dayGroup: "日间浅色主题 (Day theme)",
     dayNote: "浅色模式下使用的 3 套 GitHub 官方浅色主题",
@@ -110,9 +124,11 @@ const SUN_PATH =
 const MOON_PATH =
   "M9.598 1.591a.749.749 0 0 1 .785-.175 7.001 7.001 0 1 1-8.967 8.967.75.75 0 0 1 .961-.96 5.5 5.5 0 0 0 7.046-7.046.75.75 0 0 1 .175-.786Zm1.616 1.945a7 7 0 0 1-7.678 7.678 5.499 5.499 0 1 0 7.678-7.678Z";
 
-function applyPreviewVars(node, preview) {
-  node.style.setProperty("--m-canvas", preview.canvas);
-  node.style.setProperty("--m-muted", preview.muted);
+function applyPreviewVars(node, preview, surfaceLayout) {
+  const isDashboard = surfaceLayout === "dashboard";
+  node.style.setProperty("--m-canvas", isDashboard ? preview.inset : preview.canvas);
+  node.style.setProperty("--m-muted", isDashboard ? preview.canvas : preview.inset);
+  node.style.setProperty("--m-card", isDashboard ? preview.canvas : preview.muted);
   node.style.setProperty("--m-border", preview.border);
   node.style.setProperty("--m-border-muted", preview.borderMuted);
   node.style.setProperty("--m-accent", preview.accent);
@@ -122,7 +138,7 @@ function applyPreviewVars(node, preview) {
   node.style.setProperty("--m-dot-b", preview.dotB);
 }
 
-function createThemeCard(doc, baseTheme, variant, isSelected, locale, onSelect) {
+function createThemeCard(doc, baseTheme, variant, isSelected, locale, surfaceLayout, onSelect) {
   const card = el(doc, "button", "ghp-card");
   card.setAttribute("role", "radio");
   card.setAttribute("aria-checked", String(isSelected));
@@ -130,7 +146,7 @@ function createThemeCard(doc, baseTheme, variant, isSelected, locale, onSelect) 
   card.dataset.themeId = baseTheme.id;
 
   const mini = el(doc, "div", "ghp-mini");
-  applyPreviewVars(mini, variant.preview);
+  applyPreviewVars(mini, variant.preview, surfaceLayout);
 
   const topbar = el(doc, "div", "ghp-mini-topbar");
   const pills = el(doc, "div", "ghp-mini-pills");
@@ -177,11 +193,12 @@ function createThemeCard(doc, baseTheme, variant, isSelected, locale, onSelect) 
   return card;
 }
 
-function buildSpecimen(doc, baseTheme, variant) {
+function buildSpecimen(doc, baseTheme, variant, surfaceLayout) {
   const p = variant.preview;
+  const isDashboard = surfaceLayout === "dashboard";
   const wrap = el(doc, "div", "ghp-specimen");
-  wrap.style.setProperty("--s-canvas", p.canvas);
-  wrap.style.setProperty("--s-muted", p.muted);
+  wrap.style.setProperty("--s-canvas", isDashboard ? p.inset : p.canvas);
+  wrap.style.setProperty("--s-muted", isDashboard ? p.canvas : p.muted);
   wrap.style.setProperty("--s-border", p.border);
   wrap.style.setProperty("--s-text", p.text);
   wrap.style.setProperty("--s-text-muted", p.textMuted);
@@ -416,9 +433,36 @@ export async function mount(root, api) {
     modeRow.append(modeSelect, modeHint);
     modeGroup.append(modeLabel, modeRow);
 
+    const layoutGroup = el(doc, "div", "ghp-mode-group");
+    layoutGroup.append(el(doc, "span", "ghp-label", copy.layoutLabel));
+    const layoutRow = el(doc, "div", "ghp-mode-row");
+    const layoutSeg = el(doc, "div", "ghp-seg");
+    const stdBtn = el(doc, "button", "ghp-seg-btn", copy.layoutStandard);
+    stdBtn.setAttribute("aria-pressed", String(settings.surfaceLayout === "standard"));
+    stdBtn.addEventListener("click", () => void savePatch({ surfaceLayout: "standard" }));
+    const dashBtn = el(doc, "button", "ghp-seg-btn", copy.layoutDashboard);
+    dashBtn.setAttribute("aria-pressed", String(settings.surfaceLayout === "dashboard"));
+    dashBtn.addEventListener("click", () => void savePatch({ surfaceLayout: "dashboard" }));
+    layoutSeg.append(stdBtn, dashBtn);
+    layoutRow.append(
+      layoutSeg,
+      el(
+        doc,
+        "span",
+        "ghp-mode-hint",
+        settings.surfaceLayout === "dashboard"
+          ? copy.layoutHintDashboard(activeVariant.preview)
+          : copy.layoutHintStandard(activeVariant.preview),
+      ),
+    );
+    layoutGroup.append(layoutRow);
+
     const activeBadge = el(doc, "div", "ghp-active-badge");
     const dot = el(doc, "span", "ghp-swatch-dot");
-    dot.style.background = activeVariant.preview.canvas;
+    dot.style.background =
+      settings.surfaceLayout === "dashboard"
+        ? activeVariant.preview.inset
+        : activeVariant.preview.canvas;
     activeBadge.append(
       dot,
       el(doc, "span", "", copy.activePrefix),
@@ -426,11 +470,15 @@ export async function mount(root, api) {
         doc,
         "strong",
         "",
-        `${pickText(activeBase.name, locale)}${settings.increaseContrast ? " · HC" : ""}`,
+        `${pickText(activeBase.name, locale)} · ${settings.surfaceLayout === "dashboard" ? copy.layoutDashboard : copy.layoutStandard}${settings.increaseContrast ? " · HC" : ""}`,
       ),
     );
     modeBar.append(modeGroup, activeBadge);
     container.append(modeBar);
+
+    const layoutBar = el(doc, "div", "ghp-layout-bar");
+    layoutBar.append(layoutGroup);
+    container.append(layoutBar);
 
     // Theme Cards Grid
     if (settings.themeMode === "single") {
@@ -441,7 +489,7 @@ export async function mount(root, api) {
         const variant = getThemeVariant(theme.id, settings.increaseContrast);
         const selected = settings.singleTheme === theme.id;
         grid.append(
-          createThemeCard(doc, theme, variant, selected, locale, (id) => {
+          createThemeCard(doc, theme, variant, selected, locale, settings.surfaceLayout, (id) => {
             void savePatch({ singleTheme: id });
           }),
         );
@@ -462,9 +510,17 @@ export async function mount(root, api) {
       for (const theme of LIGHT_BASE_THEMES) {
         const variant = getThemeVariant(theme.id, settings.increaseContrast);
         dayGrid.append(
-          createThemeCard(doc, theme, variant, settings.lightTheme === theme.id, locale, (id) => {
-            void savePatch({ lightTheme: id });
-          }),
+          createThemeCard(
+            doc,
+            theme,
+            variant,
+            settings.lightTheme === theme.id,
+            locale,
+            settings.surfaceLayout,
+            (id) => {
+              void savePatch({ lightTheme: id });
+            },
+          ),
         );
       }
       daySection.append(dayHead, dayGrid);
@@ -482,9 +538,17 @@ export async function mount(root, api) {
       for (const theme of DARK_BASE_THEMES) {
         const variant = getThemeVariant(theme.id, settings.increaseContrast);
         nightGrid.append(
-          createThemeCard(doc, theme, variant, settings.darkTheme === theme.id, locale, (id) => {
-            void savePatch({ darkTheme: id });
-          }),
+          createThemeCard(
+            doc,
+            theme,
+            variant,
+            settings.darkTheme === theme.id,
+            locale,
+            settings.surfaceLayout,
+            (id) => {
+              void savePatch({ darkTheme: id });
+            },
+          ),
         );
       }
       nightSection.append(nightHead, nightGrid);
@@ -514,7 +578,7 @@ export async function mount(root, api) {
 
     // Live Primer UI Specimen
     container.append(el(doc, "h2", "ghp-section-title", copy.previewSection));
-    container.append(buildSpecimen(doc, activeBase, activeVariant));
+    container.append(buildSpecimen(doc, activeBase, activeVariant, settings.surfaceLayout));
 
     // Official Primer CSS Inspector
     const details = el(doc, "details", "ghp-details");

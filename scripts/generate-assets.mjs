@@ -149,6 +149,7 @@ async function generateScreenshots() {
             singleTheme: "dark_dimmed",
             lightTheme: "light",
             darkTheme: "dark_dimmed",
+            surfaceLayout: "standard",
             increaseContrast: false,
             showWidget: false,
           },
@@ -167,6 +168,7 @@ async function generateScreenshots() {
             singleTheme: "light",
             lightTheme: "light",
             darkTheme: "dark",
+            surfaceLayout: "standard",
             increaseContrast: false,
             showWidget: false,
           },
@@ -183,10 +185,11 @@ async function generateScreenshots() {
         makeHarnessHtml({
           settings: {
             themeMode: "auto",
-            singleTheme: "dark",
+            singleTheme: "dark_dimmed",
             lightTheme: "light",
-            darkTheme: "dark",
-            increaseContrast: true,
+            darkTheme: "dark_dimmed",
+            surfaceLayout: "standard",
+            increaseContrast: false,
             showWidget: true,
           },
           locale: "zh-CN",
@@ -219,27 +222,24 @@ async function generateScreenshots() {
   const { port } = server.address();
 
   const targets = [
-    { route: "/render-dark", out: "preview-dark.png", width: 1024, height: 1260 },
-    { route: "/render-light", out: "preview-light.png", width: 1024, height: 1260 },
-    { route: "/render-widget", out: "preview-widget.png", width: 1024, height: 780 },
+    { route: "/render-dark", out: "preview-dark.png", width: 1024, height: 1260, fullPage: true },
+    { route: "/render-light", out: "preview-light.png", width: 1024, height: 1260, fullPage: true },
+    { route: "/render-widget", out: "preview-widget.png", width: 1024, height: 780, fullPage: false },
   ];
 
   try {
     for (const item of targets) {
       const outPath = path.join(ASSETS_DIR, item.out);
       const url = `http://127.0.0.1:${port}${item.route}`;
-      await execFileAsync(
-        "playwright",
-        [
-          "screenshot",
-          "--browser=chromium",
-          `--viewport-size=${item.width},${item.height}`,
-          "--wait-for-timeout=400",
-          url,
-          outPath,
-        ],
-        { timeout: 20_000 },
-      );
+      const args = [
+        "screenshot",
+        "--browser=chromium",
+        `--viewport-size=${item.width},${item.height}`,
+        "--wait-for-timeout=400",
+      ];
+      if (item.fullPage) args.push("--full-page");
+      args.push(url, outPath);
+      await execFileAsync("playwright", args, { timeout: 20_000 });
       console.log(`Generated assets/${item.out} (${(statSync(outPath).size / 1024).toFixed(1)} KiB)`);
     }
   } finally {
