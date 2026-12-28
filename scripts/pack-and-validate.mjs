@@ -203,9 +203,17 @@ async function runRuntimeSmokeTests() {
     '[data-quota-orb="dock"]',
     '[data-floating-summary-island]',
     '[data-preview-floating-chat]',
+    '[data-draft-worktree-dock] [role="radiogroup"]',
+    '[data-draft-worktree-dock] [role="radio"][aria-checked="true"]',
+    '[data-draft-worktree-dock] [data-worktree-base-trigger]',
+    '[data-draft-worktree-dock] [data-worktree-branch-trigger]',
   ]) {
     assert.ok(webCss.includes(hook), `web/style.css missing v0.65+ surface hook: ${hook}`);
   }
+  assert.ok(
+    !/\[data-draft-worktree-dock\]\s*\{/.test(webCss),
+    "web/style.css must not apply an outer box/border directly to [data-draft-worktree-dock]",
+  );
   assert.ok(desktopCss.includes("gh-layout-dashboard"), "desktop/style.css must support dashboard layout");
   assert.ok(
     desktopCss.includes("--color-background-sidebar"),

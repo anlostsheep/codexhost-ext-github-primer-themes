@@ -1004,12 +1004,48 @@ ${active} [data-composer-card] [data-toolbar-fixed="end"] button:has(svg rect):h
   background: var(--button-danger-bgColor-hover) !important;
 }
 
-${active} [data-composer-top-bar],
-${active} [data-draft-worktree-dock] {
+${active} [data-composer-top-bar] {
   background: var(--gh-subpanel-bg) !important;
   border: 1px solid var(--borderColor-default);
   border-bottom: 0;
   border-radius: 8px 8px 0 0 !important;
+}
+
+/* Draft Local / Worktree dock below composer: keep outer flex wrapper transparent; style inner Primer pills */
+${active} [data-draft-worktree-dock] [role="radiogroup"] {
+  background: var(--bgColor-inset);
+  border: 1px solid var(--borderColor-default);
+  border-radius: var(--dsw-radius-pill, 9999px);
+}
+
+${lightActive} [data-draft-worktree-dock] [role="radiogroup"] {
+  background: var(--bgColor-neutral-muted);
+}
+
+${active} [data-draft-worktree-dock] [role="radio"][aria-checked="true"] {
+  color: var(--fgColor-default);
+  background: var(--control-bgColor-rest);
+  box-shadow: var(--shadow-resting-xsmall);
+}
+
+${lightActive} [data-draft-worktree-dock] [role="radio"][aria-checked="true"] {
+  background: var(--bgColor-default);
+}
+
+${active} [data-draft-worktree-dock] [data-worktree-base-trigger],
+${active} [data-draft-worktree-dock] [data-worktree-branch-trigger] {
+  background: var(--button-default-bgColor-rest);
+  border: 1px solid var(--button-default-borderColor-rest);
+  color: var(--fgColor-muted);
+}
+
+${active} [data-draft-worktree-dock] [data-worktree-base-trigger]:hover:not(:disabled),
+${active} [data-draft-worktree-dock] [data-worktree-branch-trigger]:hover:not(:disabled),
+${active} [data-draft-worktree-dock] [data-worktree-base-trigger][aria-expanded="true"],
+${active} [data-draft-worktree-dock] [data-worktree-branch-trigger][aria-expanded="true"] {
+  background: var(--button-default-bgColor-hover);
+  border-color: var(--borderColor-emphasis);
+  color: var(--fgColor-default);
 }
 
 /* Turn Changes Card */
